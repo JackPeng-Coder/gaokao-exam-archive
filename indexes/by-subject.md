@@ -2591,7 +2591,7 @@
 
 - 云南 · 云南卷 — [PDF](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.pdf) · [DOCX](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.docx) · [MD](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.md)
 - 全国 · 全国理综卷·生物 — [PDF](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.pdf) · [DOCX](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.docx) · [MD](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;supplement_partial_source`
-- 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.docx) · [MD](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.md) ⚠ `recalled_version`
+- 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.docx) · [MD](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.md) ⚠ `replaced_source_zxxk;zxxk_text_source;supplement_partial_source`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/生物/2026/内蒙古/内蒙古卷/2026_生物_内蒙古卷.pdf) · [DOCX](../archive/生物/2026/内蒙古/内蒙古卷/2026_生物_内蒙古卷.docx) · [MD](../archive/生物/2026/内蒙古/内蒙古卷/2026_生物_内蒙古卷.md)
 - 北京 · 北京卷 — [PDF](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.pdf) · [DOCX](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.docx) · [MD](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 吉林 · 吉林卷 — [PDF](../archive/生物/2026/吉林/吉林卷/2026_生物_吉林卷.pdf) · [DOCX](../archive/生物/2026/吉林/吉林卷/2026_生物_吉林卷.docx) · [MD](../archive/生物/2026/吉林/吉林卷/2026_生物_吉林卷.md)
@@ -3370,8 +3370,8 @@
 
 - 全国 · 全国文综卷·历史 — [PDF](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.pdf) · [DOCX](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.docx) · [MD](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;supplement_partial_source`
 - 全国 · 广东卷 — [PDF](../archive/历史/2026/全国/广东卷/2026_历史_广东卷.pdf) · [DOCX](../archive/历史/2026/全国/广东卷/2026_历史_广东卷.docx) · [MD](../archive/历史/2026/全国/广东卷/2026_历史_广东卷.md)
-- 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.docx) · [MD](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.md) ⚠ `recalled_version`
-- 全国 · 福建卷 — [PDF](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.pdf) · [DOCX](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.docx) · [MD](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.md) ⚠ `recalled_version`
+- 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.docx) · [MD](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.md) ⚠ `replaced_source_zxxk;zxxk_text_source;supplement_partial_source`
+- 全国 · 福建卷 — [PDF](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.pdf) · [DOCX](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.docx) · [MD](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.md) ⚠ `replaced_source_zxxk;zxxk_text_source;supplement_partial_source`
 - 北京 · 北京卷 — [PDF](../archive/历史/2026/北京/北京卷/2026_历史_北京卷.pdf) · [DOCX](../archive/历史/2026/北京/北京卷/2026_历史_北京卷.docx) · [MD](../archive/历史/2026/北京/北京卷/2026_历史_北京卷.md) ⚠ `supplement;jillax_catalog;jillax_image_ocr_source`
 - 四川 · 四川卷 — [PDF](../archive/历史/2026/四川/四川卷/2026_历史_四川卷.pdf) · [DOCX](../archive/历史/2026/四川/四川卷/2026_历史_四川卷.docx) · [MD](../archive/历史/2026/四川/四川卷/2026_历史_四川卷.md)
 - 天津 · 天津卷 — [PDF](../archive/历史/2026/天津/天津卷/2026_历史_天津卷.pdf) · [DOCX](../archive/历史/2026/天津/天津卷/2026_历史_天津卷.docx) · [MD](../archive/历史/2026/天津/天津卷/2026_历史_天津卷.md) ⚠ `supplement;jillax_catalog`
@@ -3793,7 +3793,7 @@
 - 云南 · 云南卷 — [PDF](../archive/地理/2026/云南/云南卷/2026_地理_云南卷.pdf) · [DOCX](../archive/地理/2026/云南/云南卷/2026_地理_云南卷.docx) · [MD](../archive/地理/2026/云南/云南卷/2026_地理_云南卷.md) ⚠ `supplement;muque_verified_full`
 - 全国 · 全国文综卷·地理 — [PDF](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.pdf) · [DOCX](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.docx) · [MD](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;supplement_partial_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/地理/2026/全国/新高考全国Ⅰ卷/2026_地理_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/地理/2026/全国/新高考全国Ⅰ卷/2026_地理_新高考全国Ⅰ卷.docx) · [MD](../archive/地理/2026/全国/新高考全国Ⅰ卷/2026_地理_新高考全国Ⅰ卷.md)
-- 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/地理/2026/全国/新高考全国Ⅱ卷/2026_地理_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/地理/2026/全国/新高考全国Ⅱ卷/2026_地理_新高考全国Ⅱ卷.docx) · [MD](../archive/地理/2026/全国/新高考全国Ⅱ卷/2026_地理_新高考全国Ⅱ卷.md) ⚠ `recalled_version`
+- 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/地理/2026/全国/新高考全国Ⅱ卷/2026_地理_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/地理/2026/全国/新高考全国Ⅱ卷/2026_地理_新高考全国Ⅱ卷.docx) · [MD](../archive/地理/2026/全国/新高考全国Ⅱ卷/2026_地理_新高考全国Ⅱ卷.md) ⚠ `replaced_source_zxxk;zxxk_text_source;supplement_partial_source`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/地理/2026/内蒙古/内蒙古卷/2026_地理_内蒙古卷.pdf) · [DOCX](../archive/地理/2026/内蒙古/内蒙古卷/2026_地理_内蒙古卷.docx) · [MD](../archive/地理/2026/内蒙古/内蒙古卷/2026_地理_内蒙古卷.md)
 - 北京 · 北京卷 — [PDF](../archive/地理/2026/北京/北京卷/2026_地理_北京卷.pdf) · [DOCX](../archive/地理/2026/北京/北京卷/2026_地理_北京卷.docx) · [MD](../archive/地理/2026/北京/北京卷/2026_地理_北京卷.md) ⚠ `supplement;muque_verified_full`
 - 吉林 · 吉林卷 — [PDF](../archive/地理/2026/吉林/吉林卷/2026_地理_吉林卷.pdf) · [DOCX](../archive/地理/2026/吉林/吉林卷/2026_地理_吉林卷.docx) · [MD](../archive/地理/2026/吉林/吉林卷/2026_地理_吉林卷.md)
