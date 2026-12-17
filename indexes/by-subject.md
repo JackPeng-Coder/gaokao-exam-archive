@@ -2178,11 +2178,11 @@
 - 山西 · 陕西卷 — [PDF](../archive/化学/2026/山西/陕西卷/2026_化学_山西陕西卷.pdf) · [DOCX](../archive/化学/2026/山西/陕西卷/2026_化学_山西陕西卷.docx) · [MD](../archive/化学/2026/山西/陕西卷/2026_化学_山西陕西卷.md)
 - 广东 · 广东卷 — [PDF](../archive/化学/2026/广东/广东卷/2026_化学_广东卷.pdf) · [DOCX](../archive/化学/2026/广东/广东卷/2026_化学_广东卷.docx) · [MD](../archive/化学/2026/广东/广东卷/2026_化学_广东卷.md)
 - 广西 · 广西卷 — [PDF](../archive/化学/2026/广西/广西卷/2026_化学_广西卷.pdf) · [DOCX](../archive/化学/2026/广西/广西卷/2026_化学_广西卷.docx) · [MD](../archive/化学/2026/广西/广西卷/2026_化学_广西卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
-- 江苏 · 江苏卷 — [PDF](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.pdf) · [DOCX](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.docx) · [MD](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.md) ⚠ `recalled_version`
+- 江苏 · 江苏卷 — [PDF](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.pdf) · [DOCX](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.docx) · [MD](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.md) ⚠ `replaced_source_zxxk;zxxk_text_source;supplement_partial_source`
 - 江西 · 江西卷 — [PDF](../archive/化学/2026/江西/江西卷/2026_化学_江西卷.pdf) · [DOCX](../archive/化学/2026/江西/江西卷/2026_化学_江西卷.docx) · [MD](../archive/化学/2026/江西/江西卷/2026_化学_江西卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 河北 · 河北卷 — [PDF](../archive/化学/2026/河北/河北卷/2026_化学_河北卷.pdf) · [DOCX](../archive/化学/2026/河北/河北卷/2026_化学_河北卷.docx) · [MD](../archive/化学/2026/河北/河北卷/2026_化学_河北卷.md)
 - 河南 · 河南卷 — [PDF](../archive/化学/2026/河南/河南卷/2026_化学_河南卷.pdf) · [DOCX](../archive/化学/2026/河南/河南卷/2026_化学_河南卷.docx) · [MD](../archive/化学/2026/河南/河南卷/2026_化学_河南卷.md)
-- 浙江 · 浙江卷 — [PDF](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.pdf) · [DOCX](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.docx) · [MD](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.md) ⚠ `recalled_version`
+- 浙江 · 浙江卷 — [PDF](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.pdf) · [DOCX](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.docx) · [MD](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.md) ⚠ `replaced_source_zxxk;zxxk_text_source;supplement_partial_source`
 - 海南 · 海南卷 — [PDF](../archive/化学/2026/海南/海南卷/2026_化学_海南卷.pdf) · [DOCX](../archive/化学/2026/海南/海南卷/2026_化学_海南卷.docx) · [MD](../archive/化学/2026/海南/海南卷/2026_化学_海南卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 湖北 · 湖北卷 — [PDF](../archive/化学/2026/湖北/湖北卷/2026_化学_湖北卷.pdf) · [DOCX](../archive/化学/2026/湖北/湖北卷/2026_化学_湖北卷.docx) · [MD](../archive/化学/2026/湖北/湖北卷/2026_化学_湖北卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 湖南 · 湖南卷 — [PDF](../archive/化学/2026/湖南/湖南卷/2026_化学_湖南卷.pdf) · [DOCX](../archive/化学/2026/湖南/湖南卷/2026_化学_湖南卷.docx) · [MD](../archive/化学/2026/湖南/湖南卷/2026_化学_湖南卷.md)
@@ -2200,7 +2200,7 @@
 - 云南 · 云南卷 — [PDF](../archive/化学/2025/云南/云南卷/2025_化学_云南卷.pdf) · [DOCX](../archive/化学/2025/云南/云南卷/2025_化学_云南卷.docx) · [MD](../archive/化学/2025/云南/云南卷/2025_化学_云南卷.md)
 - 全国 · 全国理综卷·化学 — [PDF](../archive/化学/2025/全国/全国理综卷·化学/2025_化学_全国理综卷·化学.pdf) · [DOCX](../archive/化学/2025/全国/全国理综卷·化学/2025_化学_全国理综卷·化学.docx) · [MD](../archive/化学/2025/全国/全国理综卷·化学/2025_化学_全国理综卷·化学.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/化学/2025/内蒙古/内蒙古卷/2025_化学_内蒙古卷.pdf) · [DOCX](../archive/化学/2025/内蒙古/内蒙古卷/2025_化学_内蒙古卷.docx) · [MD](../archive/化学/2025/内蒙古/内蒙古卷/2025_化学_内蒙古卷.md) ⚠ `watermarked_source`
-- 北京 · 北京卷 — [PDF](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.pdf) · [DOCX](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.docx) · [MD](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.md) ⚠ `recalled_version`
+- 北京 · 北京卷 — [PDF](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.pdf) · [DOCX](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.docx) · [MD](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.md) ⚠ `replaced_source_zxxk;zxxk_text_source;supplement_partial_source`
 - 吉林 · 吉林卷 — [PDF](../archive/化学/2025/吉林/吉林卷/2025_化学_吉林卷.pdf) · [DOCX](../archive/化学/2025/吉林/吉林卷/2025_化学_吉林卷.docx) · [MD](../archive/化学/2025/吉林/吉林卷/2025_化学_吉林卷.md) ⚠ `watermarked_source`
 - 四川 · 四川卷 — [PDF](../archive/化学/2025/四川/四川卷/2025_化学_四川卷.pdf) · [DOCX](../archive/化学/2025/四川/四川卷/2025_化学_四川卷.docx) · [MD](../archive/化学/2025/四川/四川卷/2025_化学_四川卷.md)
 - 天津 · 天津卷 — [PDF](../archive/化学/2025/天津/天津卷/2025_化学_天津卷.pdf) · [DOCX](../archive/化学/2025/天津/天津卷/2025_化学_天津卷.docx) · [MD](../archive/化学/2025/天津/天津卷/2025_化学_天津卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
@@ -2213,7 +2213,7 @@
 - 江苏 · 江苏卷 — [PDF](../archive/化学/2025/江苏/江苏卷/2025_化学_江苏卷.pdf) · [DOCX](../archive/化学/2025/江苏/江苏卷/2025_化学_江苏卷.docx) · [MD](../archive/化学/2025/江苏/江苏卷/2025_化学_江苏卷.md) ⚠ `watermarked_source`
 - 河北 · 河北卷 — [PDF](../archive/化学/2025/河北/河北卷/2025_化学_河北卷.pdf) · [DOCX](../archive/化学/2025/河北/河北卷/2025_化学_河北卷.docx) · [MD](../archive/化学/2025/河北/河北卷/2025_化学_河北卷.md)
 - 河南 · 河南卷 — [PDF](../archive/化学/2025/河南/河南卷/2025_化学_河南卷.pdf) · [DOCX](../archive/化学/2025/河南/河南卷/2025_化学_河南卷.docx) · [MD](../archive/化学/2025/河南/河南卷/2025_化学_河南卷.md)
-- 浙江 · 浙江卷 — [PDF](../archive/化学/2025/浙江/浙江卷/2025_化学_浙江卷.pdf) · [DOCX](../archive/化学/2025/浙江/浙江卷/2025_化学_浙江卷.docx) · [MD](../archive/化学/2025/浙江/浙江卷/2025_化学_浙江卷.md) ⚠ `recalled_version`
+- 浙江 · 浙江卷 — [PDF](../archive/化学/2025/浙江/浙江卷/2025_化学_浙江卷.pdf) · [DOCX](../archive/化学/2025/浙江/浙江卷/2025_化学_浙江卷.docx) · [MD](../archive/化学/2025/浙江/浙江卷/2025_化学_浙江卷.md) ⚠ `replaced_source_zxxk;zxxk_text_source;supplement_partial_source`
 - 海南 · 海南卷 — [PDF](../archive/化学/2025/海南/海南卷/2025_化学_海南卷.pdf) · [DOCX](../archive/化学/2025/海南/海南卷/2025_化学_海南卷.docx) · [MD](../archive/化学/2025/海南/海南卷/2025_化学_海南卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 湖北 · 湖北卷 — [PDF](../archive/化学/2025/湖北/湖北卷/2025_化学_湖北卷.pdf) · [DOCX](../archive/化学/2025/湖北/湖北卷/2025_化学_湖北卷.docx) · [MD](../archive/化学/2025/湖北/湖北卷/2025_化学_湖北卷.md)
 - 湖南 · 湖南卷 — [PDF](../archive/化学/2025/湖南/湖南卷/2025_化学_湖南卷.pdf) · [DOCX](../archive/化学/2025/湖南/湖南卷/2025_化学_湖南卷.docx) · [MD](../archive/化学/2025/湖南/湖南卷/2025_化学_湖南卷.md)

@@ -18,13 +18,13 @@
 | --- | --- | ---: |
 | `watermarked_source` | 上游扫描原卷/OCR 首页出现学科网、雪山学社、微信公众号等第三方水印；本仓库文本版已尽力清理 OCR 水印行，原卷水印请核对 source_url | 418 |
 | `analysis_version` | 首页含「参考答案与试题解析 / 答案与解析」等，疑似解析版而非空白原卷 | 10 |
-| `recalled_version` | 首页标题/说明含「回忆（版）」，为考生回忆整理而非官方原卷 | 14 |
+| `recalled_version` | 首页标题/说明含「回忆（版）」，为考生回忆整理而非官方原卷 | 10 |
 | `title_year_mismatch` | 首页标题明确写出的年份与目录年份不一致（如 2019 年目录下文件实为 2016 年卷） | 7 |
 | `source_uncertain` | 历史文件名标注「来源网络，不确定真实性」（如 1958 安徽数学） | 1 |
 | `region_unknown` | 历史文件名标注「不明」（如 1958 数学一套地区不明） | 1 |
 | `choice_section_note` | 历史文件名含选做/文理选做说明 | 1 |
 
-**本轮补充试卷标记**（共 215 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 215 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 28 套；`jillax_image_ocr_source` 11 套；`gaokzx_catalog` 46 套；`gaokzx_image_ocr_source` 46 套；`renrendoc_catalog` 28 套；`renrendoc_text_source` 28 套；`scsqw_catalog` 1 套；`scsqw_text_source` 1 套；`gztcc_catalog` 12 套；`gztcc_text_source` 7 套；`gztcc_image_ocr_source` 5 套；`zujuan_catalog` 1 套；`zujuan_text_source` 1 套；`sohu_catalog` 1 套；`sohu_text_source` 1 套；`zxxk_catalog` 2 套；`zxxk_text_source` 2 套；`supplement_partial_source` 20 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套；`replaced_source_structured_math` 6 套；`source_structured_latex` 6 套；`mapped_common_paper` 8 套。
+**本轮补充试卷标记**（共 215 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 215 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 28 套；`jillax_image_ocr_source` 11 套；`gaokzx_catalog` 46 套；`gaokzx_image_ocr_source` 46 套；`renrendoc_catalog` 28 套；`renrendoc_text_source` 28 套；`scsqw_catalog` 1 套；`scsqw_text_source` 1 套；`gztcc_catalog` 12 套；`gztcc_text_source` 7 套；`gztcc_image_ocr_source` 5 套；`zujuan_catalog` 1 套；`zujuan_text_source` 1 套；`sohu_catalog` 1 套；`sohu_text_source` 1 套；`zxxk_catalog` 2 套；`zxxk_text_source` 6 套；`supplement_partial_source` 24 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套；`replaced_source_structured_math` 6 套；`source_structured_latex` 6 套；`replaced_source_zxxk` 4 套；`mapped_common_paper` 8 套。
 
 ## 3. 需要重点复核的试卷（非水印、非补充来源类标记）
 
@@ -52,11 +52,7 @@
 | 2842 | 2024 | 化学 | 上海 | 上海卷 | recalled_version | [PDF](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.pdf) |
 | 2914 | 2024 | 地理 | 上海 | 上海卷 | recalled_version | [PDF](../archive/地理/2024/上海/上海卷/2024_地理_上海卷.pdf) |
 | 2971 | 2025 | 化学 | 上海 | 上海卷 | recalled_version | [PDF](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.pdf) |
-| 2974 | 2025 | 化学 | 北京 | 北京卷 | recalled_version | [PDF](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.pdf) |
-| 2985 | 2025 | 化学 | 浙江 | 浙江卷 | recalled_version | [PDF](../archive/化学/2025/浙江/浙江卷/2025_化学_浙江卷.pdf) |
 | 3048 | 2025 | 地理 | 上海 | 上海卷 | recalled_version | [PDF](../archive/地理/2025/上海/上海卷/2025_地理_上海卷.pdf) |
-| 3100 | 2026 | 化学 | 江苏 | 江苏卷 | recalled_version | [PDF](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.pdf) |
-| 3103 | 2026 | 化学 | 浙江 | 浙江卷 | recalled_version | [PDF](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.pdf) |
 | 3111 | 2026 | 生物 | 全国 | 新高考全国Ⅰ卷 | recalled_version | [PDF](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.pdf) |
 | 3143 | 2026 | 历史 | 全国 | 新高考全国Ⅱ卷 | recalled_version | [PDF](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.pdf) |
 | 3144 | 2026 | 历史 | 全国 | 福建卷 | recalled_version | [PDF](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.pdf) |
