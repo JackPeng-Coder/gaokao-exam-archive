@@ -1,5 +1,5 @@
 {
- "verified_at": "2026-12-17 14:00:59",
+ "verified_at": "2026-12-17 14:06:26",
  "total": 3385,
  "pdf_ok": 3385,
  "docx_ok": 3385,
@@ -12,7 +12,7 @@
  "totals": {
   "pdf_bytes": 651556546,
   "docx_bytes": 153193410,
-  "md_bytes": 45287326,
+  "md_bytes": 45287372,
   "pdf_pages": 15521,
   "pdf_chars": 21194846,
   "pdf_images": 0,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 14:00:19",
+ "generated_at": "2026-12-17 14:05:44",
  "total_papers": 3385,
  "years": [
   1952,
@@ -740,7 +740,7 @@
   "analysis_version": 10,
   "replaced_source_structured_math": 6,
   "source_structured_latex": 6,
-  "mapped_common_paper": 7,
+  "mapped_common_paper": 8,
   "title": 7,
   "recalled_version": 14,
   "replaced_source_qingshuo": 2,
@@ -771,8 +771,8 @@
   "zxxk_text_source": 2
  },
  "missing_hist": [],
- "upstream_missing_cells": 129,
- "upstream_coverage_cells": 5172,
+ "upstream_missing_cells": 128,
+ "upstream_coverage_cells": 5173,
  "upstream_total_cells": 5301,
  "build": {
   "ok": 3385,
@@ -802,8 +802,8 @@
   "total_pdf_images": 0,
   "total_pdf_bytes": 651556546,
   "total_docx_bytes": 153193410,
-  "total_md_bytes": 45287326,
-  "total_bytes": 850037282,
+  "total_md_bytes": 45287372,
+  "total_bytes": 850037328,
   "total_pages_actual": 25322
  },
  "total_pages_manifest": 25322,
@@ -816,7 +816,7 @@
  "original_missing_cells": 363,
  "supplement_papers": 215,
  "supplement_filled_cells": 218,
- "coverage_gain_pct": 4.43,
+ "coverage_gain_pct": 4.45,
  "supplement_by_subject": {
   "地理": 35,
   "数学": 18,
@@ -874,12 +874,12 @@
    "重庆"
   ]
  ],
- "mapped_common_cells": 17,
+ "mapped_common_cells": 18,
  "mapped_common_by_subject": {
   "化学": 3,
   "生物": 3,
   "政治": 4,
-  "历史": 3,
+  "历史": 4,
   "地理": 4
  },
  "gaokzx_papers": 46,
