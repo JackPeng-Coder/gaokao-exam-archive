@@ -1,0 +1,515 @@
+# -*- coding: utf-8 -*-
+"""Step 4: generate README, subject/year/region/full indexes and coverage/quality docs."""
+import os, sys, json, csv, time, collections, urllib.parse
+sys.path.insert(0, os.path.dirname(__file__))
+from common import *
+
+sys.stdout.reconfigure(encoding='utf-8')
+
+
+def fmt_bytes(n):
+    n = float(n or 0)
+    if n >= 1e9:
+        return f'{n/1e9:.2f} GB'
+    if n >= 1e6:
+        return f'{n/1e6:.1f} MB'
+    return f'{n/1e3:.0f} KB'
+
+
+def ulink(path):
+    # keep CJK readable in Markdown source; only encode characters that break Markdown links
+    return (path.replace('%', '%25').replace(' ', '%20').replace('(', '%28')
+            .replace(')', '%29').replace('#', '%23').replace('?', '%3F'))
+
+
+def plinks(r, prefix=''):
+    return f"[PDF]({prefix}{ulink(r['pdf_path'])}) · [DOCX]({prefix}{ulink(r['docx_path'])}) · [MD]({prefix}{ulink(r['md_path'])})"
+
+
+def plabel(r):
+    if r['kind'] == 'dee':
+        extra = '' if r['coverage_regions'] in ('全国', r['area']) else f"，{r['coverage_regions']}"
+        return f"{r['area']} · {r['paper_type']}{extra}"
+    return f"{r['area']} · {r['paper_type']}"
+
+
+def mlist(r, prefix='', show_subject=False):
+    subj = f"{r['subject']} · " if show_subject else ''
+    flags = f" ⚠`{r['quality_flags']}`" if r['quality_flags'] else ''
+    return f"- {r['year']} · {subj}{plabel(r)} — {plinks(r, prefix)}{flags}"
+
+
+def main():
+    records = load_records()
+    stats = json.load(open(os.path.join(CATALOG, 'stats.json'), encoding='utf-8'))
+    built = [r for r in records if r.get('built', True)]
+    total = len(records)
+    mdcounts = collections.Counter(r.get('md_ocr', '') for r in records)
+    n_ocr_hist = mdcounts.get('pymupdf+rapidocr', 0)
+    n_hist_text = sum(v for k, v in mdcounts.items() if k in ('pymupdf', 'pymupdf-textlayer'))
+    text_pages = stats.get('text_pdf_pages', 0)
+    total_pdf_chars = stats.get('total_pdf_chars', 0)
+    b = stats.get('build', {})
+    ensure_dir(os.path.join(ROOT, 'indexes'))
+    ensure_dir(os.path.join(ROOT, 'docs'))
+    by_year = collections.defaultdict(list)
+    by_subject = collections.defaultdict(list)
+    by_area = collections.defaultdict(list)
+    for r in records:
+        by_year[r['year']].append(r)
+        by_subject[r['subject']].append(r)
+        by_area[r['area']].append(r)
+
+    # ============ subject READMEs ============
+    for subj in SUBJECTS:
+        rs = by_subject[subj]
+        ymin, ymax = min(r['year'] for r in rs), max(r['year'] for r in rs)
+        lines = [f"# {subj} · 历年高考真题", '',
+                 f"共 **{len(rs)}** 套，覆盖 **{ymin}–{ymax}** 年。每套试卷提供 `PDF`（文本重排 · 可检索）、`DOCX`（可编辑文本版）、`MD`（可检索 Markdown）三种**纯文字**格式，三者同源排版。",
+                 '', '> 目录结构：`<年份>/<地区>/<卷种>/<年份_科目_卷种>.{pdf,docx,md}`。质检查询请看 [完整目录](../../indexes/full-catalog.md) 与 [质检说明](../../docs/QUALITY.md)。', '']
+        cy = collections.Counter(r['year'] for r in rs)
+        lines.append('## 年份速览')
+        lines.append('')
+        lines.append(' | '.join(f"[{y}](#y{y})（{cy[y]}）" for y in sorted(cy)))
+        lines.append('')
+        for y in sorted(cy):
+            lines.append(f'<a id="y{y}"></a>')
+            lines.append(f"## {y} 年（{cy[y]} 套）")
+            lines.append('')
+            for r in sorted(by_year[y], key=lambda x: (SUBJECT_ORDER.get(x['subject'], 99), x['area'], x['paper_type'], x['slug'])):
+                if r['subject'] != subj:
+                    continue
+                rel_pdf = r['pdf_path'][len(f'archive/{subj}/'):]
+                rel_md = r['md_path'][len(f'archive/{subj}/'):]
+                rel_docx = r['docx_path'][len(f'archive/{subj}/'):]
+                flag = f" ⚠ `{r['quality_flags']}`" if r['quality_flags'] else ''
+                lines.append(f"- **{plabel(r)}** — [PDF]({ulink(rel_pdf)}) · [DOCX]({ulink(rel_docx)}) · [MD]({ulink(rel_md)}) · {r['pages']} 页{flag}")
+            lines.append('')
+        open(os.path.join(ARCHIVE, subj, 'README.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(lines))
+        open(os.path.join(ARCHIVE, subj, 'README.md'), 'a', encoding='utf-8', newline='\n').write('\n')
+
+    # ============ indexes/by-subject.md ============
+    lines = ['# 按科目浏览', '', '共 9 个科目；每套试卷列出 PDF / DOCX / MD 三种格式。返回 [索引首页](README.md) · [仓库首页](../README.md)。', '']
+    for subj in SUBJECTS:
+        rs = by_subject[subj]
+        lines.append(f'<a id="{subj}"></a>')
+        lines.append(f"## {subj}（{len(rs)} 套）")
+        lines.append('')
+        lines.append('科目说明：[archive/' + subj + '/README.md](' + '../archive/' + ulink(subj) + '/README.md)')
+        lines.append('')
+        for y in sorted(set(r['year'] for r in rs), reverse=True):
+            lines.append(f"### {y} 年")
+            lines.append('')
+            for r in sorted(by_year[y], key=lambda x: (x['area'], x['paper_type'], x['slug'])):
+                if r['subject'] != subj:
+                    continue
+                flag = f" ⚠ `{r['quality_flags']}`" if r['quality_flags'] else ''
+                lines.append(f"- {plabel(r)} — {plinks(r, '../')}{flag}")
+            lines.append('')
+    open(os.path.join(ROOT, 'indexes', 'by-subject.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(lines))
+
+    # ============ indexes/by-year.md ============
+    lines = ['# 按年份浏览', '', '返回 [索引首页](README.md) · [仓库首页](../README.md)。', '',
+             '## 年份总览', '', '| 年份 | 套数 | ' + ' | '.join(SUBJECTS) + ' |', '| ---: | ---: | ' + ' | '.join(['---:'] * 9) + ' |']
+    sy = collections.Counter((r['subject'], r['year']) for r in records)
+    for y in sorted(by_year, reverse=True):
+        lines.append(f"| [{y}](#y{y}) | {len(by_year[y])} | " + ' | '.join(str(sy.get((s, y), 0)) for s in SUBJECTS) + ' |')
+    lines.append('')
+    for y in sorted(by_year, reverse=True):
+        lines.append(f'<a id="y{y}"></a>')
+        lines.append(f"## {y} 年（{len(by_year[y])} 套）")
+        lines.append('')
+        for subj in SUBJECTS:
+            rs = [r for r in by_year[y] if r['subject'] == subj]
+            if not rs:
+                continue
+            lines.append(f"### {subj}（{len(rs)}）")
+            lines.append('')
+            for r in sorted(rs, key=lambda x: (x['area'], x['paper_type'], x['slug'])):
+                flag = f" ⚠ `{r['quality_flags']}`" if r['quality_flags'] else ''
+                lines.append(f"- {plabel(r)} — {plinks(r, '../')}{flag}")
+            lines.append('')
+    open(os.path.join(ROOT, 'indexes', 'by-year.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(lines))
+
+    # ============ indexes/full-catalog.md ============
+    lines = ['# 完整目录（全部试卷）', '',
+             f"共 **{total}** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。", '',
+             '返回 [索引首页](README.md) · [仓库首页](../README.md)。', '',
+             '| # | 年份 | 科目 | 地区 | 卷种 | 页数 | PDF | DOCX | MD | 质检标记 |',
+             '| ---: | ---: | --- | --- | --- | ---: | --- | --- | --- | --- |']
+    for r in records:
+        flags = r['quality_flags'].replace(';', ' ') if r['quality_flags'] else '—'
+        lines.append(f"| {r['seq']} | {r['year']} | {r['subject']} | {r['area']} | {r['paper_type']} | {r['pages']} | "
+                     f"[PDF](../{ulink(r['pdf_path'])}) | [DOCX](../{ulink(r['docx_path'])}) | [MD](../{ulink(r['md_path'])}) | {flags} |")
+    open(os.path.join(ROOT, 'indexes', 'full-catalog.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(lines) + '\n')
+
+    # ============ indexes/by-region.md ============
+    cov = read_csv(os.path.join(CATALOG, 'coverage_matrix.csv'))
+    cov_by_region = collections.defaultdict(lambda: collections.Counter())
+    for c in cov:
+        st = c['状态']
+        if st in ('missing', 'placeholder'):
+            cov_by_region[c['地区']]['missing'] += 1
+        elif st == 'analysis_only':
+            cov_by_region[c['地区']]['analysis_only'] += 1
+        else:
+            cov_by_region[c['地区']]['covered'] += 1
+        cov_by_region[c['地区']]['total'] += 1
+    miss = read_csv(os.path.join(CATALOG, 'missing_or_partial.csv'))
+    miss_by_region = collections.defaultdict(list)
+    for m in miss:
+        miss_by_region[m['地区']].append(m)
+    lines = ['# 按地区浏览', '',
+             '2008–2026 年九科覆盖情况来自上游 `coverage_matrix.csv`（每省 19 年 × 9 科 = 171 格；全国卷作为公共卷映射到各省格）。「本库实收」为本仓库实际归档的独立试卷数（跨省共用卷计入 `全国`，不重复计入各省）。', '',
+             '返回 [索引首页](README.md) · [仓库首页](../README.md)。', '',
+             '| 地区 | 2008–2026 覆盖格 | 覆盖率 | 缺失/占位 | 本库实收套数 | 其中 1952–2007 |', '| --- | ---: | ---: | ---: | ---: | ---: |']
+    provinces_sorted = sorted(PROVINCES, key=lambda p: (-cov_by_region[p]['covered'], p))
+    for p in provinces_sorted:
+        c = cov_by_region[p]
+        rs = by_area.get(p, [])
+        hist_n = sum(1 for r in rs if r['year'] < 2008)
+        rate = f"{c['covered']/c['total']*100:.1f}%" if c['total'] else '—'
+        lines.append(f"| [{p}](#{REGION_CODES.get(p, 'x')}) | {c['covered']}/{c['total']} | {rate} | {c['missing'] + c['analysis_only']} | {len(rs)} | {hist_n} |")
+    other_areas = sorted(a for a in by_area if a not in PROVINCES and a != '全国')
+    lines.append('')
+    lines.append(f"另有全国卷及跨省/历史地区：`全国`（{len(by_area.get('全国', []))} 套）" + ''.join(f"、`{a}`（{len(by_area[a])} 套）" for a in other_areas) + '。')
+    lines.append('')
+    for p in provinces_sorted + ['全国'] + other_areas:
+        c = cov_by_region.get(p, collections.Counter())
+        lines.append(f'<a id="{REGION_CODES.get(p, p)}"></a>')
+        lines.append(f"## {p}" + (f"（2008–2026 覆盖 {c['covered']}/{c['total']} 格，缺失/占位 {c['missing']} 格）" if c['total'] else ''))
+        lines.append('')
+        rs = by_area.get(p, [])
+        if rs:
+            yrs = sorted(set(r['year'] for r in rs))
+            lines.append(f"本库实收 **{len(rs)}** 套，年份：{', '.join(map(str, yrs))}。")
+            lines.append('')
+            lines.append('- 查看该地区试卷：' + ' · '.join(f"[{s}](../archive/{ulink(s)}/README.md)" for s in SUBJECTS if any(r['subject'] == s for r in rs)))
+            lines.append('')
+        if p in miss_by_region:
+            g = collections.Counter((m['年份'], m['科目']) for m in miss_by_region[p])
+            lines.append('缺失/占位格（年份-科目，括号内为状态）：' + '；'.join(f"{y}-{s}（{'/'.join(sorted(set(m['状态'] for m in miss_by_region[p] if m['年份'] == y and m['科目'] == s)))}）" for (y, s) in sorted(g)))
+            lines.append('')
+    open(os.path.join(ROOT, 'indexes', 'by-region.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(lines))
+
+    # ============ indexes/README.md ============
+    idx = f"""# 索引总览
+
+- [按科目浏览](by-subject.md)：九科各自按年份列出全部试卷（PDF / DOCX / MD）。
+- [按年份浏览](by-year.md)：1952–2026 年逐年列出，含年份 × 科目总览表。
+- [按地区浏览](by-region.md)：31 个省级地区 + 全国 + 历史跨省卷，附 2008–2026 覆盖与缺失格。
+- [完整目录](full-catalog.md)：{total} 套试卷的一张大表（序号、元数据、三格式链接、质检标记）。
+- 各科入口：{' · '.join(f'[{s}](../archive/{s}/README.md)' for s in SUBJECTS)}
+- 机器可读目录：[`catalog/papers.csv`](../catalog/papers.csv) · 覆盖率矩阵：[`catalog/coverage_matrix.csv`](../catalog/coverage_matrix.csv) · 缺口清单：[`catalog/missing_or_partial.csv`](../catalog/missing_or_partial.csv)
+
+返回 [仓库首页](../README.md)。
+"""
+    open(os.path.join(ROOT, 'indexes', 'README.md'), 'w', encoding='utf-8', newline='\n').write(idx)
+
+    # ============ docs/COVERAGE.md ============
+    syear = read_csv(os.path.join(CATALOG, 'summary_by_year_subject.csv'))
+    yr_tot = collections.defaultdict(lambda: collections.Counter())
+    for r in syear:
+        y = int(r['年份']); s = r['科目']
+        yr_tot[y]['total'] += int(r['总格数']); yr_tot[y]['covered'] += int(r['已覆盖']); yr_tot[y]['missing'] += int(r['缺失']); yr_tot[y]['analysis'] += int(r['仅解析'])
+        yr_tot[y][s] = int(r['已覆盖'])
+    cov_ok = sum(collections.Counter(c['状态'] for c in cov).values()) and (sum(1 for c in cov if c['状态'] not in ('missing', 'placeholder', 'analysis_only')))
+    cov_missing = sum(1 for c in cov if c['状态'] in ('missing', 'placeholder'))
+    cov_analysis = sum(1 for c in cov if c['状态'] == 'analysis_only')
+    lines = ['# 覆盖范围与缺口报告', '',
+             f"生成时间：{time.strftime('%Y-%m-%d')}。数据口径：本仓库实收独立试卷 {total} 套（全部具备纯文字版 PDF/DOCX/MD）；2008–2026 覆盖矩阵来自 biabwish/gaokao-papers-index。", '',
+             '## 1. 总览', '',
+             '| 范围 | 科目 | 覆盖情况 | 实收独立试卷 |', '| --- | --- | --- | ---: |',
+             f"| 1952–2007 | 数学、物理 | 1952–1965 全国卷及 1958 分省卷、1977 恢复高考各省卷、1980s–2007 全国/分省卷、2000–2007 春季高考等；1966–1976 停招 | {sum(1 for r in records if r['year'] < 2008)} |",
+             f"| 2008–2026 | 语文、数学、英语、物理、化学、生物、政治、历史、地理 | 覆盖矩阵 {cov_ok + cov_analysis + cov_missing} 格：已覆盖 {cov_ok}（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）、仅解析 {cov_analysis}、缺失/占位 {cov_missing}（{cov_missing/(cov_ok+cov_analysis+cov_missing)*100:.2f}%） | {sum(1 for r in records if r['year'] >= 2008)} |",
+             f"| **合计** | 九科（历史仅数理） | 1952–2026（不含停招期） | **{total}** |", '',
+             '> 说明：覆盖矩阵的「格」是「年份 × 科目 × 省级地区」；通用全国卷只保存一份但映射到多个省份格，因此「已覆盖格数」远大于独立试卷数。缺失格不代表该考试不存在，而是本仓库/上游尚未收录到可用的完整原卷。', '',
+             '## 2. 2008–2026 年：按年份', '',
+             '| 年份 | 应覆盖格 | 已覆盖 | 仅解析 | 缺失/占位 | 缺失率 | 本库独立试卷 |', '| ---: | ---: | ---: | ---: | ---: | ---: | ---: |']
+    for y in sorted(yr_tot):
+        t = yr_tot[y]
+        lines.append(f"| {y} | {t['total']} | {t['covered']} | {t['analysis']} | {t['missing']} | {t['missing']/t['total']*100:.2f}% | {len(by_year.get(y, []))} |")
+    lines += ['', '## 3. 2008–2026 年：年份 × 科目（已覆盖格数 / 应覆盖格数）', '',
+              '| 年份 | ' + ' | '.join(SUBJECTS) + ' | 合计 |', '| ---: | ' + ' | '.join(['---:'] * 9) + ' | ---: |']
+    for y in sorted(yr_tot):
+        t = yr_tot[y]
+        lines.append(f"| {y} | " + ' | '.join(f"{t.get(s, 0)}/31" for s in SUBJECTS) + f" | {t['covered']}/{t['total']} |")
+    lines += ['', '## 4. 2008–2026 年：按科目', '', '| 科目 | 覆盖格 | 缺失/占位格 | 缺失率 | 独立试卷数 |', '| --- | ---: | ---: | ---: | ---: |']
+    subj_cov = collections.defaultdict(lambda: [0, 0])
+    for c in cov:
+        if c['状态'] in ('missing', 'placeholder', 'analysis_only'):
+            subj_cov[c['科目']][1] += 1
+        else:
+            subj_cov[c['科目']][0] += 1
+    for s in SUBJECTS:
+        a, m = subj_cov[s]
+        lines.append(f"| {s} | {a} | {m} | {m/(a+m)*100:.2f}% | {sum(1 for r in records if r['subject'] == s and r['year'] >= 2008)} |")
+    lines += ['', '## 5. 缺失/占位格明细（按年份 × 科目 汇总）', '',
+              '完整逐格清单见 [`catalog/missing_or_partial.csv`](../catalog/missing_or_partial.csv)（含缺失与占位来源说明）。', '',
+              '| 年份 | 科目 | 格数 | 状态 | 涉及地区 |', '| ---: | --- | ---: | --- | --- |']
+    grp = collections.defaultdict(list)
+    for m in miss:
+        grp[(int(m['年份']), m['科目'])].append(m)
+    for (y, s) in sorted(grp, key=lambda k: (k[0], SUBJECT_ORDER.get(k[1], 99))):
+        ms = grp[(y, s)]
+        sts = '/'.join(sorted(set(x['状态'] for x in ms)))
+        regions = '、'.join(x['地区'] for x in ms)
+        lines.append(f"| {y} | {s} | {len(ms)} | {sts} | {regions} |")
+    lines += ['', '## 6. 1952–2007 年（数学、物理）逐年覆盖', '', '| 年份 | 数学 | 物理 |', '| ---: | ---: | ---: |']
+    hist_pairs = collections.Counter((r['year'], r['subject']) for r in records if r['year'] < 2008)
+    for y in sorted(set(r['year'] for r in records if r['year'] < 2008)):
+        lines.append(f"| {y} | {hist_pairs.get((y, '数学'), 0)} | {hist_pairs.get((y, '物理'), 0)} |")
+    lines += ['', '## 7. 尚未纳入 / 下一步补全', '',
+              '- **2008–2026 缺失/占位格**：优先补全 2008–2011 年早期地方卷，以及 2024–2026 年部分自主命题选考科目（政治、历史、地理等）。',
+              '- **1952–2007 年其他科目**：语文、英语（1977 年起）、化学、生物、政治、历史、地理等早期全国/分省卷尚未系统纳入；可参考 [SOURCES.md](../SOURCES.md) 第 4 节列出的开源项目继续补全。',
+              '- **答案与评分细则**：当前目录以完整试卷文本为主，未系统收录参考答案、评分细则和听力音频（英语听力音频未纳入本仓库）。',
+              '- **质量复核**：详见 [QUALITY.md](QUALITY.md)；`title_year_*`、`analysis_version`、`recalled_version`、`source_uncertain` 等标记的试卷建议优先用其他公开来源替换。', '']
+    open(os.path.join(ROOT, 'docs', 'COVERAGE.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(lines))
+
+    # ============ docs/QUALITY.md ============
+    qr = read_csv(os.path.join(CATALOG, 'quality_report.csv'))
+    flag_count = collections.Counter()
+    flag_items = collections.defaultdict(list)
+    for q in qr:
+        for f in q['flags'].split(';'):
+            if not f:
+                continue
+            key = 'title_year_mismatch' if f.startswith('title_year_') else f
+            flag_count[key] += 1
+            flag_items[key].append((q, f))
+    lines = ['# 质量说明与质检标记', '',
+             '## 1. 三种格式的定位与保真度', '',
+             '| 格式 | 定位 | 保真度 | 使用建议 |', '| --- | --- | --- | --- |',
+             '| `.pdf` | 可检索文本 PDF | 由纯文本 blocks 排版生成：A4 页面、宋体/黑体/楷体（子集嵌入）、页眉页脚与页码、标题/分隔线/表格；文字可选可搜；**不嵌入任何扫描页或位图** | 打印、阅读、全文检索（首选） |',
+             '| `.docx` | 可编辑文本 DOCX | 与 PDF 同源的可编辑 Word：A4 页面、宋体/Times New Roman 正文、黑体标题、页眉页脚与 PAGE/NUMPAGES 域、表格；**不含整页图片** | 二次编辑、批注、教师组卷、复制粘贴 |',
+             f'| `.md` | 可检索 Markdown | 与 PDF/DOCX 同源的纯文本 Markdown：YAML 元数据、`### 第 N 页` 分页标记、表格/小标题；2008–2026 来自上游 OCR/pypdf 文本，1952–2007 中 {n_hist_text} 套为 PDF 文本层、{n_ocr_hist} 套为 RapidOCR 文本 | 全文检索、版本管理、AI/语料处理、快速浏览 |', '',
+             '> **纯文字版说明**：本仓库的 PDF / DOCX / MD **全部为文字版**，不包含扫描图片或整页截图。三种格式由同一份文本 blocks 生成，因此内容一致。也因此，原卷中的几何图、地图、实验装置图、化学结构式与复杂公式无法以图片形式呈现——OCR 文本对公式/上下标/图形题可能有错漏，需核对原始来源（每条记录均保留 `source_url`）。', '',
+             '## 2. 自动质检标记汇总', '',
+             '质检规则基于上游 OCR Markdown 首页文本与历史文件名启发式判断，仅为复核提示，**不是定论**。完整清单见 [`catalog/quality_report.csv`](../catalog/quality_report.csv)。', '',
+             '| 标记 | 含义 | 涉及试卷数 |', '| --- | --- | ---: |',
+             f"| `watermarked_source` | 上游扫描原卷/OCR 首页出现学科网、雪山学社、微信公众号等第三方水印；本仓库文本版已尽力清理 OCR 水印行，原卷水印请核对 source_url | {flag_count.get('watermarked_source', 0)} |",
+             f"| `analysis_version` | 首页含「参考答案与试题解析 / 答案与解析」等，疑似解析版而非空白原卷 | {flag_count.get('analysis_version', 0)} |",
+             f"| `recalled_version` | 首页标题/说明含「回忆（版）」，为考生回忆整理而非官方原卷 | {flag_count.get('recalled_version', 0)} |",
+             f"| `title_year_mismatch` | 首页标题明确写出的年份与目录年份不一致（如 2019 年目录下文件实为 2016 年卷） | {flag_count.get('title_year_mismatch', 0)} |",
+             f"| `source_uncertain` | 历史文件名标注「来源网络，不确定真实性」（如 1958 安徽数学） | {flag_count.get('source_uncertain', 0)} |",
+             f"| `region_unknown` | 历史文件名标注「不明」（如 1958 数学一套地区不明） | {flag_count.get('region_unknown', 0)} |",
+             f"| `choice_section_note` | 历史文件名含选做/文理选做说明 | {flag_count.get('choice_section_note', 0)} |", '',
+             '## 3. 需要重点复核的试卷（非水印类标记）', '',
+             '| 序号 | 年份 | 科目 | 地区 | 卷种 | 标记 | 文件 |', '| ---: | ---: | --- | --- | --- | --- | --- |']
+    seen = set()
+    for q in qr:
+        fl = [f for f in q['flags'].split(';') if f and f != 'watermarked_source']
+        if not fl or q['seq'] in seen:
+            continue
+        seen.add(q['seq'])
+        lines.append(f"| {q['seq']} | {q['year']} | {q['subject']} | {q['area']} | {q['paper_type']} | {'; '.join(fl)} | [PDF](../{ulink(q['pdf_path'])}) |")
+    lines += ['', '## 4. 其他已知限制', '',
+              '- **OCR 文字**：数学公式、上下标、分式、化学式与有机结构式在 OCR 文本中常有错漏或顺序错乱；不要以 MD 作为公式依据，请以 PDF/DOCX 为准。',
+              f'- **历史扫描卷的文本来源**：1952–2007 年 508 套数学/物理中，{n_hist_text} 套有 PDF 文本层可直接提取，{n_ocr_hist} 套纯扫描卷（含 1977 年各省卷等）由 RapidOCR 逐页识别；全部 {total} 套均已生成文字版 MD/DOCX/PDF。早期扫描件印刷模糊、公式多，OCR 错漏率高于现代试卷。',
+              '- **不保留扫描原件**：为贯彻「全部文字版」要求，本仓库不存放上游扫描 PDF 或页面图片；如需核对原卷版式、插图与原始字体，请通过每条记录的 `source_url` 访问上游原件。',
+              '- **上游版本差异**：同一套全国卷在不同省份的扫描件清晰度/水印可能不同；本库按上游目录保留一份，不做多版本合并。',
+              '- **历史卷来源**：1952–2007 年数学、物理来自 deekur 项目，其中 1958 年安徽卷已标注来源存疑，1958 年一套数学卷地区不明；1977 年各省卷包含部分地市初试卷/预选卷，命名中已保留说明。',
+              '- **反馈**：发现错配、缺页、解析版误标为原卷等问题，请提交 GitHub Issue 并注明 `catalog/papers.csv` 中的 `seq` 或文件路径。', '']
+    open(os.path.join(ROOT, 'docs', 'QUALITY.md'), 'w', encoding='utf-8', newline='\n').write('\n'.join(lines))
+
+    # ============ catalog/README.md ============
+    catreadme = f"""# 目录数据说明（catalog）
+
+| 文件 | 说明 |
+| --- | --- |
+| `papers.csv` | 本仓库总目录（{total} 行）：`seq,id,year,subject,area,paper_type,scope,exam_mode,comprehensive,coverage_regions,pages,quality_flags,notes,display_title,rel_dir,slug,pdf_path,docx_path,md_path,formats,built,text_built,pdf_mode,docx_mode,md_ocr,text_pdf_pages,pdf_chars,pdf_images,body_chars,pdf_bytes,docx_bytes,md_bytes,source_repo,source_path,source_url,ocr_source` |
+| `coverage_matrix.csv` | 上游 biabwish 2008–2026 年「年份 × 科目 × 地区」覆盖矩阵（5,301 行，含状态/范围/卷型/建议路径） |
+| `missing_or_partial.csv` | 上游缺失/占位/仅解析格清单（364 行：missing 312、placeholder 51、analysis_only 1） |
+| `summary_by_year_subject.csv` | 上游按年份×科目汇总的应覆盖/已覆盖/缺失格数 |
+| `region_paper_type_history.csv` | 各地区逐年高考模式与语数外/综合选考卷型变迁（589 行） |
+| `upstream_biabwish_manifest.csv` | 上游 2008–2026 年 2,662 套完整试卷的原始清单 |
+| `quality_report.csv` | 带自动质检标记的试卷清单 |
+| `stats.json` | 汇总统计（年份、科目、地区、来源、构建大小、质检计数） |
+
+字段取值说明：
+
+- `quality_flags`：分号分隔。`title_year_YYYY` 表示首页标题年份为 YYYY 且与目录年份不一致；其余见 `docs/QUALITY.md`。
+- `pdf_mode`：`text_rewrite`（由文本 blocks 排版生成的纯文字 PDF，当前全部记录）。
+- `docx_mode`：`text_rewrite`（由同一文本源生成的可编辑 DOCX，当前全部记录）。
+- `text_pdf_pages` / `pdf_chars` / `pdf_images`：文本 PDF 的排版页数、可提取字符数、内嵌位图数（应为 0）。
+- `md_ocr`：文本来源。`pypdf` / `rapidocr`（2008–2026 上游 OCR）、`pymupdf`（历史卷文本层）、`pymupdf+rapidocr`（含 1977 等历史纯扫描卷 OCR）、`pymupdf-textlayer`。
+- `built` / `text_built`：三格式是否已生成并通过校验。
+
+许可与来源：见 [`SOURCES.md`](../SOURCES.md) 与 [`NOTICE.md`](../NOTICE.md)。
+"""
+    open(os.path.join(CATALOG, 'README.md'), 'w', encoding='utf-8', newline='\n').write(catreadme)
+
+    # ============ root README.md ============
+    latest = max(by_year)
+    feat_years = [2026, 2025, 2024]
+    feat = []
+    for y in feat_years:
+        for r in sorted(by_year[y], key=lambda x: (SUBJECT_ORDER.get(x['subject'], 99), x['area'], x['paper_type'])):
+            if r['area'] == '全国' and r['paper_type'] in ('新高考全国Ⅰ卷', '新课标全国Ⅰ卷', '全国甲卷', '全国乙卷'):
+                feat.append(r)
+    feat = feat[:9]
+    if len(feat) < 9:
+        feat = [r for r in by_year[latest] if r['area'] == '全国'][:9]
+    total_size = fmt_bytes((b.get('total_pdf_bytes', 0) + b.get('total_docx_bytes', 0) + b.get('total_md_bytes', 0)))
+    root = f"""# 中国高考真题档案库 · Gaokao Exam Archive
+
+> **1952–2026 年 · 九科 · 全国卷与各省自主命题卷 · 每套试卷均提供 Markdown / DOCX / PDF 三种纯文字版**
+>
+> 按「科目 → 年份 → 地区 → 卷种」统一分类；三种格式同源排版，**全部为可检索、可编辑的文字版，不含扫描图片或整页截图**。PDF 嵌入宋体/黑体/楷体，DOCX 可直接编辑，MD 为纯文本源。
+
+[![Papers](https://img.shields.io/badge/Papers-{total}-blue)](#-数据总览)
+[![Formats](https://img.shields.io/badge/Formats-PDF%20%7C%20DOCX%20%7C%20MD-green)](#-三种格式)
+[![Years](https://img.shields.io/badge/Years-1952--2026-orange)](#-数据总览)
+[![Subjects](https://img.shields.io/badge/Subjects-9-red)](#-数据总览)
+[![Notice](https://img.shields.io/badge/Use-Educational%20%26%20Research-lightgrey)](NOTICE.md)
+
+## 📊 数据总览
+
+| 项目 | 数量 |
+| --- | ---: |
+| 完整试卷（全部具备文字版 PDF + DOCX + MD） | **{total} 套** |
+| 原卷页数（目录记录） | 约 **{stats['total_pages']:,} 页** |
+| 文本重排 PDF 实际页数 | **{text_pages:,} 页**（按 A4 文本流重新分页） |
+| PDF 可检索字符总数 | 约 **{total_pdf_chars/1e4:.0f} 万字符**（内嵌位图 0 张） |
+| 年份范围 | **1952–2026**（1966–1976 年高考停招） |
+| 2008–2026：九科 × 31 省 × 19 年覆盖矩阵 | **{cov_ok}/{cov_ok + cov_analysis + cov_missing} 格（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）** |
+| 2008–2026：独立试卷 | **{sum(1 for r in records if r['year'] >= 2008)} 套**（九科：语文、数学、英语、物理、化学、生物、政治、历史、地理） |
+| 1952–2007：历史试卷 | **{sum(1 for r in records if r['year'] < 2008)} 套**（数学 351 套、物理 157 套） |
+| 仓库内文件体积（PDF + DOCX + MD） | 约 {total_size} |
+| 最后重建 | {time.strftime('%Y-%m-%d')} |
+
+### 各科入口
+
+| 科目 | 套数 | 年份覆盖 | 入口 |
+| --- | ---: | --- | --- |
+"""
+    for s in SUBJECTS:
+        rs = by_subject[s]
+        root += f"| **{s}** | {len(rs)} | {min(r['year'] for r in rs)}–{max(r['year'] for r in rs)} | [科目索引](archive/{s}/README.md) · [按年浏览](indexes/by-subject.md#{s}) |\n"
+    root += f"""
+### 年份 × 科目速览（2008–2026，独立试卷数）
+
+| 年份 | {' | '.join(SUBJECTS)} | 合计 |
+| ---: | {' | '.join(['---:'] * 9)} | ---: |
+"""
+    for y in range(2008, 2027):
+        if y in yr_tot:
+            root += f"| [{y}](indexes/by-year.md#y{y}) | " + ' | '.join(str(sy.get((s, y), 0)) for s in SUBJECTS) + f" | {len(by_year.get(y, []))} |\n"
+    root += f"""
+### 历史长卷（1952–2007）
+
+- 覆盖 **1952–1965** 统一高考全国卷与 1958 年分省卷、**1977** 恢复高考各省卷（含部分地市初试/预选）、**1978–2007** 全国卷与分省卷、**2000–2007** 春季高考（数学、物理）。
+- 早期试卷来自 [deekur/gaokaomath](https://github.com/deekur/gaokaomath) 与 [deekur/gaokaophysics](https://github.com/deekur/gaokaophysics)，详见 [`indexes/by-year.md`](indexes/by-year.md) 与 [`docs/COVERAGE.md`](docs/COVERAGE.md)。
+
+## 🧭 快速导航
+
+| 想找什么 | 去哪里 |
+| --- | --- |
+| 按科目浏览全部试卷 | [`indexes/by-subject.md`](indexes/by-subject.md) |
+| 按年份浏览（1952–2026） | [`indexes/by-year.md`](indexes/by-year.md) |
+| 按省份/地区浏览，查看覆盖与缺口 | [`indexes/by-region.md`](indexes/by-region.md) |
+| 一张表看全部 {total} 套试卷 + 三格式链接 | [`indexes/full-catalog.md`](indexes/full-catalog.md) |
+| 机器可读 CSV 目录 | [`catalog/papers.csv`](catalog/papers.csv) |
+| 覆盖范围、缺失格与下一步补全 | [`docs/COVERAGE.md`](docs/COVERAGE.md) |
+| 格式保真度、质检标记与已知问题 | [`docs/QUALITY.md`](docs/QUALITY.md) |
+| 产物校验报告（逐卷检查、SHA-256、索引链接） | [`docs/VERIFICATION.md`](docs/VERIFICATION.md) |
+| 数据来源、转换规则与致谢 | [`SOURCES.md`](SOURCES.md) |
+| 版权与使用声明 | [`NOTICE.md`](NOTICE.md) |
+
+### 精选直达（2026 / 2025 / 2024 全国卷）
+
+""" + '\n'.join(f"- **{r['year']} {r['subject']}（{r['paper_type']}）** — {plinks(r)}" for r in feat) + f"""
+
+## 📁 目录结构
+
+```text
+gaokao-exam-archive/
+├── archive/                      # 试卷正文（按科目优先分类）
+│   └── <科目>/<年份>/<地区>/<卷种>/
+│       ├── <年份_科目_卷种>.pdf    # 可检索文本 PDF（A4 重排、宋体/黑体/楷体子集嵌入、页眉页脚、0 位图）
+│       ├── <年份_科目_卷种>.docx   # 可编辑文本 DOCX（A4、宋体/Times New Roman、黑体标题、PAGE 域、表格、0 图片）
+│       └── <年份_科目_卷种>.md     # 可检索 Markdown（YAML 元数据 + 同源文本 blocks）
+├── catalog/                      # papers.csv、覆盖矩阵、缺口清单、统计、质检报告、SHA-256
+├── indexes/                      # 按科目 / 按年份 / 按地区 / 完整目录
+├── docs/                         # COVERAGE.md、QUALITY.md、VERIFICATION.md
+├── tools/                        # 可复现构建脚本（00 拉取 → 01 目录 → 01b 历史卷 OCR → 02 生成文字三格式 → 03 汇总 → 04 索引 → 05 校验）
+├── SOURCES.md                    # 来源、提交版本、转换规则、后续补全参考项目
+├── NOTICE.md                     # 版权、免责与侵权处理
+└── LICENSE                       # 脚本与原创元数据 MIT；试卷内容版权归原权利人
+```
+
+示例：
+
+```text
+archive/数学/2025/全国/新高考全国Ⅰ卷/
+├── 2025_数学_新高考全国Ⅰ卷.pdf
+├── 2025_数学_新高考全国Ⅰ卷.docx
+└── 2025_数学_新高考全国Ⅰ卷.md
+
+archive/物理/1952/全国/全国卷/
+├── 1952_物理_全国卷.pdf
+├── 1952_物理_全国卷.docx
+└── 1952_物理_全国卷.md
+```
+
+## 📄 三种格式
+
+| 格式 | 形态 | 说明 |
+| --- | --- | --- |
+| **PDF** | 可检索文本 PDF | 由文本 blocks 通过 ReportLab 排版：A4、宋体正文/黑体标题/楷体提示（字体子集嵌入）、页眉页脚、`第 X 页 / 共 Y 页`、Markdown 表格转真实表格；**文字可选、可搜、可复制，内嵌位图 0 张**。 |
+| **DOCX** | 可编辑文本 Word | 与 PDF 同源的 `python-docx` 文档：A4、宋体/Times New Roman 正文、黑体标题、页眉页脚与 PAGE/NUMPAGES 域、真实表格；**无整页图片，段落与文字可直接编辑**。 |
+| **MD** | 可检索 Markdown | 与 PDF/DOCX 同源的纯文本：YAML 元数据（年份/科目/地区/卷种/原卷页数/来源链接/质检标记）、`### 第 N 页` 分页标记、表格与小标题；可直接 `grep`、喂给 AI 或做版本管理。 |
+
+> **三者同源**：每套试卷的 MD、DOCX、PDF 由同一份解析后的文本 blocks 生成，内容一致；头部保留 `source_url` 可核对上游原卷。**限制**：纯文字版不包含原卷插图/地图/实验图/化学结构式；公式、上下标、图形题的文字由 OCR/文本层产生，可能有错漏（见 [`docs/QUALITY.md`](docs/QUALITY.md)）。如需原卷图像与版式，请访问 `source_url`。
+
+## ✅ 覆盖范围与已知缺口（诚实说明）
+
+- **2008–2026 九科**：覆盖矩阵 {cov_ok + cov_analysis + cov_missing} 格中已覆盖 **{cov_ok} 格（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）**，另有仅解析 {cov_analysis} 格、缺失/占位 **{cov_missing} 格（{cov_missing/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）**。缺口主要集中在 2008–2011 年早期地方卷及 2024–2026 年部分自主命题选考科目（政治、历史、地理等）。逐格清单见 [`catalog/missing_or_partial.csv`](catalog/missing_or_partial.csv)。
+- **1952–2007**：当前系统收录数学、物理两科；其余科目早期试卷在公开开源整理中高度分散，尚未纳入本版本，欢迎按 `SOURCES.md` 第 4 节线索贡献。
+- **答案/评分细则/听力**：当前以完整试卷文本为主，未系统收录答案、评分细则与英语听力音频。
+- **纯文字版不含插图**：为满足「全部文字版而非图片」的要求，PDF/DOCX/MD 均不嵌入原卷扫描页、几何图、地图、实验图或化学结构式；这类信息需通过 `source_url` 查看上游原卷。
+- **质量标记**：自动检测发现 {flag_count.get('analysis_version', 0)} 套疑似解析版（`analysis_version`）、{flag_count.get('recalled_version', 0)} 套回忆版（`recalled_version`）、{flag_count.get('title_year_mismatch', 0)} 套标题年份与目录年份不一致（`title_year_mismatch`），以及水印来源 {flag_count.get('watermarked_source', 0)} 套；全部列入 [`catalog/quality_report.csv`](catalog/quality_report.csv)，详见 [`docs/QUALITY.md`](docs/QUALITY.md)。这些标记是复核提示，不代表已替换或已核验。
+- **为什么不能声称「百分之百有史以来全部」？** 1966–1976 年高考停招无卷；部分早期地方卷、副题/预选卷、2024–2026 部分选考卷在公开网络中没有可靠完整原卷；1977 年前部分科目原件散佚。本仓库以**可追溯、可复现、尽可能全**为原则，明确列出覆盖矩阵与缺口，并持续补全。
+
+## 🔍 质检标记速查
+
+`catalog/papers.csv` 的 `quality_flags` 字段（分号分隔，空为无自动标记）：
+
+- `title_year_YYYY`：首页标题明确写出的年份为 YYYY，与目录年份不一致（例如目录 2019 年下的文件实为 2016 年卷）。
+- `analysis_version`：首页/正文开头含「参考答案与试题解析」等，疑似解析版。
+- `recalled_version`：首页含「回忆（版）」，为考生回忆整理版。
+- `watermarked_source`：上游原卷/OCR 首页出现学科网、雪山学社、微信公众号等水印。
+- `source_uncertain` / `region_unknown`：历史卷来源存疑或地区不明。
+- `choice_section_note`：历史文件名含选做/文理选做说明。
+
+## 🛠️ 复现与更新
+
+```bash
+pip install -r requirements.txt
+python tools/00_fetch_upstream.py              # 拉取上游 PDF/OCR 元数据（不随仓库分发）
+python tools/01_build_catalog.py               # 整合上游元数据 + 历史卷，生成 work/records.json 与 catalog
+python tools/02_ocr_hist_scans.py --workers 10 # 历史纯扫描卷 OCR（1977 等约 170 套，本版已全部完成）
+python tools/02_build_text_formats.py --workers 8  # 生成全部文字版 MD / DOCX / PDF
+python tools/03_finalize_catalog.py            # 合并构建状态、页数、字符数、体积与统计
+python tools/04_build_indexes.py               # 生成 README、indexes/、docs/COVERAGE.md、docs/QUALITY.md
+python tools/05_verify.py                      # 校验 3×{total} 个文字版产物、文本层、0 图片、MD 与链接
+```
+
+上游原始数据放在 `upstream/`（已 gitignore，不随仓库分发）：`upstream/biabwish`（biabwish/gaokao-papers-index @ `6246d6d`）与 `upstream/deekur`（deekur 两个仓库 2007 年及以前 PDF），仅用于文本提取；**仓库本身不存放任何上游扫描 PDF 或页面图片**。
+
+## 🙏 来源与致谢
+
+- **2008–2026 九科原卷 OCR 文本与元数据**：[biabwish/gaokao-papers-index](https://github.com/biabwish/gaokao-papers-index)（主库 2,662 套、覆盖矩阵与缺口审计）。
+- **1952–2007 数学 / 物理文本来源**：[deekur/gaokaomath](https://github.com/deekur/gaokaomath)、[deekur/gaokaophysics](https://github.com/deekur/gaokaophysics)（文本层提取 + RapidOCR）。
+- 其他可补全来源与社区项目见 [`SOURCES.md`](SOURCES.md)。
+
+## ⚖️ 版权与免责声明
+
+本项目为**非官方**教育研究资料归档。高考真题、答案及评分标准的著作权归各命题机构、教育考试院、出版单位等原权利人所有；本仓库仅作学习、教学研究与史料保存之用，**不得用于商业用途**。`LICENSE` 中的 MIT 许可仅覆盖本仓库原创的构建脚本、目录结构、索引与说明文字，不覆盖试卷原文及转换内容。若权利人认为内容侵权，请通过 GitHub Issues 联系删除。完整声明见 [`NOTICE.md`](NOTICE.md)。
+"""
+    open(os.path.join(ROOT, 'README.md'), 'w', encoding='utf-8', newline='\n').write(root)
+    print('indexes written; total', total, 'coverage ok', cov_ok, 'missing', cov_missing, 'analysis', cov_analysis)
+
+
+if __name__ == '__main__':
+    main()

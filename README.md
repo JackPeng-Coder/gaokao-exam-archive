@@ -1,0 +1,183 @@
+# 中国高考真题档案库 · Gaokao Exam Archive
+
+> **1952–2026 年 · 九科 · 全国卷与各省自主命题卷 · 每套试卷均提供 Markdown / DOCX / PDF 三种纯文字版**
+>
+> 按「科目 → 年份 → 地区 → 卷种」统一分类；三种格式同源排版，**全部为可检索、可编辑的文字版，不含扫描图片或整页截图**。PDF 嵌入宋体/黑体/楷体，DOCX 可直接编辑，MD 为纯文本源。
+
+[![Papers](https://img.shields.io/badge/Papers-3170-blue)](#-数据总览)
+[![Formats](https://img.shields.io/badge/Formats-PDF%20%7C%20DOCX%20%7C%20MD-green)](#-三种格式)
+[![Years](https://img.shields.io/badge/Years-1952--2026-orange)](#-数据总览)
+[![Subjects](https://img.shields.io/badge/Subjects-9-red)](#-数据总览)
+[![Notice](https://img.shields.io/badge/Use-Educational%20%26%20Research-lightgrey)](NOTICE.md)
+
+## 📊 数据总览
+
+| 项目 | 数量 |
+| --- | ---: |
+| 完整试卷（全部具备文字版 PDF + DOCX + MD） | **3170 套** |
+| 原卷页数（目录记录） | 约 **23,715 页** |
+| 文本重排 PDF 实际页数 | **14,044 页**（按 A4 文本流重新分页） |
+| PDF 可检索字符总数 | 约 **1919 万字符**（内嵌位图 0 张） |
+| 年份范围 | **1952–2026**（1966–1976 年高考停招） |
+| 2008–2026：九科 × 31 省 × 19 年覆盖矩阵 | **4937/5301 格（93.13%）** |
+| 2008–2026：独立试卷 | **2662 套**（九科：语文、数学、英语、物理、化学、生物、政治、历史、地理） |
+| 1952–2007：历史试卷 | **508 套**（数学 351 套、物理 157 套） |
+| 仓库内文件体积（PDF + DOCX + MD） | 约 786.3 MB |
+| 最后重建 | 2026-12-17 |
+
+### 各科入口
+
+| 科目 | 套数 | 年份覆盖 | 入口 |
+| --- | ---: | --- | --- |
+| **语文** | 221 | 2008–2026 | [科目索引](archive/语文/README.md) · [按年浏览](indexes/by-subject.md#语文) |
+| **数学** | 620 | 1952–2026 | [科目索引](archive/数学/README.md) · [按年浏览](indexes/by-subject.md#数学) |
+| **英语** | 222 | 2008–2026 | [科目索引](archive/英语/README.md) · [按年浏览](indexes/by-subject.md#英语) |
+| **物理** | 502 | 1952–2026 | [科目索引](archive/物理/README.md) · [按年浏览](indexes/by-subject.md#物理) |
+| **化学** | 339 | 2008–2026 | [科目索引](archive/化学/README.md) · [按年浏览](indexes/by-subject.md#化学) |
+| **生物** | 335 | 2008–2026 | [科目索引](archive/生物/README.md) · [按年浏览](indexes/by-subject.md#生物) |
+| **政治** | 269 | 2008–2026 | [科目索引](archive/政治/README.md) · [按年浏览](indexes/by-subject.md#政治) |
+| **历史** | 329 | 2008–2026 | [科目索引](archive/历史/README.md) · [按年浏览](indexes/by-subject.md#历史) |
+| **地理** | 333 | 2008–2026 | [科目索引](archive/地理/README.md) · [按年浏览](indexes/by-subject.md#地理) |
+
+### 年份 × 科目速览（2008–2026，独立试卷数）
+
+| 年份 | 语文 | 数学 | 英语 | 物理 | 化学 | 生物 | 政治 | 历史 | 地理 | 合计 |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [2008](indexes/by-year.md#y2008) | 12 | 26 | 14 | 26 | 26 | 26 | 11 | 26 | 26 | 193 |
+| [2009](indexes/by-year.md#y2009) | 12 | 26 | 12 | 26 | 26 | 26 | 11 | 26 | 26 | 191 |
+| [2010](indexes/by-year.md#y2010) | 14 | 23 | 12 | 28 | 28 | 28 | 15 | 28 | 28 | 204 |
+| [2011](indexes/by-year.md#y2011) | 20 | 27 | 25 | 25 | 25 | 25 | 25 | 27 | 28 | 227 |
+| [2012](indexes/by-year.md#y2012) | 31 | 31 | 30 | 31 | 31 | 31 | 31 | 31 | 31 | 278 |
+| [2013](indexes/by-year.md#y2013) | 17 | 20 | 18 | 14 | 14 | 14 | 14 | 14 | 14 | 139 |
+| [2014](indexes/by-year.md#y2014) | 18 | 19 | 18 | 15 | 15 | 15 | 16 | 15 | 15 | 146 |
+| [2015](indexes/by-year.md#y2015) | 15 | 16 | 15 | 14 | 14 | 14 | 14 | 14 | 14 | 130 |
+| [2016](indexes/by-year.md#y2016) | 9 | 10 | 9 | 10 | 10 | 10 | 9 | 9 | 9 | 85 |
+| [2017](indexes/by-year.md#y2017) | 9 | 9 | 8 | 9 | 9 | 9 | 9 | 9 | 9 | 80 |
+| [2018](indexes/by-year.md#y2018) | 8 | 8 | 8 | 9 | 9 | 9 | 8 | 8 | 9 | 76 |
+| [2019](indexes/by-year.md#y2019) | 10 | 8 | 8 | 9 | 9 | 9 | 8 | 9 | 9 | 79 |
+| [2020](indexes/by-year.md#y2020) | 13 | 10 | 10 | 10 | 10 | 10 | 9 | 9 | 10 | 91 |
+| [2021](indexes/by-year.md#y2021) | 9 | 7 | 7 | 16 | 16 | 16 | 14 | 15 | 16 | 116 |
+| [2022](indexes/by-year.md#y2022) | 8 | 8 | 8 | 16 | 16 | 16 | 14 | 15 | 14 | 115 |
+| [2023](indexes/by-year.md#y2023) | 7 | 7 | 9 | 21 | 21 | 20 | 20 | 20 | 20 | 145 |
+| [2024](indexes/by-year.md#y2024) | 4 | 6 | 6 | 22 | 19 | 18 | 15 | 20 | 20 | 130 |
+| [2025](indexes/by-year.md#y2025) | 3 | 5 | 3 | 26 | 24 | 19 | 14 | 20 | 20 | 134 |
+| [2026](indexes/by-year.md#y2026) | 2 | 3 | 2 | 18 | 17 | 20 | 12 | 14 | 15 | 103 |
+
+### 历史长卷（1952–2007）
+
+- 覆盖 **1952–1965** 统一高考全国卷与 1958 年分省卷、**1977** 恢复高考各省卷（含部分地市初试/预选）、**1978–2007** 全国卷与分省卷、**2000–2007** 春季高考（数学、物理）。
+- 早期试卷来自 [deekur/gaokaomath](https://github.com/deekur/gaokaomath) 与 [deekur/gaokaophysics](https://github.com/deekur/gaokaophysics)，详见 [`indexes/by-year.md`](indexes/by-year.md) 与 [`docs/COVERAGE.md`](docs/COVERAGE.md)。
+
+## 🧭 快速导航
+
+| 想找什么 | 去哪里 |
+| --- | --- |
+| 按科目浏览全部试卷 | [`indexes/by-subject.md`](indexes/by-subject.md) |
+| 按年份浏览（1952–2026） | [`indexes/by-year.md`](indexes/by-year.md) |
+| 按省份/地区浏览，查看覆盖与缺口 | [`indexes/by-region.md`](indexes/by-region.md) |
+| 一张表看全部 3170 套试卷 + 三格式链接 | [`indexes/full-catalog.md`](indexes/full-catalog.md) |
+| 机器可读 CSV 目录 | [`catalog/papers.csv`](catalog/papers.csv) |
+| 覆盖范围、缺失格与下一步补全 | [`docs/COVERAGE.md`](docs/COVERAGE.md) |
+| 格式保真度、质检标记与已知问题 | [`docs/QUALITY.md`](docs/QUALITY.md) |
+| 产物校验报告（逐卷检查、SHA-256、索引链接） | [`docs/VERIFICATION.md`](docs/VERIFICATION.md) |
+| 数据来源、转换规则与致谢 | [`SOURCES.md`](SOURCES.md) |
+| 版权与使用声明 | [`NOTICE.md`](NOTICE.md) |
+
+### 精选直达（2026 / 2025 / 2024 全国卷）
+
+- **2026 语文（新高考全国Ⅰ卷）** — [PDF](archive/语文/2026/全国/新高考全国Ⅰ卷/2026_语文_新高考全国Ⅰ卷.pdf) · [DOCX](archive/语文/2026/全国/新高考全国Ⅰ卷/2026_语文_新高考全国Ⅰ卷.docx) · [MD](archive/语文/2026/全国/新高考全国Ⅰ卷/2026_语文_新高考全国Ⅰ卷.md)
+- **2026 数学（新高考全国Ⅰ卷）** — [PDF](archive/数学/2026/全国/新高考全国Ⅰ卷/2026_数学_新高考全国Ⅰ卷.pdf) · [DOCX](archive/数学/2026/全国/新高考全国Ⅰ卷/2026_数学_新高考全国Ⅰ卷.docx) · [MD](archive/数学/2026/全国/新高考全国Ⅰ卷/2026_数学_新高考全国Ⅰ卷.md)
+- **2026 英语（新高考全国Ⅰ卷）** — [PDF](archive/英语/2026/全国/新高考全国Ⅰ卷/2026_英语_新高考全国Ⅰ卷.pdf) · [DOCX](archive/英语/2026/全国/新高考全国Ⅰ卷/2026_英语_新高考全国Ⅰ卷.docx) · [MD](archive/英语/2026/全国/新高考全国Ⅰ卷/2026_英语_新高考全国Ⅰ卷.md)
+- **2026 生物（新高考全国Ⅰ卷）** — [PDF](archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.pdf) · [DOCX](archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.docx) · [MD](archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.md)
+- **2026 政治（新高考全国Ⅰ卷）** — [PDF](archive/政治/2026/全国/新高考全国Ⅰ卷/2026_政治_新高考全国Ⅰ卷.pdf) · [DOCX](archive/政治/2026/全国/新高考全国Ⅰ卷/2026_政治_新高考全国Ⅰ卷.docx) · [MD](archive/政治/2026/全国/新高考全国Ⅰ卷/2026_政治_新高考全国Ⅰ卷.md)
+- **2026 地理（新高考全国Ⅰ卷）** — [PDF](archive/地理/2026/全国/新高考全国Ⅰ卷/2026_地理_新高考全国Ⅰ卷.pdf) · [DOCX](archive/地理/2026/全国/新高考全国Ⅰ卷/2026_地理_新高考全国Ⅰ卷.docx) · [MD](archive/地理/2026/全国/新高考全国Ⅰ卷/2026_地理_新高考全国Ⅰ卷.md)
+- **2025 语文（新高考全国Ⅰ卷）** — [PDF](archive/语文/2025/全国/新高考全国Ⅰ卷/2025_语文_新高考全国Ⅰ卷.pdf) · [DOCX](archive/语文/2025/全国/新高考全国Ⅰ卷/2025_语文_新高考全国Ⅰ卷.docx) · [MD](archive/语文/2025/全国/新高考全国Ⅰ卷/2025_语文_新高考全国Ⅰ卷.md)
+- **2025 数学（新高考全国Ⅰ卷）** — [PDF](archive/数学/2025/全国/新高考全国Ⅰ卷/2025_数学_新高考全国Ⅰ卷.pdf) · [DOCX](archive/数学/2025/全国/新高考全国Ⅰ卷/2025_数学_新高考全国Ⅰ卷.docx) · [MD](archive/数学/2025/全国/新高考全国Ⅰ卷/2025_数学_新高考全国Ⅰ卷.md)
+- **2025 英语（新高考全国Ⅰ卷）** — [PDF](archive/英语/2025/全国/新高考全国Ⅰ卷/2025_英语_新高考全国Ⅰ卷.pdf) · [DOCX](archive/英语/2025/全国/新高考全国Ⅰ卷/2025_英语_新高考全国Ⅰ卷.docx) · [MD](archive/英语/2025/全国/新高考全国Ⅰ卷/2025_英语_新高考全国Ⅰ卷.md)
+
+## 📁 目录结构
+
+```text
+gaokao-exam-archive/
+├── archive/                      # 试卷正文（按科目优先分类）
+│   └── <科目>/<年份>/<地区>/<卷种>/
+│       ├── <年份_科目_卷种>.pdf    # 可检索文本 PDF（A4 重排、宋体/黑体/楷体子集嵌入、页眉页脚、0 位图）
+│       ├── <年份_科目_卷种>.docx   # 可编辑文本 DOCX（A4、宋体/Times New Roman、黑体标题、PAGE 域、表格、0 图片）
+│       └── <年份_科目_卷种>.md     # 可检索 Markdown（YAML 元数据 + 同源文本 blocks）
+├── catalog/                      # papers.csv、覆盖矩阵、缺口清单、统计、质检报告、SHA-256
+├── indexes/                      # 按科目 / 按年份 / 按地区 / 完整目录
+├── docs/                         # COVERAGE.md、QUALITY.md、VERIFICATION.md
+├── tools/                        # 可复现构建脚本（00 拉取 → 01 目录 → 01b 历史卷 OCR → 02 生成文字三格式 → 03 汇总 → 04 索引 → 05 校验）
+├── SOURCES.md                    # 来源、提交版本、转换规则、后续补全参考项目
+├── NOTICE.md                     # 版权、免责与侵权处理
+└── LICENSE                       # 脚本与原创元数据 MIT；试卷内容版权归原权利人
+```
+
+示例：
+
+```text
+archive/数学/2025/全国/新高考全国Ⅰ卷/
+├── 2025_数学_新高考全国Ⅰ卷.pdf
+├── 2025_数学_新高考全国Ⅰ卷.docx
+└── 2025_数学_新高考全国Ⅰ卷.md
+
+archive/物理/1952/全国/全国卷/
+├── 1952_物理_全国卷.pdf
+├── 1952_物理_全国卷.docx
+└── 1952_物理_全国卷.md
+```
+
+## 📄 三种格式
+
+| 格式 | 形态 | 说明 |
+| --- | --- | --- |
+| **PDF** | 可检索文本 PDF | 由文本 blocks 通过 ReportLab 排版：A4、宋体正文/黑体标题/楷体提示（字体子集嵌入）、页眉页脚、`第 X 页 / 共 Y 页`、Markdown 表格转真实表格；**文字可选、可搜、可复制，内嵌位图 0 张**。 |
+| **DOCX** | 可编辑文本 Word | 与 PDF 同源的 `python-docx` 文档：A4、宋体/Times New Roman 正文、黑体标题、页眉页脚与 PAGE/NUMPAGES 域、真实表格；**无整页图片，段落与文字可直接编辑**。 |
+| **MD** | 可检索 Markdown | 与 PDF/DOCX 同源的纯文本：YAML 元数据（年份/科目/地区/卷种/原卷页数/来源链接/质检标记）、`### 第 N 页` 分页标记、表格与小标题；可直接 `grep`、喂给 AI 或做版本管理。 |
+
+> **三者同源**：每套试卷的 MD、DOCX、PDF 由同一份解析后的文本 blocks 生成，内容一致；头部保留 `source_url` 可核对上游原卷。**限制**：纯文字版不包含原卷插图/地图/实验图/化学结构式；公式、上下标、图形题的文字由 OCR/文本层产生，可能有错漏（见 [`docs/QUALITY.md`](docs/QUALITY.md)）。如需原卷图像与版式，请访问 `source_url`。
+
+## ✅ 覆盖范围与已知缺口（诚实说明）
+
+- **2008–2026 九科**：覆盖矩阵 5301 格中已覆盖 **4937 格（93.13%）**，另有仅解析 1 格、缺失/占位 **363 格（6.85%）**。缺口主要集中在 2008–2011 年早期地方卷及 2024–2026 年部分自主命题选考科目（政治、历史、地理等）。逐格清单见 [`catalog/missing_or_partial.csv`](catalog/missing_or_partial.csv)。
+- **1952–2007**：当前系统收录数学、物理两科；其余科目早期试卷在公开开源整理中高度分散，尚未纳入本版本，欢迎按 `SOURCES.md` 第 4 节线索贡献。
+- **答案/评分细则/听力**：当前以完整试卷文本为主，未系统收录答案、评分细则与英语听力音频。
+- **纯文字版不含插图**：为满足「全部文字版而非图片」的要求，PDF/DOCX/MD 均不嵌入原卷扫描页、几何图、地图、实验图或化学结构式；这类信息需通过 `source_url` 查看上游原卷。
+- **质量标记**：自动检测发现 16 套疑似解析版（`analysis_version`）、15 套回忆版（`recalled_version`）、7 套标题年份与目录年份不一致（`title_year_mismatch`），以及水印来源 419 套；全部列入 [`catalog/quality_report.csv`](catalog/quality_report.csv)，详见 [`docs/QUALITY.md`](docs/QUALITY.md)。这些标记是复核提示，不代表已替换或已核验。
+- **为什么不能声称「百分之百有史以来全部」？** 1966–1976 年高考停招无卷；部分早期地方卷、副题/预选卷、2024–2026 部分选考卷在公开网络中没有可靠完整原卷；1977 年前部分科目原件散佚。本仓库以**可追溯、可复现、尽可能全**为原则，明确列出覆盖矩阵与缺口，并持续补全。
+
+## 🔍 质检标记速查
+
+`catalog/papers.csv` 的 `quality_flags` 字段（分号分隔，空为无自动标记）：
+
+- `title_year_YYYY`：首页标题明确写出的年份为 YYYY，与目录年份不一致（例如目录 2019 年下的文件实为 2016 年卷）。
+- `analysis_version`：首页/正文开头含「参考答案与试题解析」等，疑似解析版。
+- `recalled_version`：首页含「回忆（版）」，为考生回忆整理版。
+- `watermarked_source`：上游原卷/OCR 首页出现学科网、雪山学社、微信公众号等水印。
+- `source_uncertain` / `region_unknown`：历史卷来源存疑或地区不明。
+- `choice_section_note`：历史文件名含选做/文理选做说明。
+
+## 🛠️ 复现与更新
+
+```bash
+pip install -r requirements.txt
+python tools/00_fetch_upstream.py              # 拉取上游 PDF/OCR 元数据（不随仓库分发）
+python tools/01_build_catalog.py               # 整合上游元数据 + 历史卷，生成 work/records.json 与 catalog
+python tools/02_ocr_hist_scans.py --workers 10 # 历史纯扫描卷 OCR（1977 等约 170 套，本版已全部完成）
+python tools/02_build_text_formats.py --workers 8  # 生成全部文字版 MD / DOCX / PDF
+python tools/03_finalize_catalog.py            # 合并构建状态、页数、字符数、体积与统计
+python tools/04_build_indexes.py               # 生成 README、indexes/、docs/COVERAGE.md、docs/QUALITY.md
+python tools/05_verify.py                      # 校验 3×3170 个文字版产物、文本层、0 图片、MD 与链接
+```
+
+上游原始数据放在 `upstream/`（已 gitignore，不随仓库分发）：`upstream/biabwish`（biabwish/gaokao-papers-index @ `6246d6d`）与 `upstream/deekur`（deekur 两个仓库 2007 年及以前 PDF），仅用于文本提取；**仓库本身不存放任何上游扫描 PDF 或页面图片**。
+
+## 🙏 来源与致谢
+
+- **2008–2026 九科原卷 OCR 文本与元数据**：[biabwish/gaokao-papers-index](https://github.com/biabwish/gaokao-papers-index)（主库 2,662 套、覆盖矩阵与缺口审计）。
+- **1952–2007 数学 / 物理文本来源**：[deekur/gaokaomath](https://github.com/deekur/gaokaomath)、[deekur/gaokaophysics](https://github.com/deekur/gaokaophysics)（文本层提取 + RapidOCR）。
+- 其他可补全来源与社区项目见 [`SOURCES.md`](SOURCES.md)。
+
+## ⚖️ 版权与免责声明
+
+本项目为**非官方**教育研究资料归档。高考真题、答案及评分标准的著作权归各命题机构、教育考试院、出版单位等原权利人所有；本仓库仅作学习、教学研究与史料保存之用，**不得用于商业用途**。`LICENSE` 中的 MIT 许可仅覆盖本仓库原创的构建脚本、目录结构、索引与说明文字，不覆盖试卷原文及转换内容。若权利人认为内容侵权，请通过 GitHub Issues 联系删除。完整声明见 [`NOTICE.md`](NOTICE.md)。

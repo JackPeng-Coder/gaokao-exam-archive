@@ -1,0 +1,11 @@
+tmp_samples/
+upstream/
+work/
+raw/
+*.tmp
+*.tmp.*
+__pycache__/
+work_*.log
+work_*.txt
+work_*.json
+*.pyc
