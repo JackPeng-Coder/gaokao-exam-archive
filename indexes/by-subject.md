@@ -2195,7 +2195,7 @@
 
 ### 2025 年
 
-- 上海 · 上海卷 — [PDF](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.pdf) · [DOCX](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.docx) · [MD](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.md) ⚠ `recalled_version;watermarked_source`
+- 上海 · 上海卷 — [PDF](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.pdf) · [DOCX](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.docx) · [MD](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.md) ⚠ `replaced_source_gztcc;gztcc_text_source;recalled_version;supplement_partial_source`
 - 云南 · 云南卷 — [PDF](../archive/化学/2025/云南/云南卷/2025_化学_云南卷.pdf) · [DOCX](../archive/化学/2025/云南/云南卷/2025_化学_云南卷.docx) · [MD](../archive/化学/2025/云南/云南卷/2025_化学_云南卷.md)
 - 全国 · 全国理综卷·化学 — [PDF](../archive/化学/2025/全国/全国理综卷·化学/2025_化学_全国理综卷·化学.pdf) · [DOCX](../archive/化学/2025/全国/全国理综卷·化学/2025_化学_全国理综卷·化学.docx) · [MD](../archive/化学/2025/全国/全国理综卷·化学/2025_化学_全国理综卷·化学.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/化学/2025/内蒙古/内蒙古卷/2025_化学_内蒙古卷.pdf) · [DOCX](../archive/化学/2025/内蒙古/内蒙古卷/2025_化学_内蒙古卷.docx) · [MD](../archive/化学/2025/内蒙古/内蒙古卷/2025_化学_内蒙古卷.md) ⚠ `watermarked_source`
@@ -2227,7 +2227,7 @@
 
 ### 2024 年
 
-- 上海 · 上海卷 — [PDF](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.pdf) · [DOCX](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.docx) · [MD](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.md) ⚠ `recalled_version;watermarked_source`
+- 上海 · 上海卷 — [PDF](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.pdf) · [DOCX](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.docx) · [MD](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.md) ⚠ `replaced_source_gztcc;gztcc_text_source;recalled_version;supplement_partial_source`
 - 全国 · 云南理综 — [PDF](../archive/化学/2024/全国/云南理综/2024_化学_云南理综.pdf) · [DOCX](../archive/化学/2024/全国/云南理综/2024_化学_云南理综.docx) · [MD](../archive/化学/2024/全国/云南理综/2024_化学_云南理综.md) ⚠ `watermarked_source`
 - 全国 · 全国甲卷理综 — [PDF](../archive/化学/2024/全国/全国甲卷理综/2024_化学_全国甲卷理综.pdf) · [DOCX](../archive/化学/2024/全国/全国甲卷理综/2024_化学_全国甲卷理综.docx) · [MD](../archive/化学/2024/全国/全国甲卷理综/2024_化学_全国甲卷理综.md) ⚠ `watermarked_source`
 - 全国 · 山西理综 — [PDF](../archive/化学/2024/全国/山西理综/2024_化学_山西理综.pdf) · [DOCX](../archive/化学/2024/全国/山西理综/2024_化学_山西理综.docx) · [MD](../archive/化学/2024/全国/山西理综/2024_化学_山西理综.md) ⚠ `watermarked_source`
@@ -3856,7 +3856,7 @@
 
 ### 2024 年
 
-- 上海 · 上海卷 — [PDF](../archive/地理/2024/上海/上海卷/2024_地理_上海卷.pdf) · [DOCX](../archive/地理/2024/上海/上海卷/2024_地理_上海卷.docx) · [MD](../archive/地理/2024/上海/上海卷/2024_地理_上海卷.md) ⚠ `recalled_version;watermarked_source`
+- 上海 · 上海卷 — [PDF](../archive/地理/2024/上海/上海卷/2024_地理_上海卷.pdf) · [DOCX](../archive/地理/2024/上海/上海卷/2024_地理_上海卷.docx) · [MD](../archive/地理/2024/上海/上海卷/2024_地理_上海卷.md) ⚠ `replaced_source_gztcc;gztcc_text_source;recalled_version;supplement_partial_source`
 - 全国 · 云南文综 — [PDF](../archive/地理/2024/全国/云南文综/2024_地理_云南文综.pdf) · [DOCX](../archive/地理/2024/全国/云南文综/2024_地理_云南文综.docx) · [MD](../archive/地理/2024/全国/云南文综/2024_地理_云南文综.md) ⚠ `watermarked_source`
 - 全国 · 全国甲卷文综 — [PDF](../archive/地理/2024/全国/全国甲卷文综/2024_地理_全国甲卷文综.pdf) · [DOCX](../archive/地理/2024/全国/全国甲卷文综/2024_地理_全国甲卷文综.docx) · [MD](../archive/地理/2024/全国/全国甲卷文综/2024_地理_全国甲卷文综.md) ⚠ `watermarked_source`
 - 全国 · 山西文综 — [PDF](../archive/地理/2024/全国/山西文综/2024_地理_山西文综.pdf) · [DOCX](../archive/地理/2024/全国/山西文综/2024_地理_山西文综.docx) · [MD](../archive/地理/2024/全国/山西文综/2024_地理_山西文综.md) ⚠ `watermarked_source`
