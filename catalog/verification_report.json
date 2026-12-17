@@ -1,5 +1,5 @@
 {
- "verified_at": "2026-12-17 16:15:08",
+ "verified_at": "2026-12-17 16:22:54",
  "total": 3391,
  "pdf_ok": 3391,
  "docx_ok": 3391,
@@ -10,22 +10,22 @@
  "links_broken": 0,
  "broken_links": [],
  "totals": {
-  "pdf_bytes": 720540538,
-  "docx_bytes": 202081983,
-  "md_bytes": 46079385,
-  "pdf_pages": 16539,
-  "pdf_chars": 21568517,
-  "pdf_images": 603,
-  "docx_chars": 18216446,
-  "docx_images": 603,
+  "pdf_bytes": 852986665,
+  "docx_bytes": 297053646,
+  "md_bytes": 46306574,
+  "pdf_pages": 18796,
+  "pdf_chars": 21791757,
+  "pdf_images": 2140,
+  "docx_chars": 18236567,
+  "docx_images": 2140,
   "docx_tables": 19,
-  "md_chars": 17480963
+  "md_chars": 17567006
  },
  "md_residual_watermark_lines": 0,
- "pdf_image_papers": 96,
- "docx_image_papers": 96,
- "md_image_papers": 96,
- "md_image_refs": 603,
+ "pdf_image_papers": 343,
+ "docx_image_papers": 343,
+ "md_image_papers": 343,
+ "md_image_refs": 2140,
  "md_images_missing": 0,
  "pdf_modes": {
   "text_rewrite": 3391
@@ -46,5 +46,5 @@
   "docx-text": 1,
   "renrendoc-preview-text": 28
  },
- "elapsed_sec": 14.0
+ "elapsed_sec": 16.4
 }
