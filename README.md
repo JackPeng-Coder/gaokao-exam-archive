@@ -4,7 +4,7 @@
 >
 > 按「科目 → 年份 → 地区 → 卷种」统一分类；三种格式同源排版，**全部为可检索、可编辑的文字版，不含扫描图片或整页截图**。PDF 嵌入宋体/黑体/楷体，DOCX 可直接编辑，MD 为纯文本源。
 
-[![Papers](https://img.shields.io/badge/Papers-3323-blue)](#-数据总览)
+[![Papers](https://img.shields.io/badge/Papers-3345-blue)](#-数据总览)
 [![Formats](https://img.shields.io/badge/Formats-PDF%20%7C%20DOCX%20%7C%20MD-green)](#-三种格式)
 [![Years](https://img.shields.io/badge/Years-1952--2026-orange)](#-数据总览)
 [![Subjects](https://img.shields.io/badge/Subjects-9-red)](#-数据总览)
@@ -14,16 +14,16 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| 完整试卷（全部具备文字版 PDF + DOCX + MD） | **3323 套** |
-| 原卷页数（目录记录） | 约 **24,624 页** |
-| 文本重排 PDF 实际页数 | **15,014 页**（按 A4 文本流重新分页） |
-| PDF 可检索字符总数 | 约 **2040 万字符**（内嵌位图 0 张） |
+| 完整试卷（全部具备文字版 PDF + DOCX + MD） | **3345 套** |
+| 原卷页数（目录记录） | 约 **24,922 页** |
+| 文本重排 PDF 实际页数 | **15,202 页**（按 A4 文本流重新分页） |
+| PDF 可检索字符总数 | 约 **2064 万字符**（内嵌位图 0 张） |
 | 年份范围 | **1952–2026**（1966–1976 年高考停招） |
-| 2008–2026：九科 × 31 省 × 19 年覆盖矩阵 | **5089/5301 格（96.00%）** |
-| 2008–2026：独立试卷 | **2811 套**（九科：语文、数学、英语、物理、化学、生物、政治、历史、地理） |
+| 2008–2026：九科 × 31 省 × 19 年覆盖矩阵 | **5121/5301 格（96.60%）** |
+| 2008–2026：独立试卷 | **2833 套**（九科：语文、数学、英语、物理、化学、生物、政治、历史、地理） |
 | 1952–2007：历史试卷 | **512 套**（数学 351 套、物理 157 套、地理 4 套） |
-| 本轮补录（原缺口格 + 2006–2007 地理） | **153 套**，填补 **142** 个 2008–2026 覆盖缺口格；另以全国Ⅰ卷共用卷映射填补 **10** 格 |
-| 仓库内文件体积（PDF + DOCX + MD） | 约 828.6 MB |
+| 本轮补录（原缺口格 + 2006–2007 地理） | **175 套**，填补 **169** 个 2008–2026 覆盖缺口格；另以全国Ⅰ卷共用卷映射填补 **15** 格 |
+| 仓库内文件体积（PDF + DOCX + MD） | 约 836.1 MB |
 | 最后重建 | 2026-12-17 |
 
 ### 各科入口
@@ -34,11 +34,11 @@
 | **数学** | 654 | 1952–2026 | [科目索引](archive/数学/README.md) · [按年浏览](indexes/by-subject.md#数学) |
 | **英语** | 223 | 2008–2026 | [科目索引](archive/英语/README.md) · [按年浏览](indexes/by-subject.md#英语) |
 | **物理** | 528 | 1952–2026 | [科目索引](archive/物理/README.md) · [按年浏览](indexes/by-subject.md#物理) |
-| **化学** | 349 | 2008–2026 | [科目索引](archive/化学/README.md) · [按年浏览](indexes/by-subject.md#化学) |
-| **生物** | 343 | 2008–2026 | [科目索引](archive/生物/README.md) · [按年浏览](indexes/by-subject.md#生物) |
-| **政治** | 278 | 2008–2026 | [科目索引](archive/政治/README.md) · [按年浏览](indexes/by-subject.md#政治) |
-| **历史** | 357 | 2008–2026 | [科目索引](archive/历史/README.md) · [按年浏览](indexes/by-subject.md#历史) |
-| **地理** | 369 | 2006–2026 | [科目索引](archive/地理/README.md) · [按年浏览](indexes/by-subject.md#地理) |
+| **化学** | 354 | 2008–2026 | [科目索引](archive/化学/README.md) · [按年浏览](indexes/by-subject.md#化学) |
+| **生物** | 349 | 2008–2026 | [科目索引](archive/生物/README.md) · [按年浏览](indexes/by-subject.md#生物) |
+| **政治** | 287 | 2008–2026 | [科目索引](archive/政治/README.md) · [按年浏览](indexes/by-subject.md#政治) |
+| **历史** | 358 | 2008–2026 | [科目索引](archive/历史/README.md) · [按年浏览](indexes/by-subject.md#历史) |
+| **地理** | 370 | 2006–2026 | [科目索引](archive/地理/README.md) · [按年浏览](indexes/by-subject.md#地理) |
 
 ### 年份 × 科目速览（2008–2026，独立试卷数）
 
@@ -60,8 +60,8 @@
 | [2021](indexes/by-year.md#y2021) | 9 | 7 | 7 | 16 | 16 | 16 | 14 | 16 | 16 | 117 |
 | [2022](indexes/by-year.md#y2022) | 8 | 8 | 8 | 16 | 16 | 16 | 14 | 16 | 16 | 118 |
 | [2023](indexes/by-year.md#y2023) | 7 | 7 | 9 | 21 | 21 | 20 | 20 | 21 | 21 | 147 |
-| [2024](indexes/by-year.md#y2024) | 4 | 6 | 6 | 26 | 19 | 18 | 15 | 27 | 27 | 148 |
-| [2025](indexes/by-year.md#y2025) | 3 | 5 | 3 | 29 | 24 | 20 | 16 | 28 | 26 | 154 |
+| [2024](indexes/by-year.md#y2024) | 4 | 6 | 6 | 26 | 23 | 23 | 23 | 27 | 27 | 165 |
+| [2025](indexes/by-year.md#y2025) | 3 | 5 | 3 | 29 | 25 | 21 | 17 | 29 | 27 | 159 |
 | [2026](indexes/by-year.md#y2026) | 3 | 5 | 3 | 24 | 27 | 27 | 19 | 22 | 27 | 157 |
 
 ### 历史长卷（1952–2007）
@@ -77,12 +77,13 @@
 | [qingshuo/China-Gaokao-Papers-Collection](https://github.com/qingshuo/China-Gaokao-Papers-Collection) | 44 | 18 数学 + 9 物理 = 27 格 | 2008–2011 安徽/福建/湖北/重庆 数学文理 32 套；2024–2026 天津/福建/重庆/贵州物理、北京/上海/浙江数学物理等 |
 | [MuqueX/gaokao-geography](https://github.com/MuqueX/gaokao-geography) | 36 | 31 格 | 2008–2011 重庆文综地理；2022–2026 北京/天津/上海/河北/江苏/福建/江西/广西/海南/重庆/贵州/浙江/河南/湖北/云南/甘肃地理（含 2006–2007 四川/重庆 4 套历史地理） |
 | [Jillax/gaokao-history-papers](https://github.com/Jillax/gaokao-history-papers) | 28 | 28 格 | 2018–2026 上海/天津/河北/浙江/福建/江西/广西/海南/湖北/北京/贵州/重庆/甘肃历史（含网页整理版、Word 版、PDF 文本层与 11 套图版 OCR） |
-| [gaokzx.com 北京高考在线](https://www.gaokzx.com/gk/shitiku/141763.html) | 29 | 35 格 | 2025–2026 全国各省市高考试题及答案汇总专题图版 OCR（含原页答案/评分参考）：2026 天津语文/英语、北京/天津/上海/山东/湖北/江西/广西/海南/重庆/甘肃化学、北京/天津/江苏/浙江/广西/重庆/甘肃生物、天津/上海/江苏/浙江/安徽/甘肃/黑吉辽蒙政治；2025 陕晋宁青与甘肃政治、甘肃生物 |
+| [gaokzx.com 北京高考在线](https://www.gaokzx.com/gk/shitiku/141763.html) | 46 | 52 格 | 2024–2026 全国各省市高考试题及答案汇总专题图版 OCR（含原页答案/评分参考）：2026 天津语文/英语、北京/天津/上海/山东/湖北/江西/广西/海南/重庆/甘肃化学、北京/天津/江苏/浙江/广西/重庆/甘肃生物、天津/上海/江苏/浙江/安徽/甘肃/黑吉辽蒙政治；2025 陕晋宁青与甘肃政治、甘肃生物；2024 福建/江西/重庆/贵州化学、江苏/广西/海南/重庆/贵州生物、天津/河北/江苏/福建/江西/广西/重庆/甘肃政治（2024 海南化学条目图片实为福建历史，已核对剔除） |
+| [renrendoc.com 人人文库](https://www.renrendoc.com/) | 5 | 10 格 | 2025 年全国卷（新疆、西藏）化学、生物、政治、历史、地理网页预览文本；题目主体完整，含部分答案/解析或仅学生版题目，公式/图表与页末解析有缺失 |
 | [deekur/gaokaophysics](https://github.com/deekur/gaokaophysics) | 16 | 21 格 | 2008–2011 安徽/福建/重庆/辽宁/宁夏理综物理；2025–2026 全国理综（西藏/新疆）、2026 重庆物理 |
-| 全国Ⅰ卷共用卷映射（无新文件，复用 5 套源卷） | — | 10 格 | 2008 安徽/福建 综合科（文综/理综）使用全国统一命题全国Ⅰ卷：政治、历史、地理、化学、生物各 2 格；依据教育部/省招委政策与 deekur 2008 大纲1理综适用地区，逐格记录于 [`catalog/common_mappings.csv`](catalog/common_mappings.csv) |
-| **合计** | **153 套 + 映射** | **152 格** | 2008–2026 覆盖格 4,937 → **5089**（96.00%）；缺失/占位 363 → **212** |
+| 全国Ⅰ卷共用卷映射（无新文件，复用 5 套源卷） | — | 15 格 | 2008 安徽/福建/辽宁 综合科（文综/理综）使用全国统一命题全国Ⅰ卷：政治、历史、地理、化学、生物各 3 格；依据 deekur 2008 大纲1理综适用地区（含辽宁）与 2008 全国Ⅰ卷文综使用地区（含辽宁），逐格记录于 [`catalog/common_mappings.csv`](catalog/common_mappings.csv) |
+| **合计** | **175 套 + 映射** | **184 格** | 2008–2026 覆盖格 4,937 → **5121**（96.60%）；缺失/占位 363 → **180** |
 
-> 补充试卷全部为纯文字版（MD / DOCX / PDF），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)；共用卷映射见 [`catalog/common_mappings.csv`](catalog/common_mappings.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、1 套回忆整理（2023 上海）、11 套图版 OCR；gaokzx 共 29 套为 2025–2026 图版 RapidOCR 文本（含原页参考答案，其中 2 套跨省共用卷分别对应 4 个省级缺口格）；其余为 qingshuo 整理文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
+> 补充试卷全部为纯文字版（MD / DOCX / PDF），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)；共用卷映射见 [`catalog/common_mappings.csv`](catalog/common_mappings.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、1 套回忆整理（2023 上海）、11 套图版 OCR；gaokzx 共 46 套为 2024–2026 图版 RapidOCR 文本（含原页参考答案，其中 2 套跨省共用卷分别对应 4 个省级缺口格；2024 海南化学条目因站点图片错配已剔除）；renrendoc 共 5 套为 2025 年全国卷网页预览文本（公式/图表及页末解析有缺失）；其余为 qingshuo 整理文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
 
 ## 🧭 快速导航
 
@@ -91,7 +92,7 @@
 | 按科目浏览全部试卷 | [`indexes/by-subject.md`](indexes/by-subject.md) |
 | 按年份浏览（1952–2026） | [`indexes/by-year.md`](indexes/by-year.md) |
 | 按省份/地区浏览，查看覆盖与缺口 | [`indexes/by-region.md`](indexes/by-region.md) |
-| 一张表看全部 3323 套试卷 + 三格式链接 | [`indexes/full-catalog.md`](indexes/full-catalog.md) |
+| 一张表看全部 3345 套试卷 + 三格式链接 | [`indexes/full-catalog.md`](indexes/full-catalog.md) |
 | 机器可读 CSV 目录 | [`catalog/papers.csv`](catalog/papers.csv) |
 | 覆盖范围、缺失格与下一步补全 | [`docs/COVERAGE.md`](docs/COVERAGE.md) |
 | 格式保真度、质检标记与已知问题 | [`docs/QUALITY.md`](docs/QUALITY.md) |
@@ -155,7 +156,7 @@ archive/物理/1952/全国/全国卷/
 
 ## ✅ 覆盖范围与已知缺口（诚实说明）
 
-- **2008–2026 九科**：覆盖矩阵 5301 格中已覆盖 **5089 格（96.00%）**（原始上游 4,937 格 + 本轮补充 142 格 + 共用卷映射 10 格），另有仅解析 0 格、缺失/占位 **212 格（4.00%）**。剩余缺口按科目：语文 28、英语 31、物理 2、化学 30、生物 35、政治 48、历史 21、地理 17；主要集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年部分自主命题选考科目（政治、化学、生物、英语、语文、历史、地理）。逐格清单见 [`catalog/missing_or_partial.csv`](catalog/missing_or_partial.csv)。
+- **2008–2026 九科**：覆盖矩阵 5301 格中已覆盖 **5121 格（96.60%）**（原始上游 4,937 格 + 本轮补充 169 格 + 共用卷映射 15 格），另有仅解析 0 格、缺失/占位 **180 格（3.40%）**。剩余缺口按科目：语文 28、英语 31、物理 2、化学 23、生物 27、政治 37、历史 18、地理 14；主要集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年部分自主命题选考科目（政治、化学、生物、英语、语文、历史、地理）。逐格清单见 [`catalog/missing_or_partial.csv`](catalog/missing_or_partial.csv)。
 - **1952–2007**：收录数学 351 套、物理 157 套，以及本轮补充的 **2006–2007 四川/重庆文科综合地理部分 4 套**；其余科目早期试卷在公开开源整理中高度分散，尚未纳入本版本，欢迎按 `SOURCES.md` 第 4 节线索贡献。
 - **答案/评分细则/听力**：当前以完整试卷文本为主，未系统收录答案、评分细则与英语听力音频（MuqueX 地理补充与 deekur 物理文本层中自带的部分答案/解析随文保留）。
 - **纯文字版不含插图**：为满足「全部文字版而非图片」的要求，PDF/DOCX/MD 均不嵌入原卷扫描页、几何图、地图、实验图或化学结构式；这类信息需通过 `source_url` 查看上游原卷。
@@ -173,7 +174,7 @@ archive/物理/1952/全国/全国卷/
 - `watermarked_source`：上游原卷/OCR 首页出现学科网、雪山学社、微信公众号等水印。
 - `source_uncertain` / `region_unknown`：历史卷来源存疑或地区不明。
 - `choice_section_note`：历史文件名含选做/文理选做说明。
-- `supplement`：本轮补充试卷（同时带有 `qingshuo_curated` / `muque_verified_full` / `supplement_partial_or_unverified_source` / `pre2008_geo_partial_source` / `jillax_catalog` / `jillax_image_ocr_source` / `gaokzx_catalog` / `gaokzx_image_ocr_source` / `deekur_physics_textlayer` 等来源/质量标记）。
+- `supplement`：本轮补充试卷（同时带有 `qingshuo_curated` / `muque_verified_full` / `supplement_partial_or_unverified_source` / `pre2008_geo_partial_source` / `jillax_catalog` / `jillax_image_ocr_source` / `gaokzx_catalog` / `gaokzx_image_ocr_source` / `renrendoc_catalog` / `renrendoc_text_source` / `deekur_physics_textlayer` 等来源/质量标记）。
 
 ## 🛠️ 复现与更新
 
@@ -185,7 +186,7 @@ python tools/02_ocr_hist_scans.py --workers 10 # 历史纯扫描卷 OCR（1977 �
 python tools/02_build_text_formats.py --workers 8  # 生成全部文字版 MD / DOCX / PDF
 python tools/03_finalize_catalog.py            # 合并构建状态、页数、字符数、体积与统计
 python tools/04_build_indexes.py               # 生成 README、indexes/、docs/COVERAGE.md、docs/QUALITY.md
-python tools/05_verify.py                      # 校验 3×3323 个文字版产物、文本层、0 图片、MD 与链接
+python tools/05_verify.py                      # 校验 3×3345 个文字版产物、文本层、0 图片、MD 与链接
 ```
 
 上游原始数据放在 `upstream/`（已 gitignore，不随仓库分发）：`upstream/biabwish`（biabwish/gaokao-papers-index @ `6246d6d`）与 `upstream/deekur`（deekur 两个仓库 2007 年及以前 PDF），仅用于文本提取；**仓库本身不存放任何上游扫描 PDF 或页面图片**。
