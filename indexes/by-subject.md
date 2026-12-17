@@ -3461,7 +3461,7 @@
 
 ### 2023 年
 
-- 上海 · 上海卷 — [PDF](../archive/历史/2023/上海/上海卷/2023_历史_上海卷.pdf) · [DOCX](../archive/历史/2023/上海/上海卷/2023_历史_上海卷.docx) · [MD](../archive/历史/2023/上海/上海卷/2023_历史_上海卷.md) ⚠ `supplement;jillax_catalog;recalled_version;supplement_partial_source`
+- 上海 · 上海卷 — [PDF](../archive/历史/2023/上海/上海卷/2023_历史_上海卷.pdf) · [DOCX](../archive/历史/2023/上海/上海卷/2023_历史_上海卷.docx) · [MD](../archive/历史/2023/上海/上海卷/2023_历史_上海卷.md) ⚠ `supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source`
 - 全国 · 云南文综 — [PDF](../archive/历史/2023/全国/云南文综/2023_历史_云南文综.pdf) · [DOCX](../archive/历史/2023/全国/云南文综/2023_历史_云南文综.docx) · [MD](../archive/历史/2023/全国/云南文综/2023_历史_云南文综.md)
 - 全国 · 全国乙卷文综 — [PDF](../archive/历史/2023/全国/全国乙卷文综/2023_历史_全国乙卷文综.pdf) · [DOCX](../archive/历史/2023/全国/全国乙卷文综/2023_历史_全国乙卷文综.docx) · [MD](../archive/历史/2023/全国/全国乙卷文综/2023_历史_全国乙卷文综.md)
 - 全国 · 全国甲卷文综 — [PDF](../archive/历史/2023/全国/全国甲卷文综/2023_历史_全国甲卷文综.pdf) · [DOCX](../archive/历史/2023/全国/全国甲卷文综/2023_历史_全国甲卷文综.docx) · [MD](../archive/历史/2023/全国/全国甲卷文综/2023_历史_全国甲卷文综.md)

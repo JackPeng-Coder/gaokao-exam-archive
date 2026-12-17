@@ -178,9 +178,9 @@
 | `supplement-gaokzx` | 46 | 52 | 政治 23、化学 14、生物 13、英语 1、语文 1 |
 | `supplement-qingshuo` | 44 | 27 | 数学 18、物理 9 |
 | `supplement-muque-geography` | 36 | 31 | 地理 31 |
-| `supplement-renrendoc` | 29 | 38 | 生物 11、政治 11、化学 9、语文 2、历史 2、地理 2、英语 1 |
-| `supplement-jillax-history` | 28 | 28 | 历史 28 |
-| `supplement-gztcc` | 18 | 23 | 政治 7、生物 4、地理 3、英语 3、历史 2、化学 2、物理 1、语文 1 |
+| `supplement-renrendoc` | 29 | 38 | 政治 11、生物 11、化学 9、地理 2、语文 2、历史 2、英语 1 |
+| `supplement-jillax-history` | 27 | 27 | 历史 27 |
+| `supplement-gztcc` | 19 | 24 | 政治 7、生物 4、历史 3、英语 3、地理 3、化学 2、物理 1、语文 1 |
 | `supplement-deekur-physics` | 16 | 21 | 物理 21 |
 | `supplement-zxxk` | 2 | 2 | 英语 1、物理 1 |
 | `supplement-scsqw` | 1 | 1 | 英语 1 |
@@ -256,7 +256,7 @@
 | 3175 | 2022 | 地理 | 上海 | 上海卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2022/上海/上海卷/2022_地理_上海卷.pdf) |
 | 3176 | 2022 | 地理 | 北京 | 北京卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2022/北京/北京卷/2022_地理_北京卷.pdf) |
 | 3392 | 2023 | 生物 | 上海 | 上海卷 | renrendoc | supplement;renrendoc_catalog;renrendoc_text_source;supplement_partial_source | [PDF](../archive/生物/2023/上海/上海卷/2023_生物_上海卷.pdf) |
-| 3271 | 2023 | 历史 | 上海 | 上海卷 | jillax-history | supplement;jillax_catalog;recalled_version;supplement_partial_source | [PDF](../archive/历史/2023/上海/上海卷/2023_历史_上海卷.pdf) |
+| 3271 | 2023 | 历史 | 上海 | 上海卷 | gztcc | supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source | [PDF](../archive/历史/2023/上海/上海卷/2023_历史_上海卷.pdf) |
 | 3177 | 2023 | 地理 | 上海 | 上海卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2023/上海/上海卷/2023_地理_上海卷.pdf) |
 | 3348 | 2024 | 语文 | 上海 | 上海卷 | renrendoc | supplement;renrendoc_catalog;renrendoc_text_source | [PDF](../archive/语文/2024/上海/上海卷/2024_语文_上海卷.pdf) |
 | 3347 | 2024 | 语文 | 天津 | 天津卷 | renrendoc | supplement;renrendoc_catalog;renrendoc_text_source | [PDF](../archive/语文/2024/天津/天津卷/2024_语文_天津卷.pdf) |
