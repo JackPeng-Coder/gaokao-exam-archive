@@ -177,14 +177,14 @@
 
 | 来源 | 新增套数 | 填补缺口格 | 科目分布（格） |
 | --- | ---: | ---: | --- |
-| `supplement-gaokzx` | 46 | 52 | 政治 23、化学 14、生物 13、语文 1、英语 1 |
+| `supplement-gaokzx` | 46 | 52 | 政治 23、化学 14、生物 13、英语 1、语文 1 |
 | `supplement-qingshuo` | 44 | 27 | 数学 18、物理 9 |
 | `supplement-muque-geography` | 36 | 31 | 地理 31 |
 | `supplement-jillax-history` | 28 | 28 | 历史 28 |
-| `supplement-renrendoc` | 28 | 37 | 政治 11、生物 10、化学 9、语文 2、历史 2、地理 2、英语 1 |
-| `supplement-gztcc` | 18 | 23 | 政治 7、生物 4、英语 3、地理 3、历史 2、化学 2、语文 1、物理 1 |
+| `supplement-renrendoc` | 28 | 37 | 政治 11、生物 10、化学 9、历史 2、地理 2、语文 2、英语 1 |
+| `supplement-gztcc` | 18 | 23 | 政治 7、生物 4、地理 3、英语 3、历史 2、化学 2、物理 1、语文 1 |
 | `supplement-deekur-physics` | 16 | 21 | 物理 21 |
-| `supplement-zxxk` | 2 | 2 | 物理 1、英语 1 |
+| `supplement-zxxk` | 2 | 2 | 英语 1、物理 1 |
 | `supplement-scsqw` | 1 | 1 | 英语 1 |
 | `supplement-zujuan` | 1 | 1 | 政治 1 |
 | `supplement-sohu` | 1 | 1 | 语文 1 |

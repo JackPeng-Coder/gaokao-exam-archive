@@ -66,7 +66,7 @@
 ### 2020 年
 
 - 上海 · 上海卷 — [PDF](../archive/语文/2020/上海/上海卷/2020_语文_上海卷.pdf) · [DOCX](../archive/语文/2020/上海/上海卷/2020_语文_上海卷.docx) · [MD](../archive/语文/2020/上海/上海卷/2020_语文_上海卷.md) ⚠ `watermarked_source`
-- 全国 · 上海卷 — [PDF](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.pdf) · [DOCX](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.docx) · [MD](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.md) ⚠ `title_year_2019;watermarked_source`
+- 全国 · 上海卷 — [PDF](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.pdf) · [DOCX](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.docx) · [MD](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.md) ⚠ `replaced_source_jiaoxi;jiaoxi_text_source;supplement_partial_source`
 - 全国 · 新课标全国Ⅰ卷 — [PDF](../archive/语文/2020/全国/新课标全国Ⅰ卷/2020_语文_新课标全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2020/全国/新课标全国Ⅰ卷/2020_语文_新课标全国Ⅰ卷.docx) · [MD](../archive/语文/2020/全国/新课标全国Ⅰ卷/2020_语文_新课标全国Ⅰ卷.md) ⚠ `watermarked_source;mapped_common_paper`
 - 全国 · 新课标全国Ⅱ卷 — [PDF](../archive/语文/2020/全国/新课标全国Ⅱ卷/2020_语文_新课标全国Ⅱ卷.pdf) · [DOCX](../archive/语文/2020/全国/新课标全国Ⅱ卷/2020_语文_新课标全国Ⅱ卷.docx) · [MD](../archive/语文/2020/全国/新课标全国Ⅱ卷/2020_语文_新课标全国Ⅱ卷.md) ⚠ `watermarked_source`
 - 全国 · 新课标全国Ⅲ卷 — [PDF](../archive/语文/2020/全国/新课标全国Ⅲ卷/2020_语文_新课标全国Ⅲ卷.pdf) · [DOCX](../archive/语文/2020/全国/新课标全国Ⅲ卷/2020_语文_新课标全国Ⅲ卷.docx) · [MD](../archive/语文/2020/全国/新课标全国Ⅲ卷/2020_语文_新课标全国Ⅲ卷.md) ⚠ `watermarked_source`
