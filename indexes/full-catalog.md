@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3383** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3385** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3389,3 +3389,5 @@
 | 3381 | 2026 | 政治 | 全国 | 全国文综卷·政治 | 1 | [PDF](../archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.pdf) | [DOCX](../archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.docx) | [MD](../archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.md) | supplement gztcc_catalog gztcc_image_ocr_source supplement_partial_source |
 | 3382 | 2026 | 历史 | 全国 | 全国文综卷·历史 | 1 | [PDF](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.pdf) | [DOCX](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.docx) | [MD](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.md) | supplement gztcc_catalog gztcc_image_ocr_source supplement_partial_source |
 | 3383 | 2026 | 地理 | 全国 | 全国文综卷·地理 | 1 | [PDF](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.pdf) | [DOCX](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.docx) | [MD](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.md) | supplement gztcc_catalog gztcc_image_ocr_source supplement_partial_source |
+| 3384 | 2026 | 英语 | 北京 | 北京卷 | 1 | [PDF](../archive/英语/2026/北京/北京卷/2026_英语_北京卷.pdf) | [DOCX](../archive/英语/2026/北京/北京卷/2026_英语_北京卷.docx) | [MD](../archive/英语/2026/北京/北京卷/2026_英语_北京卷.md) | supplement zxxk_catalog zxxk_text_source supplement_partial_source |
+| 3385 | 2026 | 物理 | 广西 | 广西卷 | 1 | [PDF](../archive/物理/2026/广西/广西卷/2026_物理_广西卷.pdf) | [DOCX](../archive/物理/2026/广西/广西卷/2026_物理_广西卷.docx) | [MD](../archive/物理/2026/广西/广西卷/2026_物理_广西卷.md) | supplement zxxk_catalog zxxk_text_source supplement_partial_source |
