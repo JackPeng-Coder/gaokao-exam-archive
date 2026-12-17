@@ -1,14 +1,14 @@
 # 覆盖范围与缺口报告
 
-生成时间：2026-12-17。数据口径：本仓库实收独立试卷 3170 套（全部具备纯文字版 PDF/DOCX/MD）；2008–2026 覆盖矩阵来自 biabwish/gaokao-papers-index。
+生成时间：2026-12-17。数据口径：本仓库实收独立试卷 3290 套（全部具备纯文字版 PDF/DOCX/MD）；2008–2026 覆盖矩阵来自 biabwish/gaokao-papers-index。
 
 ## 1. 总览
 
 | 范围 | 科目 | 覆盖情况 | 实收独立试卷 |
 | --- | --- | --- | ---: |
-| 1952–2007 | 数学、物理 | 1952–1965 全国卷及 1958 分省卷、1977 恢复高考各省卷、1980s–2007 全国/分省卷、2000–2007 春季高考等；1966–1976 停招 | 508 |
-| 2008–2026 | 语文、数学、英语、物理、化学、生物、政治、历史、地理 | 覆盖矩阵 5301 格：已覆盖 4937（93.13%）、仅解析 1、缺失/占位 363（6.85%） | 2662 |
-| **合计** | 九科（历史仅数理） | 1952–2026（不含停招期） | **3170** |
+| 1952–2007 | 数学、物理、地理（2006–2007 补充） | 1952–1965 全国卷及 1958 分省卷、1977 恢复高考各省卷、1980s–2007 全国/分省卷、2000–2007 春季高考等；1966–1976 停招；2006–2007 四川/重庆文综地理 4 套 | 512 |
+| 2008–2026 | 语文、数学、英语、物理、化学、生物、政治、历史、地理 | 覆盖矩阵 5301 格：已覆盖 5040（95.08%，其中补充 103 格）、仅解析 0、缺失/占位 261（4.92%） | 2778 |
+| **合计** | 九科（历史含数理 + 2006–2007 地理） | 1952–2026（不含停招期） | **3290** |
 
 > 说明：覆盖矩阵的「格」是「年份 × 科目 × 省级地区」；通用全国卷只保存一份但映射到多个省份格，因此「已覆盖格数」远大于独立试卷数。缺失格不代表该考试不存在，而是本仓库/上游尚未收录到可用的完整原卷。
 
@@ -16,63 +16,63 @@
 
 | 年份 | 应覆盖格 | 已覆盖 | 仅解析 | 缺失/占位 | 缺失率 | 本库独立试卷 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2008 | 279 | 233 | 0 | 46 | 16.49% | 193 |
-| 2009 | 279 | 233 | 0 | 46 | 16.49% | 191 |
-| 2010 | 279 | 245 | 0 | 34 | 12.19% | 204 |
-| 2011 | 279 | 244 | 0 | 35 | 12.54% | 227 |
+| 2008 | 279 | 243 | 0 | 36 | 12.90% | 205 |
+| 2009 | 279 | 243 | 0 | 36 | 12.90% | 204 |
+| 2010 | 279 | 253 | 0 | 26 | 9.32% | 216 |
+| 2011 | 279 | 252 | 0 | 27 | 9.68% | 239 |
 | 2012 | 279 | 278 | 0 | 1 | 0.36% | 278 |
 | 2013 | 279 | 279 | 0 | 0 | 0.00% | 139 |
 | 2014 | 279 | 279 | 0 | 0 | 0.00% | 146 |
 | 2015 | 279 | 278 | 0 | 1 | 0.36% | 130 |
 | 2016 | 279 | 279 | 0 | 0 | 0.00% | 85 |
 | 2017 | 279 | 279 | 0 | 0 | 0.00% | 80 |
-| 2018 | 279 | 276 | 0 | 3 | 1.08% | 76 |
+| 2018 | 279 | 277 | 0 | 2 | 0.72% | 77 |
 | 2019 | 279 | 278 | 0 | 1 | 0.36% | 79 |
-| 2020 | 279 | 277 | 0 | 2 | 0.72% | 91 |
-| 2021 | 279 | 276 | 0 | 3 | 1.08% | 116 |
-| 2022 | 279 | 274 | 0 | 5 | 1.79% | 115 |
-| 2023 | 279 | 275 | 0 | 4 | 1.43% | 145 |
-| 2024 | 279 | 226 | 0 | 53 | 19.00% | 130 |
-| 2025 | 279 | 230 | 1 | 48 | 17.20% | 134 |
-| 2026 | 279 | 198 | 0 | 81 | 29.03% | 103 |
+| 2020 | 279 | 278 | 0 | 1 | 0.36% | 92 |
+| 2021 | 279 | 277 | 0 | 2 | 0.72% | 117 |
+| 2022 | 279 | 277 | 0 | 2 | 0.72% | 118 |
+| 2023 | 279 | 277 | 0 | 2 | 0.72% | 147 |
+| 2024 | 279 | 242 | 0 | 37 | 13.26% | 146 |
+| 2025 | 279 | 247 | 0 | 32 | 11.47% | 150 |
+| 2026 | 279 | 224 | 0 | 55 | 19.71% | 130 |
 
 ## 3. 2008–2026 年：年份 × 科目（已覆盖格数 / 应覆盖格数）
 
 | 年份 | 语文 | 数学 | 英语 | 物理 | 化学 | 生物 | 政治 | 历史 | 地理 | 合计 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2008 | 25/31 | 27/31 | 25/31 | 26/31 | 26/31 | 26/31 | 26/31 | 26/31 | 26/31 | 233/279 |
-| 2009 | 25/31 | 27/31 | 25/31 | 26/31 | 26/31 | 26/31 | 26/31 | 26/31 | 26/31 | 233/279 |
-| 2010 | 25/31 | 27/31 | 25/31 | 28/31 | 28/31 | 28/31 | 28/31 | 28/31 | 28/31 | 245/279 |
-| 2011 | 25/31 | 27/31 | 25/31 | 28/31 | 28/31 | 28/31 | 28/31 | 27/31 | 28/31 | 244/279 |
+| 2008 | 25/31 | 31/31 | 25/31 | 31/31 | 26/31 | 26/31 | 26/31 | 26/31 | 27/31 | 243/279 |
+| 2009 | 25/31 | 31/31 | 25/31 | 31/31 | 26/31 | 26/31 | 26/31 | 26/31 | 27/31 | 243/279 |
+| 2010 | 25/31 | 31/31 | 25/31 | 31/31 | 28/31 | 28/31 | 28/31 | 28/31 | 29/31 | 253/279 |
+| 2011 | 25/31 | 31/31 | 25/31 | 31/31 | 28/31 | 28/31 | 28/31 | 27/31 | 29/31 | 252/279 |
 | 2012 | 31/31 | 31/31 | 30/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 278/279 |
 | 2013 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 279/279 |
 | 2014 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 279/279 |
 | 2015 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 30/31 | 31/31 | 31/31 | 278/279 |
 | 2016 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 279/279 |
 | 2017 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 279/279 |
-| 2018 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 30/31 | 30/31 | 30/31 | 276/279 |
+| 2018 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 30/31 | 31/31 | 30/31 | 277/279 |
 | 2019 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 30/31 | 31/31 | 31/31 | 278/279 |
-| 2020 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 30/31 | 30/31 | 31/31 | 277/279 |
-| 2021 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 29/31 | 30/31 | 31/31 | 276/279 |
-| 2022 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 29/31 | 30/31 | 29/31 | 274/279 |
-| 2023 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 30/31 | 30/31 | 30/31 | 30/31 | 275/279 |
-| 2024 | 29/31 | 31/31 | 29/31 | 27/31 | 24/31 | 23/31 | 15/31 | 24/31 | 24/31 | 226/279 |
-| 2025 | 31/31 | 31/31 | 29/31 | 27/31 | 25/31 | 22/31 | 21/31 | 21/31 | 23/31 | 230/279 |
-| 2026 | 28/31 | 29/31 | 28/31 | 23/31 | 18/31 | 20/31 | 17/31 | 19/31 | 16/31 | 198/279 |
+| 2020 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 30/31 | 31/31 | 31/31 | 278/279 |
+| 2021 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 29/31 | 31/31 | 31/31 | 277/279 |
+| 2022 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 29/31 | 31/31 | 31/31 | 277/279 |
+| 2023 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 30/31 | 30/31 | 31/31 | 31/31 | 277/279 |
+| 2024 | 29/31 | 31/31 | 29/31 | 31/31 | 24/31 | 23/31 | 15/31 | 29/31 | 31/31 | 242/279 |
+| 2025 | 31/31 | 31/31 | 29/31 | 31/31 | 25/31 | 22/31 | 21/31 | 28/31 | 29/31 | 247/279 |
+| 2026 | 28/31 | 31/31 | 28/31 | 29/31 | 18/31 | 20/31 | 17/31 | 26/31 | 27/31 | 224/279 |
 
 ## 4. 2008–2026 年：按科目
 
 | 科目 | 覆盖格 | 缺失/占位格 | 缺失率 | 独立试卷数 |
 | --- | ---: | ---: | ---: | ---: |
 | 语文 | 560 | 29 | 4.92% | 221 |
-| 数学 | 571 | 18 | 3.06% | 269 |
+| 数学 | 589 | 0 | 0.00% | 303 |
 | 英语 | 557 | 32 | 5.43% | 222 |
-| 物理 | 557 | 32 | 5.43% | 345 |
+| 物理 | 587 | 2 | 0.34% | 371 |
 | 化学 | 547 | 42 | 7.13% | 339 |
 | 生物 | 544 | 45 | 7.64% | 335 |
 | 政治 | 524 | 65 | 11.04% | 269 |
-| 历史 | 538 | 51 | 8.66% | 329 |
-| 地理 | 539 | 50 | 8.49% | 333 |
+| 历史 | 562 | 27 | 4.58% | 353 |
+| 地理 | 570 | 19 | 3.23% | 365 |
 
 ## 5. 缺失/占位格明细（按年份 × 科目 汇总）
 
@@ -81,136 +81,253 @@
 | 年份 | 科目 | 格数 | 状态 | 涉及地区 |
 | ---: | --- | ---: | --- | --- |
 | 2008 | 语文 | 6 | missing | 辽宁、安徽、福建、江西、湖北、重庆 |
-| 2008 | 数学 | 4 | missing | 安徽、福建、湖北、重庆 |
 | 2008 | 英语 | 6 | missing | 辽宁、安徽、福建、江西、湖北、重庆 |
-| 2008 | 物理 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
 | 2008 | 化学 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
 | 2008 | 生物 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
 | 2008 | 政治 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
 | 2008 | 历史 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
-| 2008 | 地理 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
+| 2008 | 地理 | 4 | missing | 辽宁、安徽、福建、宁夏 |
 | 2009 | 语文 | 6 | missing | 辽宁、安徽、福建、江西、湖北、重庆 |
-| 2009 | 数学 | 4 | missing | 安徽、福建、湖北、重庆 |
 | 2009 | 英语 | 6 | missing | 辽宁、安徽、福建、江西、湖北、重庆 |
-| 2009 | 物理 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
 | 2009 | 化学 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
 | 2009 | 生物 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
 | 2009 | 政治 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
 | 2009 | 历史 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
-| 2009 | 地理 | 5 | missing | 辽宁、安徽、福建、重庆、宁夏 |
+| 2009 | 地理 | 4 | missing | 辽宁、安徽、福建、宁夏 |
 | 2010 | 语文 | 6 | missing | 辽宁、安徽、福建、江西、湖北、重庆 |
-| 2010 | 数学 | 4 | missing | 安徽、福建、湖北、重庆 |
 | 2010 | 英语 | 6 | missing | 辽宁、安徽、福建、江西、湖北、重庆 |
-| 2010 | 物理 | 3 | missing | 安徽、福建、重庆 |
 | 2010 | 化学 | 3 | missing | 安徽、福建、重庆 |
 | 2010 | 生物 | 3 | missing | 安徽、福建、重庆 |
 | 2010 | 政治 | 3 | missing | 安徽、福建、重庆 |
 | 2010 | 历史 | 3 | missing | 安徽、福建、重庆 |
-| 2010 | 地理 | 3 | missing | 安徽、福建、重庆 |
+| 2010 | 地理 | 2 | missing | 安徽、福建 |
 | 2011 | 语文 | 6 | missing | 辽宁、安徽、福建、江西、湖北、重庆 |
-| 2011 | 数学 | 4 | missing | 安徽、福建、湖北、重庆 |
 | 2011 | 英语 | 6 | missing | 辽宁、安徽、福建、江西、湖北、重庆 |
-| 2011 | 物理 | 3 | missing | 安徽、福建、重庆 |
 | 2011 | 化学 | 3 | missing | 安徽、福建、重庆 |
 | 2011 | 生物 | 3 | missing | 安徽、福建、重庆 |
 | 2011 | 政治 | 3 | missing | 安徽、福建、重庆 |
 | 2011 | 历史 | 4 | missing | 安徽、福建、重庆、贵州 |
-| 2011 | 地理 | 3 | missing | 安徽、福建、重庆 |
+| 2011 | 地理 | 2 | missing | 安徽、福建 |
 | 2012 | 英语 | 1 | missing | 四川 |
 | 2015 | 政治 | 1 | missing | 广西 |
 | 2018 | 政治 | 1 | missing | 上海 |
-| 2018 | 历史 | 1 | missing | 上海 |
 | 2018 | 地理 | 1 | missing | 广东 |
 | 2019 | 政治 | 1 | missing | 上海 |
 | 2020 | 政治 | 1 | missing | 上海 |
-| 2020 | 历史 | 1 | missing | 上海 |
 | 2021 | 政治 | 2 | missing | 上海、重庆 |
-| 2021 | 历史 | 1 | missing | 上海 |
 | 2022 | 政治 | 2 | missing | 河北、上海 |
-| 2022 | 历史 | 1 | missing | 上海 |
-| 2022 | 地理 | 2 | missing | 北京、上海 |
 | 2023 | 生物 | 1 | missing | 上海 |
 | 2023 | 政治 | 1 | missing | 上海 |
-| 2023 | 历史 | 1 | missing | 上海 |
-| 2023 | 地理 | 1 | missing | 上海 |
 | 2024 | 语文 | 2 | missing | 天津、上海 |
 | 2024 | 英语 | 2 | missing | 天津、上海 |
-| 2024 | 物理 | 4 | missing | 天津、福建、重庆、贵州 |
 | 2024 | 化学 | 7 | missing | 天津、福建、江西、广西、海南、重庆、贵州 |
 | 2024 | 生物 | 8 | missing | 天津、上海、江苏、福建、广西、海南、重庆、贵州 |
 | 2024 | 政治 | 16 | missing | 天津、河北、内蒙古、上海、江苏、福建、江西、广西、海南、重庆、四川、贵州、陕西、甘肃、青海、宁夏 |
-| 2024 | 历史 | 7 | missing | 天津、河北、福建、江西、广西、海南、贵州 |
-| 2024 | 地理 | 7 | missing | 天津、河北、江苏、广西、海南、重庆、贵州 |
+| 2024 | 历史 | 2 | missing | 江西、海南 |
 | 2025 | 英语 | 2 | missing | 天津、上海 |
-| 2025 | 物理 | 4 | missing | 天津、贵州、西藏、新疆 |
 | 2025 | 化学 | 6 | missing | 天津、广西、海南、贵州、西藏、新疆 |
 | 2025 | 生物 | 9 | missing | 天津、上海、江西、广西、海南、贵州、西藏、甘肃、新疆 |
 | 2025 | 政治 | 10 | missing | 山西、上海、浙江、海南、西藏、陕西、甘肃、青海、宁夏、新疆 |
-| 2025 | 历史 | 10 | missing | 天津、上海、浙江、福建、江西、广西、海南、贵州、西藏、新疆 |
-| 2025 | 地理 | 8 | analysis_only/missing | 天津、福建、江西、广西、海南、西藏、甘肃、新疆 |
+| 2025 | 历史 | 3 | missing | 贵州、西藏、新疆 |
+| 2025 | 地理 | 2 | missing | 西藏、新疆 |
 | 2026 | 语文 | 3 | missing | 北京、天津、上海 |
-| 2026 | 数学 | 2 | missing | 北京、上海 |
 | 2026 | 英语 | 3 | missing | 北京、天津、上海 |
-| 2026 | 物理 | 8 | missing/placeholder | 北京、上海、浙江、广西、海南、重庆、西藏、新疆 |
+| 2026 | 物理 | 2 | placeholder | 广西、海南 |
 | 2026 | 化学 | 13 | missing/placeholder | 北京、天津、上海、安徽、江西、山东、湖北、广西、海南、重庆、西藏、甘肃、新疆 |
 | 2026 | 生物 | 11 | missing/placeholder | 北京、天津、上海、江苏、浙江、广西、海南、重庆、西藏、甘肃、新疆 |
 | 2026 | 政治 | 14 | missing/placeholder | 天津、内蒙古、辽宁、吉林、黑龙江、上海、江苏、浙江、安徽、江西、贵州、西藏、甘肃、新疆 |
-| 2026 | 历史 | 12 | missing/placeholder | 北京、天津、河北、上海、安徽、江西、湖北、海南、重庆、西藏、甘肃、新疆 |
-| 2026 | 地理 | 15 | missing/placeholder | 北京、天津、上海、浙江、安徽、江西、河南、湖北、海南、重庆、贵州、云南、西藏、甘肃、新疆 |
+| 2026 | 历史 | 5 | missing/placeholder | 上海、安徽、重庆、西藏、新疆 |
+| 2026 | 地理 | 4 | missing/placeholder | 安徽、贵州、西藏、新疆 |
 
-## 6. 1952–2007 年（数学、物理）逐年覆盖
+## 6. 1952–2007 年（数学、物理、地理）逐年覆盖
 
-| 年份 | 数学 | 物理 |
-| ---: | ---: | ---: |
-| 1952 | 1 | 1 |
-| 1953 | 1 | 1 |
-| 1954 | 1 | 1 |
-| 1955 | 1 | 1 |
-| 1956 | 1 | 1 |
-| 1957 | 1 | 1 |
-| 1958 | 12 | 3 |
-| 1959 | 1 | 1 |
-| 1960 | 1 | 1 |
-| 1961 | 1 | 1 |
-| 1962 | 1 | 1 |
-| 1963 | 1 | 1 |
-| 1964 | 1 | 1 |
-| 1965 | 1 | 1 |
-| 1977 | 56 | 30 |
-| 1978 | 1 | 1 |
-| 1979 | 2 | 1 |
-| 1980 | 2 | 1 |
-| 1981 | 2 | 1 |
-| 1982 | 2 | 1 |
-| 1983 | 2 | 1 |
-| 1984 | 2 | 1 |
-| 1985 | 6 | 2 |
-| 1986 | 6 | 3 |
-| 1987 | 5 | 2 |
-| 1988 | 5 | 3 |
-| 1989 | 5 | 2 |
-| 1990 | 5 | 2 |
-| 1991 | 4 | 3 |
-| 1992 | 4 | 3 |
-| 1993 | 5 | 3 |
-| 1994 | 7 | 4 |
-| 1995 | 4 | 2 |
-| 1996 | 4 | 2 |
-| 1997 | 4 | 2 |
-| 1998 | 4 | 2 |
-| 1999 | 5 | 3 |
-| 2000 | 10 | 7 |
-| 2001 | 10 | 7 |
-| 2002 | 12 | 5 |
-| 2003 | 15 | 6 |
-| 2004 | 32 | 11 |
-| 2005 | 32 | 9 |
-| 2006 | 35 | 9 |
-| 2007 | 38 | 12 |
+| 年份 | 数学 | 物理 | 地理 |
+| ---: | ---: | ---: | ---: |
+| 1952 | 1 | 1 | 0 |
+| 1953 | 1 | 1 | 0 |
+| 1954 | 1 | 1 | 0 |
+| 1955 | 1 | 1 | 0 |
+| 1956 | 1 | 1 | 0 |
+| 1957 | 1 | 1 | 0 |
+| 1958 | 12 | 3 | 0 |
+| 1959 | 1 | 1 | 0 |
+| 1960 | 1 | 1 | 0 |
+| 1961 | 1 | 1 | 0 |
+| 1962 | 1 | 1 | 0 |
+| 1963 | 1 | 1 | 0 |
+| 1964 | 1 | 1 | 0 |
+| 1965 | 1 | 1 | 0 |
+| 1977 | 56 | 30 | 0 |
+| 1978 | 1 | 1 | 0 |
+| 1979 | 2 | 1 | 0 |
+| 1980 | 2 | 1 | 0 |
+| 1981 | 2 | 1 | 0 |
+| 1982 | 2 | 1 | 0 |
+| 1983 | 2 | 1 | 0 |
+| 1984 | 2 | 1 | 0 |
+| 1985 | 6 | 2 | 0 |
+| 1986 | 6 | 3 | 0 |
+| 1987 | 5 | 2 | 0 |
+| 1988 | 5 | 3 | 0 |
+| 1989 | 5 | 2 | 0 |
+| 1990 | 5 | 2 | 0 |
+| 1991 | 4 | 3 | 0 |
+| 1992 | 4 | 3 | 0 |
+| 1993 | 5 | 3 | 0 |
+| 1994 | 7 | 4 | 0 |
+| 1995 | 4 | 2 | 0 |
+| 1996 | 4 | 2 | 0 |
+| 1997 | 4 | 2 | 0 |
+| 1998 | 4 | 2 | 0 |
+| 1999 | 5 | 3 | 0 |
+| 2000 | 10 | 7 | 0 |
+| 2001 | 10 | 7 | 0 |
+| 2002 | 12 | 5 | 0 |
+| 2003 | 15 | 6 | 0 |
+| 2004 | 32 | 11 | 0 |
+| 2005 | 32 | 9 | 0 |
+| 2006 | 35 | 9 | 2 |
+| 2007 | 38 | 12 | 2 |
 
-## 7. 尚未纳入 / 下一步补全
+## 7. 本轮补全明细（补充试卷）
 
-- **2008–2026 缺失/占位格**：优先补全 2008–2011 年早期地方卷，以及 2024–2026 年部分自主命题选考科目（政治、历史、地理等）。
-- **1952–2007 年其他科目**：语文、英语（1977 年起）、化学、生物、政治、历史、地理等早期全国/分省卷尚未系统纳入；可参考 [SOURCES.md](../SOURCES.md) 第 4 节列出的开源项目继续补全。
+本轮共补入 **120** 套试卷，填补 2008–2026 覆盖缺口 **103 格**（覆盖率 93.13% → 95.08%），并补充 2006–2007 地理 4 套。逐卷清单见 [`catalog/supplements.csv`](../catalog/supplements.csv)。
+
+| 来源 | 新增套数 | 填补缺口格 | 科目分布（格） |
+| --- | ---: | ---: | --- |
+| `supplement-qingshuo` | 44 | 27 | 数学 18、物理 9 |
+| `supplement-muque-geography` | 36 | 31 | 地理 31 |
+| `supplement-jillax-history` | 24 | 24 | 历史 24 |
+| `supplement-deekur-physics` | 16 | 21 | 物理 21 |
+
+### 补充试卷逐卷清单
+
+| 序号 | 年份 | 科目 | 地区 | 卷种 | 来源 | 标记 | 链接 |
+| ---: | ---: | --- | --- | --- | --- | --- | --- |
+| 3203 | 2006 | 地理 | 四川 | 四川文综（地理部分） | muque-geography | supplement;pre2008_geo_partial_source | [PDF](../archive/地理/2006/四川/四川文综（地理部分）/2006_地理_四川文综地理部分.pdf) |
+| 3204 | 2006 | 地理 | 重庆 | 重庆文综（地理部分） | muque-geography | supplement;pre2008_geo_partial_source | [PDF](../archive/地理/2006/重庆/重庆文综（地理部分）/2006_地理_重庆文综地理部分.pdf) |
+| 3205 | 2007 | 地理 | 四川 | 四川文综（地理部分） | muque-geography | supplement;pre2008_geo_partial_source | [PDF](../archive/地理/2007/四川/四川文综（地理部分）/2007_地理_四川文综地理部分.pdf) |
+| 3206 | 2007 | 地理 | 重庆 | 重庆文综（地理部分） | muque-geography | supplement;pre2008_geo_partial_source | [PDF](../archive/地理/2007/重庆/重庆文综（地理部分）/2007_地理_重庆文综地理部分.pdf) |
+| 3207 | 2008 | 数学 | 安徽 | 安徽卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2008/安徽/安徽卷·文科/2008_数学_安徽卷·文科.pdf) |
+| 3208 | 2008 | 数学 | 安徽 | 安徽卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2008/安徽/安徽卷·理科/2008_数学_安徽卷·理科.pdf) |
+| 3211 | 2008 | 数学 | 湖北 | 湖北卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2008/湖北/湖北卷·文科/2008_数学_湖北卷·文科.pdf) |
+| 3212 | 2008 | 数学 | 湖北 | 湖北卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2008/湖北/湖北卷·理科/2008_数学_湖北卷·理科.pdf) |
+| 3209 | 2008 | 数学 | 福建 | 福建卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2008/福建/福建卷·文科/2008_数学_福建卷·文科.pdf) |
+| 3210 | 2008 | 数学 | 福建 | 福建卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2008/福建/福建卷·理科/2008_数学_福建卷·理科.pdf) |
+| 3213 | 2008 | 数学 | 重庆 | 重庆卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2008/重庆/重庆卷·文科/2008_数学_重庆卷·文科.pdf) |
+| 3214 | 2008 | 数学 | 重庆 | 重庆卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2008/重庆/重庆卷·理科/2008_数学_重庆卷·理科.pdf) |
+| 3251 | 2008 | 物理 | 全国 | 全国Ⅰ卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2008/全国/全国Ⅰ卷·理综物理/2008_物理_全国Ⅰ卷·理综物理.pdf) |
+| 3252 | 2008 | 物理 | 宁夏 | 宁夏卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2008/宁夏/宁夏卷·理综物理/2008_物理_宁夏卷·理综物理.pdf) |
+| 3253 | 2008 | 物理 | 重庆 | 重庆卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2008/重庆/重庆卷·理综物理/2008_物理_重庆卷·理综物理.pdf) |
+| 3171 | 2008 | 地理 | 重庆 | 重庆文综卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2008/重庆/重庆文综卷/2008_地理_重庆文综卷.pdf) |
+| 3215 | 2009 | 数学 | 安徽 | 安徽卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2009/安徽/安徽卷·文科/2009_数学_安徽卷·文科.pdf) |
+| 3216 | 2009 | 数学 | 安徽 | 安徽卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2009/安徽/安徽卷·理科/2009_数学_安徽卷·理科.pdf) |
+| 3219 | 2009 | 数学 | 湖北 | 湖北卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2009/湖北/湖北卷·文科/2009_数学_湖北卷·文科.pdf) |
+| 3220 | 2009 | 数学 | 湖北 | 湖北卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2009/湖北/湖北卷·理科/2009_数学_湖北卷·理科.pdf) |
+| 3217 | 2009 | 数学 | 福建 | 福建卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2009/福建/福建卷·文科/2009_数学_福建卷·文科.pdf) |
+| 3218 | 2009 | 数学 | 福建 | 福建卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2009/福建/福建卷·理科/2009_数学_福建卷·理科.pdf) |
+| 3221 | 2009 | 数学 | 重庆 | 重庆卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2009/重庆/重庆卷·文科/2009_数学_重庆卷·文科.pdf) |
+| 3222 | 2009 | 数学 | 重庆 | 重庆卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2009/重庆/重庆卷·理科/2009_数学_重庆卷·理科.pdf) |
+| 3255 | 2009 | 物理 | 全国 | 全国新课标卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2009/全国/全国新课标卷·理综物理/2009_物理_全国新课标卷·理综物理.pdf) |
+| 3254 | 2009 | 物理 | 安徽 | 安徽卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2009/安徽/安徽卷·理综物理/2009_物理_安徽卷·理综物理.pdf) |
+| 3256 | 2009 | 物理 | 福建 | 福建卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2009/福建/福建卷·理综物理/2009_物理_福建卷·理综物理.pdf) |
+| 3257 | 2009 | 物理 | 重庆 | 重庆卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2009/重庆/重庆卷·理综物理/2009_物理_重庆卷·理综物理.pdf) |
+| 3172 | 2009 | 地理 | 重庆 | 重庆文综卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2009/重庆/重庆文综卷/2009_地理_重庆文综卷.pdf) |
+| 3223 | 2010 | 数学 | 安徽 | 安徽卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2010/安徽/安徽卷·文科/2010_数学_安徽卷·文科.pdf) |
+| 3224 | 2010 | 数学 | 安徽 | 安徽卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2010/安徽/安徽卷·理科/2010_数学_安徽卷·理科.pdf) |
+| 3227 | 2010 | 数学 | 湖北 | 湖北卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2010/湖北/湖北卷·文科/2010_数学_湖北卷·文科.pdf) |
+| 3228 | 2010 | 数学 | 湖北 | 湖北卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2010/湖北/湖北卷·理科/2010_数学_湖北卷·理科.pdf) |
+| 3225 | 2010 | 数学 | 福建 | 福建卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2010/福建/福建卷·文科/2010_数学_福建卷·文科.pdf) |
+| 3226 | 2010 | 数学 | 福建 | 福建卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2010/福建/福建卷·理科/2010_数学_福建卷·理科.pdf) |
+| 3229 | 2010 | 数学 | 重庆 | 重庆卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2010/重庆/重庆卷·文科/2010_数学_重庆卷·文科.pdf) |
+| 3230 | 2010 | 数学 | 重庆 | 重庆卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2010/重庆/重庆卷·理科/2010_数学_重庆卷·理科.pdf) |
+| 3258 | 2010 | 物理 | 安徽 | 安徽卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2010/安徽/安徽卷·理综物理/2010_物理_安徽卷·理综物理.pdf) |
+| 3259 | 2010 | 物理 | 福建 | 福建卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2010/福建/福建卷·理综物理/2010_物理_福建卷·理综物理.pdf) |
+| 3260 | 2010 | 物理 | 重庆 | 重庆卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2010/重庆/重庆卷·理综物理/2010_物理_重庆卷·理综物理.pdf) |
+| 3173 | 2010 | 地理 | 重庆 | 重庆文综卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2010/重庆/重庆文综卷/2010_地理_重庆文综卷.pdf) |
+| 3231 | 2011 | 数学 | 安徽 | 安徽卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2011/安徽/安徽卷·文科/2011_数学_安徽卷·文科.pdf) |
+| 3232 | 2011 | 数学 | 安徽 | 安徽卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2011/安徽/安徽卷·理科/2011_数学_安徽卷·理科.pdf) |
+| 3235 | 2011 | 数学 | 湖北 | 湖北卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2011/湖北/湖北卷·文科/2011_数学_湖北卷·文科.pdf) |
+| 3236 | 2011 | 数学 | 湖北 | 湖北卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2011/湖北/湖北卷·理科/2011_数学_湖北卷·理科.pdf) |
+| 3233 | 2011 | 数学 | 福建 | 福建卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2011/福建/福建卷·文科/2011_数学_福建卷·文科.pdf) |
+| 3234 | 2011 | 数学 | 福建 | 福建卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2011/福建/福建卷·理科/2011_数学_福建卷·理科.pdf) |
+| 3237 | 2011 | 数学 | 重庆 | 重庆卷·文科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2011/重庆/重庆卷·文科/2011_数学_重庆卷·文科.pdf) |
+| 3238 | 2011 | 数学 | 重庆 | 重庆卷·理科 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2011/重庆/重庆卷·理科/2011_数学_重庆卷·理科.pdf) |
+| 3261 | 2011 | 物理 | 安徽 | 安徽卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2011/安徽/安徽卷·理综物理/2011_物理_安徽卷·理综物理.pdf) |
+| 3262 | 2011 | 物理 | 福建 | 福建卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2011/福建/福建卷·理综物理/2011_物理_福建卷·理综物理.pdf) |
+| 3263 | 2011 | 物理 | 重庆 | 重庆卷·理综物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2011/重庆/重庆卷·理综物理/2011_物理_重庆卷·理综物理.pdf) |
+| 3174 | 2011 | 地理 | 重庆 | 重庆文综卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2011/重庆/重庆文综卷/2011_地理_重庆文综卷.pdf) |
+| 3267 | 2018 | 历史 | 上海 | 上海卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2018/上海/上海卷/2018_历史_上海卷.pdf) |
+| 3268 | 2020 | 历史 | 上海 | 上海卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2020/上海/上海卷/2020_历史_上海卷.pdf) |
+| 3269 | 2021 | 历史 | 上海 | 上海卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2021/上海/上海卷/2021_历史_上海卷.pdf) |
+| 3270 | 2022 | 历史 | 上海 | 上海卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2022/上海/上海卷/2022_历史_上海卷.pdf) |
+| 3175 | 2022 | 地理 | 上海 | 上海卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2022/上海/上海卷/2022_地理_上海卷.pdf) |
+| 3176 | 2022 | 地理 | 北京 | 北京卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2022/北京/北京卷/2022_地理_北京卷.pdf) |
+| 3271 | 2023 | 历史 | 上海 | 上海卷 | jillax-history | supplement;jillax_catalog;recalled_version;supplement_partial_source | [PDF](../archive/历史/2023/上海/上海卷/2023_历史_上海卷.pdf) |
+| 3177 | 2023 | 地理 | 上海 | 上海卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2023/上海/上海卷/2023_地理_上海卷.pdf) |
+| 3239 | 2024 | 物理 | 天津 | 天津卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2024/天津/天津卷/2024_物理_天津卷.pdf) |
+| 3240 | 2024 | 物理 | 福建 | 福建卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2024/福建/福建卷/2024_物理_福建卷.pdf) |
+| 3242 | 2024 | 物理 | 贵州 | 贵州卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2024/贵州/贵州卷/2024_物理_贵州卷.pdf) |
+| 3241 | 2024 | 物理 | 重庆 | 重庆卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2024/重庆/重庆卷/2024_物理_重庆卷.pdf) |
+| 3287 | 2024 | 历史 | 天津 | 天津卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2024/天津/天津卷/2024_历史_天津卷.pdf) |
+| 3273 | 2024 | 历史 | 广西 | 广西卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2024/广西/广西卷/2024_历史_广西卷.pdf) |
+| 3272 | 2024 | 历史 | 河北 | 河北卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2024/河北/河北卷/2024_历史_河北卷.pdf) |
+| 3288 | 2024 | 历史 | 福建 | 福建卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2024/福建/福建卷/2024_历史_福建卷.pdf) |
+| 3289 | 2024 | 历史 | 贵州 | 贵州卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2024/贵州/贵州卷/2024_历史_贵州卷.pdf) |
+| 3178 | 2024 | 地理 | 天津 | 天津卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2024/天津/天津卷/2024_地理_天津卷.pdf) |
+| 3179 | 2024 | 地理 | 广西 | 广西卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2024/广西/广西卷/2024_地理_广西卷.pdf) |
+| 3180 | 2024 | 地理 | 江苏 | 江苏卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2024/江苏/江苏卷/2024_地理_江苏卷.pdf) |
+| 3181 | 2024 | 地理 | 河北 | 河北卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2024/河北/河北卷/2024_地理_河北卷.pdf) |
+| 3182 | 2024 | 地理 | 海南 | 海南卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2024/海南/海南卷/2024_地理_海南卷.pdf) |
+| 3183 | 2024 | 地理 | 贵州 | 贵州卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2024/贵州/贵州卷/2024_地理_贵州卷.pdf) |
+| 3184 | 2024 | 地理 | 重庆 | 重庆卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2024/重庆/重庆卷/2024_地理_重庆卷.pdf) |
+| 3264 | 2025 | 物理 | 全国 | 全国理综卷·物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2025/全国/全国理综卷·物理/2025_物理_全国理综卷·物理.pdf) |
+| 3243 | 2025 | 物理 | 天津 | 天津卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2025/天津/天津卷/2025_物理_天津卷.pdf) |
+| 3244 | 2025 | 物理 | 贵州 | 贵州卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2025/贵州/贵州卷/2025_物理_贵州卷.pdf) |
+| 3275 | 2025 | 历史 | 上海 | 上海卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2025/上海/上海卷/2025_历史_上海卷.pdf) |
+| 3274 | 2025 | 历史 | 天津 | 天津卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2025/天津/天津卷/2025_历史_天津卷.pdf) |
+| 3279 | 2025 | 历史 | 广西 | 广西卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2025/广西/广西卷/2025_历史_广西卷.pdf) |
+| 3278 | 2025 | 历史 | 江西 | 江西卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2025/江西/江西卷/2025_历史_江西卷.pdf) |
+| 3276 | 2025 | 历史 | 浙江 | 浙江卷（1月） | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2025/浙江/浙江卷（1月）/2025_历史_浙江卷1月.pdf) |
+| 3290 | 2025 | 历史 | 海南 | 海南卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2025/海南/海南卷/2025_历史_海南卷.pdf) |
+| 3277 | 2025 | 历史 | 福建 | 福建卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2025/福建/福建卷/2025_历史_福建卷.pdf) |
+| 3185 | 2025 | 地理 | 天津 | 天津卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2025/天津/天津卷/2025_地理_天津卷.pdf) |
+| 3186 | 2025 | 地理 | 广西 | 广西卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2025/广西/广西卷/2025_地理_广西卷.pdf) |
+| 3187 | 2025 | 地理 | 江西 | 江西卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2025/江西/江西卷/2025_地理_江西卷.pdf) |
+| 3188 | 2025 | 地理 | 海南 | 海南卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2025/海南/海南卷/2025_地理_海南卷.pdf) |
+| 3189 | 2025 | 地理 | 甘肃 | 甘肃卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2025/甘肃/甘肃卷/2025_地理_甘肃卷.pdf) |
+| 3190 | 2025 | 地理 | 福建 | 福建卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2025/福建/福建卷/2025_地理_福建卷.pdf) |
+| 3246 | 2026 | 数学 | 上海 | 上海卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2026/上海/上海卷/2026_数学_上海卷.pdf) |
+| 3245 | 2026 | 数学 | 北京 | 北京卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2026/北京/北京卷/2026_数学_北京卷.pdf) |
+| 3248 | 2026 | 物理 | 上海 | 上海卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2026/上海/上海卷/2026_物理_上海卷.pdf) |
+| 3265 | 2026 | 物理 | 全国 | 全国理综卷·物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2026/全国/全国理综卷·物理/2026_物理_全国理综卷·物理.pdf) |
+| 3247 | 2026 | 物理 | 北京 | 北京卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2026/北京/北京卷/2026_物理_北京卷.pdf) |
+| 3249 | 2026 | 物理 | 浙江 | 浙江卷（1月） | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2026/浙江/浙江卷（1月）/2026_物理_浙江卷1月.pdf) |
+| 3250 | 2026 | 物理 | 浙江 | 浙江卷（6月） | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2026/浙江/浙江卷（6月）/2026_物理_浙江卷6月.pdf) |
+| 3266 | 2026 | 物理 | 重庆 | 重庆卷·物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2026/重庆/重庆卷·物理/2026_物理_重庆卷·物理.pdf) |
+| 3280 | 2026 | 历史 | 北京 | 北京卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2026/北京/北京卷/2026_历史_北京卷.pdf) |
+| 3281 | 2026 | 历史 | 天津 | 天津卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2026/天津/天津卷/2026_历史_天津卷.pdf) |
+| 3283 | 2026 | 历史 | 江西 | 江西卷 | jillax-history | supplement;jillax_catalog;supplement_partial_source | [PDF](../archive/历史/2026/江西/江西卷/2026_历史_江西卷.pdf) |
+| 3282 | 2026 | 历史 | 河北 | 河北卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2026/河北/河北卷/2026_历史_河北卷.pdf) |
+| 3285 | 2026 | 历史 | 海南 | 海南卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2026/海南/海南卷/2026_历史_海南卷.pdf) |
+| 3284 | 2026 | 历史 | 湖北 | 湖北卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2026/湖北/湖北卷/2026_历史_湖北卷.pdf) |
+| 3286 | 2026 | 历史 | 甘肃 | 甘肃卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2026/甘肃/甘肃卷/2026_历史_甘肃卷.pdf) |
+| 3191 | 2026 | 地理 | 上海 | 上海卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2026/上海/上海卷/2026_地理_上海卷.pdf) |
+| 3192 | 2026 | 地理 | 云南 | 云南卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2026/云南/云南卷/2026_地理_云南卷.pdf) |
+| 3193 | 2026 | 地理 | 北京 | 北京卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2026/北京/北京卷/2026_地理_北京卷.pdf) |
+| 3194 | 2026 | 地理 | 天津 | 天津卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2026/天津/天津卷/2026_地理_天津卷.pdf) |
+| 3195 | 2026 | 地理 | 江西 | 江西卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2026/江西/江西卷/2026_地理_江西卷.pdf) |
+| 3196 | 2026 | 地理 | 河南 | 河南卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2026/河南/河南卷/2026_地理_河南卷.pdf) |
+| 3197 | 2026 | 地理 | 浙江 | 浙江卷（1月） | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2026/浙江/浙江卷（1月）/2026_地理_浙江卷1月.pdf) |
+| 3198 | 2026 | 地理 | 浙江 | 浙江卷（6月） | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2026/浙江/浙江卷（6月）/2026_地理_浙江卷6月.pdf) |
+| 3199 | 2026 | 地理 | 海南 | 海南卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2026/海南/海南卷/2026_地理_海南卷.pdf) |
+| 3200 | 2026 | 地理 | 湖北 | 湖北卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2026/湖北/湖北卷/2026_地理_湖北卷.pdf) |
+| 3201 | 2026 | 地理 | 甘肃 | 甘肃卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2026/甘肃/甘肃卷/2026_地理_甘肃卷.pdf) |
+| 3202 | 2026 | 地理 | 重庆 | 重庆卷 | muque-geography | supplement;supplement_partial_or_unverified_source | [PDF](../archive/地理/2026/重庆/重庆卷/2026_地理_重庆卷.pdf) |
+
+## 8. 尚未纳入 / 下一步补全
+
+- **2008–2026 剩余缺失/占位格（261 格）**：按科目 语文 29、英语 32、物理 2、化学 42、生物 45、政治 65、历史 27、地理 19。优先补全 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
+- **1952–2007 年其他科目**：语文、英语、化学、生物、政治、历史等早期全国/分省卷尚未系统纳入；地理仅补充 2006–2007 四川/重庆文综地理部分。可参考 [SOURCES.md](../SOURCES.md) 第 4 节列出的开源项目继续补全。
 - **答案与评分细则**：当前目录以完整试卷文本为主，未系统收录参考答案、评分细则和听力音频（英语听力音频未纳入本仓库）。
-- **质量复核**：详见 [QUALITY.md](QUALITY.md)；`title_year_*`、`analysis_version`、`recalled_version`、`source_uncertain` 等标记的试卷建议优先用其他公开来源替换。
+- **质量复核**：详见 [QUALITY.md](QUALITY.md)；`title_year_*`、`analysis_version`、`recalled_version`、`source_uncertain` 等标记的试卷建议优先用其他公开来源替换。补充来源中的 partial/未核验与图版 OCR 试卷也建议按 `source_url` 复核。

@@ -45,6 +45,7 @@ def clean_text(s):
     s = s.replace('\x0c', '\n')
     s = PUA_RE.sub('□', s)
     s = CTRL_RE.sub('', s)
+    s = s.replace('学科网（北京）股份有限公司', '').replace('学科网(北京)股份有限公司', '')
     s = s.replace('\u00a0', ' ')
     s = re.sub(r'[ \t]+', ' ', s)
     return s

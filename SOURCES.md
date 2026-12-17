@@ -9,13 +9,18 @@
 | [biabwish/gaokao-papers-index](https://github.com/biabwish/gaokao-papers-index) | `6246d6d` (2026-09-22) | **2008–2026 年，九科**（语文、数学、英语、物理、化学、生物、政治、历史、地理），全国卷与 31 个省级地区卷 | 2,662 套 | 使用其 OCR / 文本提取 Markdown（上游由 `pypdf`、`RapidOCR` 等生成）与覆盖矩阵元数据；不复制其 PDF/MP3 原件。 |
 | [deekur/gaokaomath](https://github.com/deekur/gaokaomath) | `579ca9a` | **1952–2007 年数学**（含 1958 分省卷、1977 各省卷、2000–2007 春季高考等） | 351 套 | 仅取 2007 年及以前；优先使用 PDF 内嵌文本层，纯扫描卷用 RapidOCR 识别。 |
 | [deekur/gaokaophysics](https://github.com/deekur/gaokaophysics) | `5f5a32a` | **1952–2007 年物理**（含 1958 分省卷、1977 各省卷、春季高考理综物理部分等） | 157 套 | 仅取 2007 年及以前；同上。 |
+| [qingshuo/China-Gaokao-Papers-Collection](https://github.com/qingshuo/China-Gaokao-Papers-Collection) | 2026-12 抓取 | **本轮补全**：2008–2011 数学文理、2024–2026 数学/物理缺卷 | 44 套 | 填补 27 个缺口格（数学 18、物理 9）；从 PDF 文本层提取。 |
+| [MuqueX/gaokao-geography](https://github.com/MuqueX/gaokao-geography) | 2026-12 抓取 | **本轮补全**：地理（2006–2007 四川/重庆文综地理；2008–2011 重庆；2022–2026 多地缺卷） | 36 套 | 填补 31 个缺口格 + 4 套 2006–2007 地理；结构化 YAML 文本，含答案/评分要点。 |
+| [Jillax/gaokao-history-papers](https://github.com/Jillax/gaokao-history-papers) | 2026-12 抓取 | **本轮补全**：2018–2026 历史缺卷 | 24 套 | 填补 24 个缺口格；网页整理版/Word/PDF 文本层与 8 套图版 OCR。 |
+| [deekur/gaokaophysics](https://github.com/deekur/gaokaophysics)（2008–2026 部分） | `5f5a32a` | **本轮补全**：2008–2011 安徽/福建/重庆/辽宁/宁夏理综物理；2025–2026 全国理综（西藏/新疆）；2026 重庆物理 | 16 套 | 填补 21 个缺口格；从 PDF 文本层提取。 |
 
-> 合计 **3,170 套试卷**：2008–2026 年九科 2,662 套；1952–2007 年数学 351 套、物理 157 套。1966–1976 年高考停招，无试卷。
+> 合计 **3,290 套试卷**：2008–2026 年九科 2,778 套（原始 2,662 + 补充 116）；1952–2007 年数学 351 套、物理 157 套、地理 4 套（补充 2006–2007 四川/重庆文综地理）。1966–1976 年高考停招，无试卷。共 120 套补充试卷逐卷记录于 `catalog/supplements.csv`。
 
-## 2. 上游目录与元数据沿用
+## 2. 上游目录与元数据
 
-- `catalog/coverage_matrix.csv`、`catalog/missing_or_partial.csv`、`catalog/summary_by_year_subject.csv`、`catalog/region_paper_type_history.csv`、`catalog/upstream_biabwish_manifest.csv` 来自 biabwish/gaokao-papers-index 的 `data/` 目录，用于呈现 2008–2026 年九科 × 31 省的应收/实收覆盖情况。
-- `catalog/papers.csv` 是本仓库整合后的总目录，新增 1952–2007 年数学、物理记录和每卷的文本来源、构建状态、页数/字符数/体积、质检标记。
+- `catalog/coverage_matrix.csv`、`catalog/missing_or_partial.csv`、`catalog/summary_by_year_subject.csv` 以 biabwish/gaokao-papers-index 的 `data/` 目录为底稿，已合并本轮补全；`catalog/region_paper_type_history.csv`、`catalog/upstream_biabwish_manifest.csv` 保留上游原样。
+- 补全后的覆盖矩阵中，补充行状态为 `present_extra`、范围 `extra`；`missing_or_partial.csv` 已移除被填补的缺口格（364 → 261 行）。`catalog/supplements.csv` 列出每套补充试卷对应的缺口格、来源、质检标记与三格式路径。
+- `catalog/papers.csv` 是本仓库整合后的总目录（3,290 行），含文本来源、构建状态、页数/字符数/体积、质检标记。
 
 ## 3. 由源文件到三种文字版的转换规则
 
@@ -48,7 +53,7 @@
 
 ## 5. 已知缺口与质检标记
 
-- biabwish 2008–2026 覆盖矩阵中仍有 **363 个「年份 × 科目 × 地区」格**为缺失/占位（见 `catalog/missing_or_partial.csv` 与 `docs/COVERAGE.md`），主要集中在 2008–2011 年早期地方卷及 2024–2026 年部分自主命题选考科目。
-- 1952–2007 年除数学、物理外的其他科目尚未纳入本版本：公开开源整理中这些早期科目的完整原卷高度分散，后续可借助上表项目继续补齐。
+- 2008–2026 覆盖矩阵共 5,301 格：原始上游覆盖 4,937 格；本轮补充 103 格后 **已覆盖 5,040 格（95.08%）**，剩余 **261 个「年份 × 科目 × 地区」格**为缺失/占位（见 `catalog/missing_or_partial.csv` 与 `docs/COVERAGE.md`），集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
+- 1952–2007 年已纳入数学、物理及 2006–2007 地理（四川/重庆文综地理部分）；语文、英语、化学、生物、政治、历史等早期科目尚未系统纳入，公开开源整理中这些早期科目的完整原卷高度分散，后续可借助 SOURCES 第 4 节项目继续补齐。
 - 上游 OCR/文件存在少量已知问题，已在 `catalog/quality_report.csv` 中标记：`title_year_*`（首页标题年份与目录年份不一致）、`analysis_version`（疑似解析版而非空白原卷）、`recalled_version`（回忆版）、`source_uncertain`（来源存疑，如 1958 安徽数学）、`region_unknown`（1958 数学一套地区不明）等。标记不等于定论，欢迎提交 Issue 指正。
 - **纯文字版固有限制**：公式、上下标、几何图/地图/实验图/结构式缺失或错漏；DOCX 与 PDF 使用统一的文本重排版式，不复刻原卷分栏、字号与插图位置。

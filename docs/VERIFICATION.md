@@ -1,31 +1,31 @@
 # 产物校验报告
 
-校验时间：2026-12-17 10:20:15；校验脚本：`tools/05_verify.py`。
+校验时间：2026-12-17 11:34:37；校验脚本：`tools/05_verify.py`。
 
 ## 1. 校验结果汇总
 
 | 检查项 | 结果 |
 | --- | ---: |
-| 目录记录 | 3170 |
-| PDF 可打开、可渲染、含可选文本（>30 字符）且内嵌位图 = 0 | 3170/3170 |
-| DOCX 为合法 OOXML、含正文文本、无 drawing/media（0 图片）、含页码页脚 | 3170/3170 |
-| MD 含 YAML 元数据（`text_version: true`/`layout`/`source_url`）、`### 第 1 页` 标记与正文 | 3170/3170 |
+| 目录记录 | 3290 |
+| PDF 可打开、可渲染、含可选文本（>30 字符）且内嵌位图 = 0 | 3290/3290 |
+| DOCX 为合法 OOXML、含正文文本、无 drawing/media（0 图片）、含页码页脚 | 3290/3290 |
+| MD 含 YAML 元数据（`text_version: true`/`layout`/`source_url`）、`### 第 1 页` 标记与正文 | 3290/3290 |
 | 产物级错误总数 | 0 |
-| 索引/README 相对链接检查 | 38475 条，失效 0 条 |
-| PDF 总页数（文本重排后） | 14,044 页 |
-| PDF 可提取字符总数 | 19,171,255 字符 |
+| 索引/README 相对链接检查 | 40040 条，失效 0 条 |
+| PDF 总页数（文本重排后） | 14,674 页 |
+| PDF 可提取字符总数 | 19,885,467 字符 |
 | PDF 内嵌位图总数 | 0 |
-| DOCX 正文文本总数 / 内嵌图片总数 | 16,091,320 字符 / 0 张 |
-| MD 正文文本总数 | 15,494,385 字符 |
-| PDF / DOCX / MD 总体积 | 602.8 MB / 142.8 MB / 40.7 MB |
+| DOCX 正文文本总数 / 内嵌图片总数 | 16,716,638 字符 / 0 张 |
+| MD 正文文本总数 | 16,057,358 字符 |
+| PDF / DOCX / MD 总体积 | 626.3 MB / 148.3 MB / 42.4 MB |
 | 清洗后 MD 仍残留的已知水印模式行 | 0 行 |
-| 校验耗时 | 23.5 秒 |
+| 校验耗时 | 12.7 秒 |
 
 ## 2. 格式与文本来源分布
 
-- PDF 模式：`text_rewrite` 3170 套
-- DOCX 模式：`text_rewrite` 3170 套
-- MD 文本来源：`pypdf` 2396 套；`pymupdf` 319 套；`rapidocr` 266 套；`pymupdf+rapidocr` 182 套；`pymupdf-textlayer` 7 套
+- PDF 模式：`text_rewrite` 3290 套
+- DOCX 模式：`text_rewrite` 3290 套
+- MD 文本来源：`pypdf` 2395 套；`pymupdf` 319 套；`rapidocr` 273 套；`pymupdf+rapidocr` 182 套；`pymupdf-textlayer` 72 套；`structured-yaml` 36 套；`html-text` 12 套；`docx-text` 1 套
 
 > 三种格式均为纯文字版：PDF 由 ReportLab 排版并嵌入宋体/黑体/楷体子集，DOCX 为 python-docx 可编辑文本，MD 为同源 Markdown；校验确认 PDF 位图=0、DOCX drawing/media=0。
 

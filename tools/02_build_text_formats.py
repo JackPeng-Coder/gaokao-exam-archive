@@ -143,7 +143,7 @@ def process_one(rec, force=False):
         new_st = dict(st_old)
         new_st.update(dict(
             seq=seq, ok=True, pages=orig_pages, text_pdf_pages=npg, pdf_chars=pdf_chars, pdf_images=pdf_imgs,
-            pdf_mode='text_rewrite', docx_mode='text_rewrite', text_built=True, body_chars=char_count,
+            pdf_mode='text_rewrite', docx_mode='text_rewrite', text_built=True, body_chars=char_count, md_ocr=text_source,
             pdf_bytes=os.path.getsize(pdf_path), docx_bytes=os.path.getsize(docx_path), md_bytes=os.path.getsize(md_path),
             text_time=round(time.time() - t0, 2), text_at=time.strftime('%Y-%m-%d %H:%M:%S'),
         ))
