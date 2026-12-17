@@ -1,6 +1,6 @@
 # 产物校验报告
 
-校验时间：2026-12-17 15:06:32；校验脚本：`tools/05_verify.py`。
+校验时间：2026-12-17 15:10:54；校验脚本：`tools/05_verify.py`。
 
 ## 1. 校验结果汇总
 
@@ -11,21 +11,21 @@
 | DOCX 为合法 OOXML、含正文文本、无 drawing/media（0 图片）、含页码页脚 | 3391/3391 |
 | MD 含 YAML 元数据（`text_version: true`/`layout`/`source_url`）、`### 第 1 页` 标记与正文 | 3391/3391 |
 | 产物级错误总数 | 0 |
-| 索引/README 相对链接检查 | 41343 条，失效 0 条 |
-| PDF 总页数（文本重排后） | 15,681 页 |
-| PDF 可提取字符总数 | 21,472,396 字符 |
+| 索引/README 相对链接检查 | 41342 条，失效 0 条 |
+| PDF 总页数（文本重排后） | 15,686 页 |
+| PDF 可提取字符总数 | 21,480,142 字符 |
 | PDF 内嵌位图总数 | 0 |
-| DOCX 正文文本总数 / 内嵌图片总数 | 18,198,338 字符 / 0 张 |
-| MD 正文文本总数 | 17,437,591 字符 |
+| DOCX 正文文本总数 / 内嵌图片总数 | 18,204,616 字符 / 0 张 |
+| MD 正文文本总数 | 17,443,386 字符 |
 | PDF / DOCX / MD 总体积 | 654.3 MB / 153.6 MB / 46.0 MB |
 | 清洗后 MD 仍残留的已知水印模式行 | 0 行 |
-| 校验耗时 | 13.3 秒 |
+| 校验耗时 | 13.4 秒 |
 
 ## 2. 格式与文本来源分布
 
 - PDF 模式：`text_rewrite` 3391 套
 - DOCX 模式：`text_rewrite` 3391 套
-- MD 文本来源：`pypdf` 2386 套；`pymupdf` 319 套；`rapidocr` 318 套；`pymupdf+rapidocr` 182 套；`pymupdf-textlayer` 71 套；`html-text` 44 套；`structured-yaml` 36 套；`renrendoc-preview-text` 28 套；`structured-json-latex` 4 套；`latex-markdown` 2 套；`docx-text` 1 套
+- MD 文本来源：`pypdf` 2385 套；`pymupdf` 319 套；`rapidocr` 318 套；`pymupdf+rapidocr` 182 套；`pymupdf-textlayer` 71 套；`html-text` 45 套；`structured-yaml` 36 套；`renrendoc-preview-text` 28 套；`structured-json-latex` 4 套；`latex-markdown` 2 套；`docx-text` 1 套
 
 > 三种格式均为纯文字版：PDF 由 ReportLab 排版并嵌入宋体/黑体/楷体子集，DOCX 为 python-docx 可编辑文本，MD 为同源 Markdown；校验确认 PDF 位图=0、DOCX drawing/media=0。
 
