@@ -8,7 +8,7 @@
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [2026](#y2026) | 157 | 3 | 5 | 3 | 24 | 27 | 27 | 19 | 22 | 27 |
 | [2025](#y2025) | 173 | 3 | 5 | 5 | 29 | 28 | 27 | 20 | 29 | 27 |
-| [2024](#y2024) | 176 | 6 | 6 | 7 | 26 | 25 | 26 | 26 | 27 | 27 |
+| [2024](#y2024) | 177 | 6 | 6 | 7 | 26 | 25 | 26 | 27 | 27 | 27 |
 | [2023](#y2023) | 147 | 7 | 7 | 9 | 21 | 21 | 20 | 20 | 21 | 21 |
 | [2022](#y2022) | 118 | 8 | 8 | 8 | 16 | 16 | 16 | 14 | 16 | 16 |
 | [2021](#y2021) | 117 | 9 | 7 | 7 | 16 | 16 | 16 | 14 | 16 | 16 |
@@ -462,7 +462,7 @@
 - 黑龙江 · 内蒙古卷 — [PDF](../archive/地理/2025/黑龙江/内蒙古卷/2025_地理_黑龙江内蒙古卷.pdf) · [DOCX](../archive/地理/2025/黑龙江/内蒙古卷/2025_地理_黑龙江内蒙古卷.docx) · [MD](../archive/地理/2025/黑龙江/内蒙古卷/2025_地理_黑龙江内蒙古卷.md) ⚠ `watermarked_source`
 
 <a id="y2024"></a>
-## 2024 年（176 套）
+## 2024 年（177 套）
 
 ### 语文（6）
 
@@ -578,7 +578,7 @@
 - 重庆 · 重庆卷 — [PDF](../archive/生物/2024/重庆/重庆卷/2024_生物_重庆卷.pdf) · [DOCX](../archive/生物/2024/重庆/重庆卷/2024_生物_重庆卷.docx) · [MD](../archive/生物/2024/重庆/重庆卷/2024_生物_重庆卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 黑龙江 · 辽宁卷 — [PDF](../archive/生物/2024/黑龙江/辽宁卷/2024_生物_黑龙江辽宁卷.pdf) · [DOCX](../archive/生物/2024/黑龙江/辽宁卷/2024_生物_黑龙江辽宁卷.docx) · [MD](../archive/生物/2024/黑龙江/辽宁卷/2024_生物_黑龙江辽宁卷.md) ⚠ `watermarked_source`
 
-### 政治（26）
+### 政治（27）
 
 - 上海 · 上海卷 — [PDF](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.pdf) · [DOCX](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.docx) · [MD](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.md) ⚠ `supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source`
 - 全国 · 云南文综 — [PDF](../archive/政治/2024/全国/云南文综/2024_政治_云南文综.pdf) · [DOCX](../archive/政治/2024/全国/云南文综/2024_政治_云南文综.docx) · [MD](../archive/政治/2024/全国/云南文综/2024_政治_云南文综.md) ⚠ `watermarked_source`
@@ -598,6 +598,7 @@
 - 江西 · 江西卷 — [PDF](../archive/政治/2024/江西/江西卷/2024_政治_江西卷.pdf) · [DOCX](../archive/政治/2024/江西/江西卷/2024_政治_江西卷.docx) · [MD](../archive/政治/2024/江西/江西卷/2024_政治_江西卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 河北 · 河北卷 — [PDF](../archive/政治/2024/河北/河北卷/2024_政治_河北卷.pdf) · [DOCX](../archive/政治/2024/河北/河北卷/2024_政治_河北卷.docx) · [MD](../archive/政治/2024/河北/河北卷/2024_政治_河北卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 浙江 · 浙江卷 — [PDF](../archive/政治/2024/浙江/浙江卷/2024_政治_浙江卷.pdf) · [DOCX](../archive/政治/2024/浙江/浙江卷/2024_政治_浙江卷.docx) · [MD](../archive/政治/2024/浙江/浙江卷/2024_政治_浙江卷.md) ⚠ `watermarked_source`
+- 海南 · 海南卷 — [PDF](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.pdf) · [DOCX](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.docx) · [MD](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.md) ⚠ `supplement;zujuan_catalog;zujuan_text_source;supplement_partial_source`
 - 湖北 · 辽宁卷 — [PDF](../archive/政治/2024/湖北/辽宁卷/2024_政治_湖北辽宁卷.pdf) · [DOCX](../archive/政治/2024/湖北/辽宁卷/2024_政治_湖北辽宁卷.docx) · [MD](../archive/政治/2024/湖北/辽宁卷/2024_政治_湖北辽宁卷.md) ⚠ `watermarked_source`
 - 湖南 · 湖南卷 — [PDF](../archive/政治/2024/湖南/湖南卷/2024_政治_湖南卷.pdf) · [DOCX](../archive/政治/2024/湖南/湖南卷/2024_政治_湖南卷.docx) · [MD](../archive/政治/2024/湖南/湖南卷/2024_政治_湖南卷.md) ⚠ `watermarked_source`
 - 甘肃 · 甘肃卷 — [PDF](../archive/政治/2024/甘肃/甘肃卷/2024_政治_甘肃卷.pdf) · [DOCX](../archive/政治/2024/甘肃/甘肃卷/2024_政治_甘肃卷.docx) · [MD](../archive/政治/2024/甘肃/甘肃卷/2024_政治_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`

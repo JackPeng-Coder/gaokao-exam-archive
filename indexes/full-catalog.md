@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3371** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3372** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3377,3 +3377,4 @@
 | 3369 | 2024 | 政治 | 上海 | 上海卷 | 1 | [PDF](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.pdf) | [DOCX](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.docx) | [MD](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
 | 3370 | 2025 | 英语 | 天津 | 天津卷 | 1 | [PDF](../archive/英语/2025/天津/天津卷/2025_英语_天津卷.pdf) | [DOCX](../archive/英语/2025/天津/天津卷/2025_英语_天津卷.docx) | [MD](../archive/英语/2025/天津/天津卷/2025_英语_天津卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
 | 3371 | 2025 | 英语 | 上海 | 上海卷 | 1 | [PDF](../archive/英语/2025/上海/上海卷/2025_英语_上海卷.pdf) | [DOCX](../archive/英语/2025/上海/上海卷/2025_英语_上海卷.docx) | [MD](../archive/英语/2025/上海/上海卷/2025_英语_上海卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
+| 3372 | 2024 | 政治 | 海南 | 海南卷 | 1 | [PDF](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.pdf) | [DOCX](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.docx) | [MD](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.md) | supplement zujuan_catalog zujuan_text_source supplement_partial_source |

@@ -2995,7 +2995,7 @@
 - 海南 · 海南理综 — [PDF](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.pdf) · [DOCX](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.docx) · [MD](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.md)
 
 <a id="政治"></a>
-## 政治（293 套）
+## 政治（294 套）
 
 科目说明：[archive/政治/README.md](../archive/政治/README.md)
 
@@ -3064,6 +3064,7 @@
 - 江西 · 江西卷 — [PDF](../archive/政治/2024/江西/江西卷/2024_政治_江西卷.pdf) · [DOCX](../archive/政治/2024/江西/江西卷/2024_政治_江西卷.docx) · [MD](../archive/政治/2024/江西/江西卷/2024_政治_江西卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 河北 · 河北卷 — [PDF](../archive/政治/2024/河北/河北卷/2024_政治_河北卷.pdf) · [DOCX](../archive/政治/2024/河北/河北卷/2024_政治_河北卷.docx) · [MD](../archive/政治/2024/河北/河北卷/2024_政治_河北卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 浙江 · 浙江卷 — [PDF](../archive/政治/2024/浙江/浙江卷/2024_政治_浙江卷.pdf) · [DOCX](../archive/政治/2024/浙江/浙江卷/2024_政治_浙江卷.docx) · [MD](../archive/政治/2024/浙江/浙江卷/2024_政治_浙江卷.md) ⚠ `watermarked_source`
+- 海南 · 海南卷 — [PDF](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.pdf) · [DOCX](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.docx) · [MD](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.md) ⚠ `supplement;zujuan_catalog;zujuan_text_source;supplement_partial_source`
 - 湖北 · 辽宁卷 — [PDF](../archive/政治/2024/湖北/辽宁卷/2024_政治_湖北辽宁卷.pdf) · [DOCX](../archive/政治/2024/湖北/辽宁卷/2024_政治_湖北辽宁卷.docx) · [MD](../archive/政治/2024/湖北/辽宁卷/2024_政治_湖北辽宁卷.md) ⚠ `watermarked_source`
 - 湖南 · 湖南卷 — [PDF](../archive/政治/2024/湖南/湖南卷/2024_政治_湖南卷.pdf) · [DOCX](../archive/政治/2024/湖南/湖南卷/2024_政治_湖南卷.docx) · [MD](../archive/政治/2024/湖南/湖南卷/2024_政治_湖南卷.md) ⚠ `watermarked_source`
 - 甘肃 · 甘肃卷 — [PDF](../archive/政治/2024/甘肃/甘肃卷/2024_政治_甘肃卷.pdf) · [DOCX](../archive/政治/2024/甘肃/甘肃卷/2024_政治_甘肃卷.docx) · [MD](../archive/政治/2024/甘肃/甘肃卷/2024_政治_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
