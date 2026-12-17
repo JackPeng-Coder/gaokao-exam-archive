@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17 14:52:58",
- "total_papers": 3390,
+ "generated_at": "2026-12-17 14:57:16",
+ "total_papers": 3391,
  "years": [
   1952,
   2026
  ],
- "total_pages": 25192,
+ "total_pages": 25193,
  "by_year": {
   "1952": 2,
   "1953": 2,
@@ -63,7 +63,7 @@
   "2016": 85,
   "2017": 80,
   "2018": 77,
-  "2019": 78,
+  "2019": 79,
   "2020": 91,
   "2021": 118,
   "2022": 119,
@@ -79,13 +79,13 @@
   "物理": 530,
   "化学": 362,
   "生物": 361,
-  "政治": 299,
+  "政治": 300,
   "历史": 359,
   "地理": 372
  },
  "by_area": {
   "全国": 1159,
-  "上海": 236,
+  "上海": 237,
   "北京": 195,
   "天津": 182,
   "江苏": 179,
@@ -134,7 +134,8 @@
   "supplement-gztcc": 18,
   "supplement-zujuan": 1,
   "supplement-sohu": 1,
-  "supplement-zxxk": 2
+  "supplement-zxxk": 2,
+  "supplement-jinchutou": 1
  },
  "by_subject_year": {
   "语文": {
@@ -590,7 +591,7 @@
    "2016": 9,
    "2017": 9,
    "2018": 8,
-   "2019": 8,
+   "2019": 9,
    "2020": 9,
    "2021": 15,
    "2022": 15,
@@ -743,7 +744,7 @@
   "mapped_common_paper": 10,
   "replaced_source_renrendoc": 1,
   "renrendoc_text_source": 30,
-  "supplement_partial_source": 40,
+  "supplement_partial_source": 41,
   "replaced_source_jiaoxi": 1,
   "jiaoxi_text_source": 1,
   "replaced_source_gztcc": 3,
@@ -753,7 +754,7 @@
   "source_verified_clean": 2,
   "replaced_source_zxxk": 8,
   "zxxk_text_source": 10,
-  "supplement": 222,
+  "supplement": 223,
   "supplement_partial_or_unverified_source": 9,
   "muque_verified_full": 23,
   "pre2008_geo_partial_source": 4,
@@ -772,21 +773,23 @@
   "sohu_catalog": 1,
   "sohu_text_source": 1,
   "gztcc_image_ocr_source": 8,
-  "zxxk_catalog": 2
+  "zxxk_catalog": 2,
+  "jinchutou_catalog": 1,
+  "jinchutou_text_source": 1
  },
  "missing_hist": [],
- "upstream_missing_cells": 121,
- "upstream_coverage_cells": 5180,
+ "upstream_missing_cells": 120,
+ "upstream_coverage_cells": 5181,
  "upstream_total_cells": 5301,
  "build": {
-  "ok": 3390,
+  "ok": 3391,
   "fail": 0,
   "pending": 0,
   "pdf_mode": {
-   "text_rewrite": 3390
+   "text_rewrite": 3391
   },
   "docx_mode": {
-   "text_rewrite": 3390
+   "text_rewrite": 3391
   },
   "md_ocr": {
    "pymupdf": 319,
@@ -796,31 +799,31 @@
    "pypdf": 2386,
    "latex-markdown": 2,
    "structured-json-latex": 4,
-   "html-text": 42,
+   "html-text": 43,
    "structured-yaml": 36,
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 15679,
-  "total_pdf_chars": 21483173,
+  "text_pdf_pages": 15682,
+  "total_pdf_chars": 21488164,
   "total_pdf_images": 0,
-  "total_pdf_bytes": 654009206,
-  "total_docx_bytes": 153581236,
-  "total_md_bytes": 45950482,
-  "total_bytes": 853540924,
-  "total_pages_actual": 25192
+  "total_pdf_bytes": 654245290,
+  "total_docx_bytes": 153626041,
+  "total_md_bytes": 45963479,
+  "total_bytes": 853834810,
+  "total_pages_actual": 25193
  },
- "total_pages_manifest": 25192,
- "text_pdf_pages": 15679,
- "total_pdf_chars": 21483173,
+ "total_pages_manifest": 25193,
+ "text_pdf_pages": 15682,
+ "total_pdf_chars": 21488164,
  "total_pdf_images": 0,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
  "original_missing_cells": 363,
- "supplement_papers": 222,
- "supplement_filled_cells": 225,
- "coverage_gain_pct": 4.58,
+ "supplement_papers": 223,
+ "supplement_filled_cells": 226,
+ "coverage_gain_pct": 4.6,
  "supplement_by_subject": {
   "地理": 36,
   "数学": 18,
@@ -830,7 +833,7 @@
   "英语": 7,
   "化学": 25,
   "生物": 28,
-  "政治": 42
+  "政治": 43
  },
  "supplement_by_year": {
   "2008": 10,
@@ -839,6 +842,7 @@
   "2011": 8,
   "2012": 1,
   "2018": 1,
+  "2019": 1,
   "2020": 1,
   "2021": 2,
   "2022": 4,
@@ -858,7 +862,8 @@
   "supplement-gztcc": 18,
   "supplement-zujuan": 1,
   "supplement-sohu": 1,
-  "supplement-zxxk": 2
+  "supplement-zxxk": 2,
+  "supplement-jinchutou": 1
  },
  "pre2008_geo": [
   [

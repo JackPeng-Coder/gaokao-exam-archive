@@ -1,32 +1,32 @@
 {
- "verified_at": "2026-12-17 14:53:11",
- "total": 3390,
- "pdf_ok": 3390,
- "docx_ok": 3390,
- "md_ok": 3390,
+ "verified_at": "2026-12-17 14:57:30",
+ "total": 3391,
+ "pdf_ok": 3391,
+ "docx_ok": 3391,
+ "md_ok": 3391,
  "artifact_errors": 0,
  "error_details": [],
- "links_checked": 41331,
+ "links_checked": 41344,
  "links_broken": 0,
  "broken_links": [],
  "totals": {
-  "pdf_bytes": 654009206,
-  "docx_bytes": 153581236,
-  "md_bytes": 45950482,
-  "pdf_pages": 15679,
-  "pdf_chars": 21467494,
+  "pdf_bytes": 654245290,
+  "docx_bytes": 153626041,
+  "md_bytes": 45963479,
+  "pdf_pages": 15682,
+  "pdf_chars": 21472482,
   "pdf_images": 0,
-  "docx_chars": 18193912,
+  "docx_chars": 18198229,
   "docx_images": 0,
   "docx_tables": 19,
-  "md_chars": 17433195
+  "md_chars": 17437453
  },
  "md_residual_watermark_lines": 0,
  "pdf_modes": {
-  "text_rewrite": 3390
+  "text_rewrite": 3391
  },
  "docx_modes": {
-  "text_rewrite": 3390
+  "text_rewrite": 3391
  },
  "md_ocr": {
   "pymupdf": 319,
@@ -36,7 +36,7 @@
   "pypdf": 2386,
   "latex-markdown": 2,
   "structured-json-latex": 4,
-  "html-text": 42,
+  "html-text": 43,
   "structured-yaml": 36,
   "docx-text": 1,
   "renrendoc-preview-text": 28
