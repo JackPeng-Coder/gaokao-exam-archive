@@ -1,6 +1,6 @@
 # 覆盖范围与缺口报告
 
-生成时间：2026-12-17。数据口径：本仓库实收独立试卷 3391 套（全部具备可检索文本版 PDF/DOCX/MD，2018–2026 年部分基础卷另附原卷页面影像）；2008–2026 覆盖矩阵来自 biabwish/gaokao-papers-index。
+生成时间：2026-12-17。数据口径：本仓库实收独立试卷 3391 套（全部具备可检索文本版 PDF/DOCX/MD，2017–2026 年部分基础卷另附原卷页面影像）；2008–2026 覆盖矩阵来自 biabwish/gaokao-papers-index。
 
 ## 1. 总览
 
@@ -178,9 +178,9 @@
 | `supplement-gaokzx` | 46 | 52 | 政治 23、化学 14、生物 13、语文 1、英语 1 |
 | `supplement-qingshuo` | 44 | 27 | 数学 18、物理 9 |
 | `supplement-muque-geography` | 36 | 31 | 地理 31 |
-| `supplement-renrendoc` | 29 | 38 | 政治 11、生物 11、化学 9、地理 2、语文 2、历史 2、英语 1 |
+| `supplement-renrendoc` | 29 | 38 | 生物 11、政治 11、化学 9、语文 2、地理 2、历史 2、英语 1 |
 | `supplement-jillax-history` | 27 | 27 | 历史 27 |
-| `supplement-gztcc` | 19 | 24 | 政治 7、生物 4、英语 3、地理 3、历史 3、化学 2、物理 1、语文 1 |
+| `supplement-gztcc` | 19 | 24 | 政治 7、生物 4、历史 3、地理 3、英语 3、化学 2、语文 1、物理 1 |
 | `supplement-deekur-physics` | 16 | 21 | 物理 21 |
 | `supplement-zxxk` | 2 | 2 | 英语 1、物理 1 |
 | `supplement-scsqw` | 1 | 1 | 英语 1 |
