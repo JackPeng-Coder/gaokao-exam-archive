@@ -2154,7 +2154,7 @@
 - 全国 · 全国卷 — [PDF](../archive/物理/1952/全国/全国卷/1952_物理_全国卷.pdf) · [DOCX](../archive/物理/1952/全国/全国卷/1952_物理_全国卷.docx) · [MD](../archive/物理/1952/全国/全国卷/1952_物理_全国卷.md)
 
 <a id="化学"></a>
-## 化学（359 套）
+## 化学（361 套）
 
 科目说明：[archive/化学/README.md](../archive/化学/README.md)
 
@@ -2203,6 +2203,7 @@
 - 山东 · 山东卷 — [PDF](../archive/化学/2025/山东/山东卷/2025_化学_山东卷.pdf) · [DOCX](../archive/化学/2025/山东/山东卷/2025_化学_山东卷.docx) · [MD](../archive/化学/2025/山东/山东卷/2025_化学_山东卷.md) ⚠ `watermarked_source`
 - 山西 · 山西卷 — [PDF](../archive/化学/2025/山西/山西卷/2025_化学_山西卷.pdf) · [DOCX](../archive/化学/2025/山西/山西卷/2025_化学_山西卷.docx) · [MD](../archive/化学/2025/山西/山西卷/2025_化学_山西卷.md)
 - 广东 · 广东卷 — [PDF](../archive/化学/2025/广东/广东卷/2025_化学_广东卷.pdf) · [DOCX](../archive/化学/2025/广东/广东卷/2025_化学_广东卷.docx) · [MD](../archive/化学/2025/广东/广东卷/2025_化学_广东卷.md)
+- 广西 · 广西卷 — [PDF](../archive/化学/2025/广西/广西卷/2025_化学_广西卷.pdf) · [DOCX](../archive/化学/2025/广西/广西卷/2025_化学_广西卷.docx) · [MD](../archive/化学/2025/广西/广西卷/2025_化学_广西卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source;supplement_partial_source`
 - 江苏 · 江苏卷 — [PDF](../archive/化学/2025/江苏/江苏卷/2025_化学_江苏卷.pdf) · [DOCX](../archive/化学/2025/江苏/江苏卷/2025_化学_江苏卷.docx) · [MD](../archive/化学/2025/江苏/江苏卷/2025_化学_江苏卷.md) ⚠ `watermarked_source`
 - 河北 · 河北卷 — [PDF](../archive/化学/2025/河北/河北卷/2025_化学_河北卷.pdf) · [DOCX](../archive/化学/2025/河北/河北卷/2025_化学_河北卷.docx) · [MD](../archive/化学/2025/河北/河北卷/2025_化学_河北卷.md)
 - 河南 · 河南卷 — [PDF](../archive/化学/2025/河南/河南卷/2025_化学_河南卷.pdf) · [DOCX](../archive/化学/2025/河南/河南卷/2025_化学_河南卷.docx) · [MD](../archive/化学/2025/河南/河南卷/2025_化学_河南卷.md)
@@ -2229,6 +2230,7 @@
 - 全国 · 河南理综 — [PDF](../archive/化学/2024/全国/河南理综/2024_化学_河南理综.pdf) · [DOCX](../archive/化学/2024/全国/河南理综/2024_化学_河南理综.docx) · [MD](../archive/化学/2024/全国/河南理综/2024_化学_河南理综.md) ⚠ `watermarked_source`
 - 北京 · 北京卷 — [PDF](../archive/化学/2024/北京/北京卷/2024_化学_北京卷.pdf) · [DOCX](../archive/化学/2024/北京/北京卷/2024_化学_北京卷.docx) · [MD](../archive/化学/2024/北京/北京卷/2024_化学_北京卷.md) ⚠ `watermarked_source`
 - 吉林 · 辽宁卷 — [PDF](../archive/化学/2024/吉林/辽宁卷/2024_化学_吉林辽宁卷.pdf) · [DOCX](../archive/化学/2024/吉林/辽宁卷/2024_化学_吉林辽宁卷.docx) · [MD](../archive/化学/2024/吉林/辽宁卷/2024_化学_吉林辽宁卷.md) ⚠ `watermarked_source`
+- 天津 · 天津卷 — [PDF](../archive/化学/2024/天津/天津卷/2024_化学_天津卷.pdf) · [DOCX](../archive/化学/2024/天津/天津卷/2024_化学_天津卷.docx) · [MD](../archive/化学/2024/天津/天津卷/2024_化学_天津卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source;supplement_partial_source`
 - 安徽 · 安徽卷 — [PDF](../archive/化学/2024/安徽/安徽卷/2024_化学_安徽卷.pdf) · [DOCX](../archive/化学/2024/安徽/安徽卷/2024_化学_安徽卷.docx) · [MD](../archive/化学/2024/安徽/安徽卷/2024_化学_安徽卷.md) ⚠ `watermarked_source`
 - 山东 · 山东卷 — [PDF](../archive/化学/2024/山东/山东卷/2024_化学_山东卷.pdf) · [DOCX](../archive/化学/2024/山东/山东卷/2024_化学_山东卷.docx) · [MD](../archive/化学/2024/山东/山东卷/2024_化学_山东卷.md) ⚠ `watermarked_source`
 - 广东 · 广东卷 — [PDF](../archive/化学/2024/广东/广东卷/2024_化学_广东卷.pdf) · [DOCX](../archive/化学/2024/广东/广东卷/2024_化学_广东卷.docx) · [MD](../archive/化学/2024/广东/广东卷/2024_化学_广东卷.md) ⚠ `watermarked_source`

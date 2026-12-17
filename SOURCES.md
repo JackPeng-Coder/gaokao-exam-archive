@@ -13,19 +13,19 @@
 | [MuqueX/gaokao-geography](https://github.com/MuqueX/gaokao-geography) | 2026-12 抓取 | **本轮补全**：地理（2006–2007 四川/重庆文综地理；2008–2011 重庆；2022–2026 多地缺卷） | 36 套 | 填补 31 个缺口格 + 4 套 2006–2007 地理；结构化 YAML 文本，含答案/评分要点。 |
 | [Jillax/gaokao-history-papers](https://github.com/Jillax/gaokao-history-papers) | 2026-12 抓取 | **本轮补全**：2018–2026 历史缺卷 | 28 套 | 填补 28 个缺口格；网页整理版/Word/PDF 文本层与 11 套图版 OCR（含 2024 江西内嵌图 OCR）。 |
 | [gaokzx.com 北京高考在线](https://www.gaokzx.com/gk/shitiku/141763.html) | 2026-12 抓取 | **本轮补全**：2024–2026 语文/英语/化学/生物/政治缺卷 | 46 套 | 填补 52 个缺口格（2026 年 29 格、2025 年 6 格、2024 年 17 格）；2026 黑吉辽蒙政治与 2025 陕晋宁青政治各为跨省共用卷（各对应 4 格）；图版文章逐页 RapidOCR 转文字，含原页参考答案/评分参考。2024 文章 130052 标题为“海南化学”但图片实为“福建历史”，已核对剔除。 |
-| [renrendoc.com 人人文库](https://www.renrendoc.com/) | 2026-12 抓取 | **本轮补全**：2024 年语文/英语/化学/生物/政治缺卷；2025 年全国卷（新疆、西藏）化学/生物/政治/历史/地理及天津/贵州/海南化学、天津/上海/江西/广西/海南/贵州生物、上海/浙江/海南政治 | 26 套 | 填补 35 个缺口格（2024 年 13 格 + 2025 年全国卷 10 格 + 2025 地方卷 12 格）；网页预览文本，题目主体完整，含部分答案/解析或仅学生版题目；公式、图表及页末解析有缺失，逐卷见 `catalog/supplements.csv` 备注。 |
+| [renrendoc.com 人人文库](https://www.renrendoc.com/) | 2026-12 抓取 | **本轮补全**：2024 年语文/英语/化学/生物/政治缺卷（含 2024 天津化学、2025 广西化学）；2025 年全国卷（新疆、西藏）化学/生物/政治/历史/地理及天津/贵州/海南化学、天津/上海/江西/广西/海南/贵州生物、上海/浙江/海南政治 | 28 套 | 填补 37 个缺口格（2024 年 14 格 + 2025 年全国卷 10 格 + 2025 地方卷 13 格）；网页预览文本，题目主体完整，含部分答案/解析或仅学生版题目；公式、图表及页末解析有缺失，逐卷见 `catalog/supplements.csv` 备注；2024 天津化学另据高考直通车同题页面补入 7 道题较完整文本。 |
 | [四川省情网 scsqw.cn](https://scsqw.cn/scyx/scgkt/2000nyh/yy/content_19920) | 2026-12 抓取 | **本轮补全**：2012 年四川英语 | 1 套 | 填补 1 个缺口格；四川省地方志工作办公室公开网页文本（含答案），HTML 文本提取，听力音频与图表缺失。 |
 | [高考直通车 app.gaokaozhitongche.com](https://app.gaokaozhitongche.com/newsexam/pc/KDVLrkVw) | 2026-12 抓取 | **本轮补全**：2024 年上海生物、上海政治；2025 年天津英语（笔试第二次）、上海英语 | 4 套 | 填补 4 个缺口格；网页文本含试题与参考答案/评分标准，HTML 文本提取；部分插图/图表、听力（英语）及 2025 上海英语参考范文末尾缺失，逐卷标注 `supplement_partial_source`。 |
 | [学科网组卷网 zujuan.xkw.com](https://zujuan.xkw.com/thematiclist/16pt7931ct15048n634762.html) | 2026-12 抓取 | **本轮补全**：2024 年海南政治 | 1 套 | 填补 1 个缺口格；Playwright 渲染提取完整试题（22 道选择题 + 5 道非选择题），题号按原卷整理补全；页面仅提供试题、无参考答案，图表/漫画缺失。 |
 | [deekur/gaokaophysics](https://github.com/deekur/gaokaophysics)（2008–2026 部分） | `5f5a32a` | **本轮补全**：2008–2011 安徽/福建/重庆/辽宁/宁夏理综物理；2025–2026 全国理综（西藏/新疆）；2026 重庆物理 | 16 套 | 填补 21 个缺口格；从 PDF 文本层提取。 |
 
-> 合计 **3,372 套试卷**：2008–2026 年九科 2,860 套（原始 2,662 + 补充 198）；1952–2007 年数学 351 套、物理 157 套、地理 4 套（补充 2006–2007 四川/重庆文综地理）。1966–1976 年高考停招，无试卷。共 202 套补充试卷逐卷记录于 `catalog/supplements.csv`。
+> 合计 **3,374 套试卷**：2008–2026 年九科 2,862 套（原始 2,662 + 补充 200）；1952–2007 年数学 351 套、物理 157 套、地理 4 套（补充 2006–2007 四川/重庆文综地理）。1966–1976 年高考停招，无试卷。共 204 套补充试卷逐卷记录于 `catalog/supplements.csv`。
 
 ## 2. 上游目录与元数据
 
 - `catalog/coverage_matrix.csv`、`catalog/missing_or_partial.csv`、`catalog/summary_by_year_subject.csv` 以 biabwish/gaokao-papers-index 的 `data/` 目录为底稿，已合并本轮补全；`catalog/region_paper_type_history.csv`、`catalog/upstream_biabwish_manifest.csv` 保留上游原样。
-- 补全后的覆盖矩阵中，补充行状态为 `present_extra`、范围 `extra`；另有 17 个共用全国卷映射格为 `present_common_mapped`：2008 安徽/福建/辽宁综合科 15 格（全国Ⅰ卷），以及 2015 广西文综政治（新课标全国Ⅱ卷）、2018 广东文综地理（新课标全国Ⅰ卷）；见 `catalog/common_mappings.csv`。`missing_or_partial.csv` 已移除被填补的缺口格（364 → 147 行）。`catalog/supplements.csv` 列出每套补充试卷对应的缺口格、来源、质检标记与三格式路径。
-- `catalog/papers.csv` 是本仓库整合后的总目录（3,372 行），含文本来源、构建状态、页数/字符数/体积、质检标记。
+- 补全后的覆盖矩阵中，补充行状态为 `present_extra`、范围 `extra`；另有 17 个共用全国卷映射格为 `present_common_mapped`：2008 安徽/福建/辽宁综合科 15 格（全国Ⅰ卷），以及 2015 广西文综政治（新课标全国Ⅱ卷）、2018 广东文综地理（新课标全国Ⅰ卷）；见 `catalog/common_mappings.csv`。`missing_or_partial.csv` 已移除被填补的缺口格（364 → 145 行）。`catalog/supplements.csv` 列出每套补充试卷对应的缺口格、来源、质检标记与三格式路径。
+- `catalog/papers.csv` 是本仓库整合后的总目录（3,374 行），含文本来源、构建状态、页数/字符数/体积、质检标记。
 
 ## 3. 由源文件到三种文字版的转换规则
 
@@ -41,7 +41,7 @@
 
 ### 文本来源与 OCR
 
-- **2008–2026 九科（biabwish 原始 2,662 套）**：直接使用 biabwish 上游 OCR/文本提取 Markdown（`pypdf` 2,396 套、`rapidocr` 266 套），清理常见推广水印/页眉页脚行后重新解析排版；补充卷 198 套来自 qingshuo、MuqueX、Jillax、deekur、gaokzx、renrendoc、四川省情网、高考直通车与学科网组卷网。
+- **2008–2026 九科（biabwish 原始 2,662 套）**：直接使用 biabwish 上游 OCR/文本提取 Markdown（`pypdf` 2,396 套、`rapidocr` 266 套），清理常见推广水印/页眉页脚行后重新解析排版；补充卷 200 套来自 qingshuo、MuqueX、Jillax、deekur、gaokzx、renrendoc、四川省情网、高考直通车与学科网组卷网。
 - **1952–2007 数学/物理（508 套）**：326 套直接提取 PDF 内嵌文本层；182 套纯扫描卷（含 1977 年各省卷等）用 RapidOCR 逐页识别后写入文本版。
 
 ## 4. 已调研、可供后续补缺或校订的开源项目（未直接复制）
@@ -58,7 +58,7 @@
 
 ## 5. 已知缺口与质检标记
 
-- 2008–2026 覆盖矩阵共 5,301 格：原始上游覆盖 4,937 格；本轮补充 200 格 + 共用全国卷映射 17 格后 **已覆盖 5,154 格（97.23%）**，剩余 **147 个「年份 × 科目 × 地区」格**为缺失/占位（见 `catalog/missing_or_partial.csv` 与 `docs/COVERAGE.md`），集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
+- 2008–2026 覆盖矩阵共 5,301 格：原始上游覆盖 4,937 格；本轮补充 202 格 + 共用全国卷映射 17 格后 **已覆盖 5,156 格（97.26%）**，剩余 **145 个「年份 × 科目 × 地区」格**为缺失/占位（见 `catalog/missing_or_partial.csv` 与 `docs/COVERAGE.md`），集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
 - 1952–2007 年已纳入数学、物理及 2006–2007 地理（四川/重庆文综地理部分）；语文、英语、化学、生物、政治、历史等早期科目尚未系统纳入，公开开源整理中这些早期科目的完整原卷高度分散，后续可借助 SOURCES 第 4 节项目继续补齐。
 - **已替换修复**：2 套原回忆版（2024 上海数学、2025 福建物理）改用 qingshuo 完整文本；6 套原解析版数学卷（2008 四川、2009 湖南、2010 四川、2011 天津、2011 浙江、2012 广东）改用 [LightYourJourney/gaokao-math-latex](https://github.com/LightYourJourney/gaokao-math-latex) 与 [mattochxueii/henan-gaokao-database](https://github.com/mattochxueii/henan-gaokao-database)（源自 DxAThing LaTeX 语料）的文理试题+答案 LaTeX 文本。`analysis_version` 16 → 10、`recalled_version` 16 → 14、`watermarked_source` 419 → 418。
 - 上游 OCR/文件存在少量已知问题，已在 `catalog/quality_report.csv` 中标记：`title_year_*`（首页标题年份与目录年份不一致）、`analysis_version`（疑似解析版而非空白原卷）、`recalled_version`（回忆版）、`source_uncertain`（来源存疑，如 1958 安徽数学）、`region_unknown`（1958 数学一套地区不明）等。标记不等于定论，欢迎提交 Issue 指正。
