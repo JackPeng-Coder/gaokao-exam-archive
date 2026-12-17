@@ -24,7 +24,7 @@
 | `region_unknown` | 历史文件名标注「不明」（如 1958 数学一套地区不明） | 1 |
 | `choice_section_note` | 历史文件名含选做/文理选做说明 | 1 |
 
-**本轮补充试卷标记**（共 124 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 124 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 28 套；`jillax_image_ocr_source` 11 套；`supplement_partial_source` 2 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套；`replaced_source_structured_math` 6 套；`source_structured_latex` 6 套。
+**本轮补充试卷标记**（共 124 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 124 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 28 套；`jillax_image_ocr_source` 11 套；`supplement_partial_source` 2 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套；`replaced_source_structured_math` 6 套；`source_structured_latex` 6 套；`mapped_common_paper` 5 套。
 
 ## 3. 需要重点复核的试卷（非水印、非补充来源类标记）
 

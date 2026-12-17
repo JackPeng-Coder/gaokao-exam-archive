@@ -34,9 +34,9 @@
 | [江西](#JX) | 158/171 | 92.4% | 13 | 32 | 8 |
 | [辽宁](#LN) | 152/171 | 88.9% | 19 | 56 | 9 |
 | [上海](#SH) | 151/171 | 88.3% | 20 | 224 | 74 |
+| [福建](#FJ) | 145/171 | 84.8% | 26 | 83 | 11 |
+| [安徽](#AH) | 144/171 | 84.2% | 27 | 71 | 10 |
 | [重庆](#CQ) | 141/171 | 82.5% | 30 | 90 | 12 |
-| [福建](#FJ) | 140/171 | 81.9% | 31 | 83 | 11 |
-| [安徽](#AH) | 139/171 | 81.3% | 32 | 71 | 10 |
 
 另有全国卷及跨省/历史地区：`全国`（1148 套）、`三南`（5 套）、`华东`（1 套）。
 
@@ -286,6 +286,24 @@
 
 缺失/占位格（年份-科目，括号内为状态）：2018-政治（missing）；2019-政治（missing）；2020-政治（missing）；2021-政治（missing）；2022-政治（missing）；2023-政治（missing）；2023-生物（missing）；2024-政治（missing）；2024-生物（missing）；2024-英语（missing）；2024-语文（missing）；2025-政治（missing）；2025-生物（missing）；2025-英语（missing）；2026-化学（missing）；2026-历史（missing）；2026-政治（missing）；2026-生物（missing）；2026-英语（missing）；2026-语文（missing）
 
+<a id="FJ"></a>
+## 福建（2008–2026 覆盖 145/171 格，缺失/占位 26 格）
+
+本库实收 **83** 套，年份：1977, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2021, 2022, 2023, 2024, 2025。
+
+- 查看该地区试卷：[语文](../archive/语文/README.md) · [数学](../archive/数学/README.md) · [英语](../archive/英语/README.md) · [物理](../archive/物理/README.md) · [化学](../archive/化学/README.md) · [生物](../archive/生物/README.md) · [政治](../archive/政治/README.md) · [历史](../archive/历史/README.md) · [地理](../archive/地理/README.md)
+
+缺失/占位格（年份-科目，括号内为状态）：2008-英语（missing）；2008-语文（missing）；2009-化学（missing）；2009-历史（missing）；2009-地理（missing）；2009-政治（missing）；2009-生物（missing）；2009-英语（missing）；2009-语文（missing）；2010-化学（missing）；2010-历史（missing）；2010-地理（missing）；2010-政治（missing）；2010-生物（missing）；2010-英语（missing）；2010-语文（missing）；2011-化学（missing）；2011-历史（missing）；2011-地理（missing）；2011-政治（missing）；2011-生物（missing）；2011-英语（missing）；2011-语文（missing）；2024-化学（missing）；2024-政治（missing）；2024-生物（missing）
+
+<a id="AH"></a>
+## 安徽（2008–2026 覆盖 144/171 格，缺失/占位 27 格）
+
+本库实收 **71** 套，年份：1958, 1977, 2004, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2020, 2024, 2025, 2026。
+
+- 查看该地区试卷：[语文](../archive/语文/README.md) · [数学](../archive/数学/README.md) · [英语](../archive/英语/README.md) · [物理](../archive/物理/README.md) · [化学](../archive/化学/README.md) · [生物](../archive/生物/README.md) · [政治](../archive/政治/README.md) · [历史](../archive/历史/README.md) · [地理](../archive/地理/README.md)
+
+缺失/占位格（年份-科目，括号内为状态）：2008-英语（missing）；2008-语文（missing）；2009-化学（missing）；2009-历史（missing）；2009-地理（missing）；2009-政治（missing）；2009-生物（missing）；2009-英语（missing）；2009-语文（missing）；2010-化学（missing）；2010-历史（missing）；2010-地理（missing）；2010-政治（missing）；2010-生物（missing）；2010-英语（missing）；2010-语文（missing）；2011-化学（missing）；2011-历史（missing）；2011-地理（missing）；2011-政治（missing）；2011-生物（missing）；2011-英语（missing）；2011-语文（missing）；2026-化学（placeholder）；2026-历史（placeholder）；2026-地理（placeholder）；2026-政治（placeholder）
+
 <a id="CQ"></a>
 ## 重庆（2008–2026 覆盖 141/171 格，缺失/占位 30 格）
 
@@ -294,24 +312,6 @@
 - 查看该地区试卷：[语文](../archive/语文/README.md) · [数学](../archive/数学/README.md) · [英语](../archive/英语/README.md) · [物理](../archive/物理/README.md) · [化学](../archive/化学/README.md) · [生物](../archive/生物/README.md) · [政治](../archive/政治/README.md) · [历史](../archive/历史/README.md) · [地理](../archive/地理/README.md)
 
 缺失/占位格（年份-科目，括号内为状态）：2008-化学（missing）；2008-历史（missing）；2008-政治（missing）；2008-生物（missing）；2008-英语（missing）；2008-语文（missing）；2009-化学（missing）；2009-历史（missing）；2009-政治（missing）；2009-生物（missing）；2009-英语（missing）；2009-语文（missing）；2010-化学（missing）；2010-历史（missing）；2010-政治（missing）；2010-生物（missing）；2010-英语（missing）；2010-语文（missing）；2011-化学（missing）；2011-历史（missing）；2011-政治（missing）；2011-生物（missing）；2011-英语（missing）；2011-语文（missing）；2021-政治（missing）；2024-化学（missing）；2024-政治（missing）；2024-生物（missing）；2026-化学（placeholder）；2026-生物（placeholder）
-
-<a id="FJ"></a>
-## 福建（2008–2026 覆盖 140/171 格，缺失/占位 31 格）
-
-本库实收 **83** 套，年份：1977, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2021, 2022, 2023, 2024, 2025。
-
-- 查看该地区试卷：[语文](../archive/语文/README.md) · [数学](../archive/数学/README.md) · [英语](../archive/英语/README.md) · [物理](../archive/物理/README.md) · [化学](../archive/化学/README.md) · [生物](../archive/生物/README.md) · [政治](../archive/政治/README.md) · [历史](../archive/历史/README.md) · [地理](../archive/地理/README.md)
-
-缺失/占位格（年份-科目，括号内为状态）：2008-化学（missing）；2008-历史（missing）；2008-地理（missing）；2008-政治（missing）；2008-生物（missing）；2008-英语（missing）；2008-语文（missing）；2009-化学（missing）；2009-历史（missing）；2009-地理（missing）；2009-政治（missing）；2009-生物（missing）；2009-英语（missing）；2009-语文（missing）；2010-化学（missing）；2010-历史（missing）；2010-地理（missing）；2010-政治（missing）；2010-生物（missing）；2010-英语（missing）；2010-语文（missing）；2011-化学（missing）；2011-历史（missing）；2011-地理（missing）；2011-政治（missing）；2011-生物（missing）；2011-英语（missing）；2011-语文（missing）；2024-化学（missing）；2024-政治（missing）；2024-生物（missing）
-
-<a id="AH"></a>
-## 安徽（2008–2026 覆盖 139/171 格，缺失/占位 32 格）
-
-本库实收 **71** 套，年份：1958, 1977, 2004, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2020, 2024, 2025, 2026。
-
-- 查看该地区试卷：[语文](../archive/语文/README.md) · [数学](../archive/数学/README.md) · [英语](../archive/英语/README.md) · [物理](../archive/物理/README.md) · [化学](../archive/化学/README.md) · [生物](../archive/生物/README.md) · [政治](../archive/政治/README.md) · [历史](../archive/历史/README.md) · [地理](../archive/地理/README.md)
-
-缺失/占位格（年份-科目，括号内为状态）：2008-化学（missing）；2008-历史（missing）；2008-地理（missing）；2008-政治（missing）；2008-生物（missing）；2008-英语（missing）；2008-语文（missing）；2009-化学（missing）；2009-历史（missing）；2009-地理（missing）；2009-政治（missing）；2009-生物（missing）；2009-英语（missing）；2009-语文（missing）；2010-化学（missing）；2010-历史（missing）；2010-地理（missing）；2010-政治（missing）；2010-生物（missing）；2010-英语（missing）；2010-语文（missing）；2011-化学（missing）；2011-历史（missing）；2011-地理（missing）；2011-政治（missing）；2011-生物（missing）；2011-英语（missing）；2011-语文（missing）；2026-化学（placeholder）；2026-历史（placeholder）；2026-地理（placeholder）；2026-政治（placeholder）
 
 <a id="全国"></a>
 ## 全国

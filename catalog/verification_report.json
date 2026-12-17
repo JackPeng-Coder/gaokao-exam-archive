@@ -1,18 +1,18 @@
 {
- "verified_at": "2026-12-17 11:55:05",
+ "verified_at": "2026-12-17 11:59:40",
  "total": 3294,
  "pdf_ok": 3294,
  "docx_ok": 3294,
  "md_ok": 3294,
  "artifact_errors": 0,
  "error_details": [],
- "links_checked": 40086,
+ "links_checked": 40089,
  "links_broken": 0,
  "broken_links": [],
  "totals": {
   "pdf_bytes": 627990393,
   "docx_bytes": 148551901,
-  "md_bytes": 42727048,
+  "md_bytes": 42727323,
   "pdf_pages": 14785,
   "pdf_chars": 20092328,
   "pdf_images": 0,
@@ -40,5 +40,5 @@
   "html-text": 13,
   "docx-text": 1
  },
- "elapsed_sec": 13.0
+ "elapsed_sec": 12.8
 }

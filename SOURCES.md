@@ -19,7 +19,7 @@
 ## 2. 上游目录与元数据
 
 - `catalog/coverage_matrix.csv`、`catalog/missing_or_partial.csv`、`catalog/summary_by_year_subject.csv` 以 biabwish/gaokao-papers-index 的 `data/` 目录为底稿，已合并本轮补全；`catalog/region_paper_type_history.csv`、`catalog/upstream_biabwish_manifest.csv` 保留上游原样。
-- 补全后的覆盖矩阵中，补充行状态为 `present_extra`、范围 `extra`；`missing_or_partial.csv` 已移除被填补的缺口格（364 → 257 行）。`catalog/supplements.csv` 列出每套补充试卷对应的缺口格、来源、质检标记与三格式路径。
+- 补全后的覆盖矩阵中，补充行状态为 `present_extra`、范围 `extra`；另有 10 个 2008 安徽/福建综合科格为 `present_common_mapped`（2008 年两省语数英自主命题，文综/理综使用全国统一命题全国Ⅰ卷；见 `catalog/common_mappings.csv`）。`missing_or_partial.csv` 已移除被填补的缺口格（364 → 247 行）。`catalog/supplements.csv` 列出每套补充试卷对应的缺口格、来源、质检标记与三格式路径。
 - `catalog/papers.csv` 是本仓库整合后的总目录（3,294 行），含文本来源、构建状态、页数/字符数/体积、质检标记。
 
 ## 3. 由源文件到三种文字版的转换规则
@@ -53,7 +53,7 @@
 
 ## 5. 已知缺口与质检标记
 
-- 2008–2026 覆盖矩阵共 5,301 格：原始上游覆盖 4,937 格；本轮补充 107 格后 **已覆盖 5,044 格（95.15%）**，剩余 **257 个「年份 × 科目 × 地区」格**为缺失/占位（见 `catalog/missing_or_partial.csv` 与 `docs/COVERAGE.md`），集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
+- 2008–2026 覆盖矩阵共 5,301 格：原始上游覆盖 4,937 格；本轮补充 107 格 + 全国Ⅰ卷共用卷映射 10 格后 **已覆盖 5,054 格（95.34%）**，剩余 **247 个「年份 × 科目 × 地区」格**为缺失/占位（见 `catalog/missing_or_partial.csv` 与 `docs/COVERAGE.md`），集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
 - 1952–2007 年已纳入数学、物理及 2006–2007 地理（四川/重庆文综地理部分）；语文、英语、化学、生物、政治、历史等早期科目尚未系统纳入，公开开源整理中这些早期科目的完整原卷高度分散，后续可借助 SOURCES 第 4 节项目继续补齐。
 - **已替换修复**：2 套原回忆版（2024 上海数学、2025 福建物理）改用 qingshuo 完整文本；6 套原解析版数学卷（2008 四川、2009 湖南、2010 四川、2011 天津、2011 浙江、2012 广东）改用 [LightYourJourney/gaokao-math-latex](https://github.com/LightYourJourney/gaokao-math-latex) 与 [mattochxueii/henan-gaokao-database](https://github.com/mattochxueii/henan-gaokao-database)（源自 DxAThing LaTeX 语料）的文理试题+答案 LaTeX 文本。`analysis_version` 16 → 10、`recalled_version` 16 → 14、`watermarked_source` 419 → 418。
 - 上游 OCR/文件存在少量已知问题，已在 `catalog/quality_report.csv` 中标记：`title_year_*`（首页标题年份与目录年份不一致）、`analysis_version`（疑似解析版而非空白原卷）、`recalled_version`（回忆版）、`source_uncertain`（来源存疑，如 1958 安徽数学）、`region_unknown`（1958 数学一套地区不明）等。标记不等于定论，欢迎提交 Issue 指正。

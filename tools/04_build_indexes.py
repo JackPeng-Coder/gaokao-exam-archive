@@ -223,7 +223,7 @@ def main():
              '## 1. 总览', '',
              '| 范围 | 科目 | 覆盖情况 | 实收独立试卷 |', '| --- | --- | --- | ---: |',
              f"| 1952–2007 | 数学、物理、地理（2006–2007 补充） | 1952–1965 全国卷及 1958 分省卷、1977 恢复高考各省卷、1980s–2007 全国/分省卷、2000–2007 春季高考等；1966–1976 停招；2006–2007 四川/重庆文综地理 4 套 | {sum(1 for r in records if r['year'] < 2008)} |",
-             f"| 2008–2026 | 语文、数学、英语、物理、化学、生物、政治、历史、地理 | 覆盖矩阵 {cov_ok + cov_analysis + cov_missing} 格：已覆盖 {cov_ok}（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%，其中补充 {stats.get('supplement_filled_cells', 0)} 格）、仅解析 {cov_analysis}、缺失/占位 {cov_missing}（{cov_missing/(cov_ok+cov_analysis+cov_missing)*100:.2f}%） | {sum(1 for r in records if r['year'] >= 2008)} |",
+             f"| 2008–2026 | 语文、数学、英语、物理、化学、生物、政治、历史、地理 | 覆盖矩阵 {cov_ok + cov_analysis + cov_missing} 格：已覆盖 {cov_ok}（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%，其中补充 {stats.get('supplement_filled_cells', 0)} 格、共用卷映射 {stats.get('mapped_common_cells', 0)} 格）、仅解析 {cov_analysis}、缺失/占位 {cov_missing}（{cov_missing/(cov_ok+cov_analysis+cov_missing)*100:.2f}%） | {sum(1 for r in records if r['year'] >= 2008)} |",
              f"| **合计** | 九科（历史含数理 + 2006–2007 地理） | 1952–2026（不含停招期） | **{total}** |", '',
              '> 说明：覆盖矩阵的「格」是「年份 × 科目 × 省级地区」；通用全国卷只保存一份但映射到多个省份格，因此「已覆盖格数」远大于独立试卷数。缺失格不代表该考试不存在，而是本仓库/上游尚未收录到可用的完整原卷。', '',
              '## 2. 2008–2026 年：按年份', '',
@@ -271,8 +271,8 @@ def main():
     for g, cs in src_cells.items():
         src_subj[g] = collections.Counter(c.split('|')[1] for c in cs)
     srows = read_csv(os.path.join(CATALOG, 'supplements.csv'))
-    lines += ['', '## 7. 本轮补全明细（补充试卷）', '',
-              f"本轮共补入 **{len(ex)}** 套试卷，填补 2008–2026 覆盖缺口 **{stats.get('supplement_filled_cells', 0)} 格**（覆盖率 93.13% → {cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%），并补充 2006–2007 地理 4 套。逐卷清单见 [`catalog/supplements.csv`](../catalog/supplements.csv)。", '',
+    lines += ['', '## 7. 本轮补全明细（补充试卷 + 共用卷映射）', '',
+              f"本轮共补入 **{len(ex)}** 套试卷，填补 2008–2026 覆盖缺口 **{stats.get('supplement_filled_cells', 0)} 格**；另将 2008 安徽/福建 综合科（全国Ⅰ卷共用）映射到已有全国Ⅰ卷文本，填补 **{stats.get('mapped_common_cells', 0)} 格**（见 [`catalog/common_mappings.csv`](../catalog/common_mappings.csv)）。合计填补 **{stats.get('supplement_filled_cells', 0) + stats.get('mapped_common_cells', 0)} 格**，覆盖率 93.13% → {cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%；并补充 2006–2007 地理 4 套。逐卷清单见 [`catalog/supplements.csv`](../catalog/supplements.csv)。", '',
               '| 来源 | 新增套数 | 填补缺口格 | 科目分布（格） |', '| --- | ---: | ---: | --- |']
     for g in sorted(src_cnt, key=lambda x: -src_cnt[x]):
         dist = '、'.join(f"{k} {v}" for k, v in src_subj[g].most_common()) or '—（历史补充）'
@@ -316,12 +316,12 @@ def main():
              f"| `region_unknown` | 历史文件名标注「不明」（如 1958 数学一套地区不明） | {flag_count.get('region_unknown', 0)} |",
              f"| `choice_section_note` | 历史文件名含选做/文理选做说明 | {flag_count.get('choice_section_note', 0)} |", '',
              f"**本轮补充试卷标记**（共 {stats.get('supplement_papers', 0)} 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：" +
-             '；'.join(f"`{k}` {flag_count.get(k, 0)} 套" for k in ['supplement', 'qingshuo_curated', 'muque_verified_full', 'supplement_partial_or_unverified_source', 'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'supplement_partial_source', 'replaced_source_qingshuo', 'source_verified_clean', 'replaced_source_structured_math', 'source_structured_latex'] if flag_count.get(k)) + '。',
+             '；'.join(f"`{k}` {flag_count.get(k, 0)} 套" for k in ['supplement', 'qingshuo_curated', 'muque_verified_full', 'supplement_partial_or_unverified_source', 'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'supplement_partial_source', 'replaced_source_qingshuo', 'source_verified_clean', 'replaced_source_structured_math', 'source_structured_latex', 'mapped_common_paper'] if flag_count.get(k)) + '。',
              '', '## 3. 需要重点复核的试卷（非水印、非补充来源类标记）', '',
              '| 序号 | 年份 | 科目 | 地区 | 卷种 | 标记 | 文件 |', '| ---: | ---: | --- | --- | --- | --- | --- |']
     SUP_FLAGS = {'supplement', 'qingshuo_curated', 'muque_verified_full', 'supplement_partial_or_unverified_source',
                  'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'supplement_partial_source',
-                 'replaced_source_qingshuo', 'source_verified_clean', 'replaced_source_structured_math', 'source_structured_latex'}
+                 'replaced_source_qingshuo', 'source_verified_clean', 'replaced_source_structured_math', 'source_structured_latex', 'mapped_common_paper'}
     seen = set()
     for q in qr:
         fl = [f for f in q['flags'].split(';') if f and f != 'watermarked_source' and f not in SUP_FLAGS]
@@ -402,7 +402,7 @@ def main():
 | 2008–2026：九科 × 31 省 × 19 年覆盖矩阵 | **{cov_ok}/{cov_ok + cov_analysis + cov_missing} 格（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）** |
 | 2008–2026：独立试卷 | **{sum(1 for r in records if r['year'] >= 2008)} 套**（九科：语文、数学、英语、物理、化学、生物、政治、历史、地理） |
 | 1952–2007：历史试卷 | **{sum(1 for r in records if r['year'] < 2008)} 套**（{hist_txt}） |
-| 本轮补录（原缺口格 + 2006–2007 地理） | **{stats.get('supplement_papers', 0)} 套**，填补 **{stats.get('supplement_filled_cells', 0)}** 个 2008–2026 覆盖缺口格 |
+| 本轮补录（原缺口格 + 2006–2007 地理） | **{stats.get('supplement_papers', 0)} 套**，填补 **{stats.get('supplement_filled_cells', 0)}** 个 2008–2026 覆盖缺口格；另以全国Ⅰ卷共用卷映射填补 **{stats.get('mapped_common_cells', 0)}** 格 |
 | 仓库内文件体积（PDF + DOCX + MD） | 约 {total_size} |
 | 最后重建 | {time.strftime('%Y-%m-%d')} |
 
@@ -438,9 +438,10 @@ def main():
 | [MuqueX/gaokao-geography](https://github.com/MuqueX/gaokao-geography) | 36 | 31 格 | 2008–2011 重庆文综地理；2022–2026 北京/天津/上海/河北/江苏/福建/江西/广西/海南/重庆/贵州/浙江/河南/湖北/云南/甘肃地理（含 2006–2007 四川/重庆 4 套历史地理） |
 | [Jillax/gaokao-history-papers](https://github.com/Jillax/gaokao-history-papers) | 28 | 28 格 | 2018–2026 上海/天津/河北/浙江/福建/江西/广西/海南/湖北/北京/贵州/重庆/甘肃历史（含网页整理版、Word 版、PDF 文本层与 11 套图版 OCR） |
 | [deekur/gaokaophysics](https://github.com/deekur/gaokaophysics) | 16 | 21 格 | 2008–2011 安徽/福建/重庆/辽宁/宁夏理综物理；2025–2026 全国理综（西藏/新疆）、2026 重庆物理 |
-| **合计** | **{stats.get('supplement_papers', 0)}** | **{stats.get('supplement_filled_cells', 0)} 格** | 2008–2026 覆盖格 4,937 → **{cov_ok}**（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）；缺失/占位 363 → **{cov_missing}** |
+| 全国Ⅰ卷共用卷映射（无新文件，复用 5 套源卷） | — | 10 格 | 2008 安徽/福建 综合科（文综/理综）使用全国统一命题全国Ⅰ卷：政治、历史、地理、化学、生物各 2 格；依据教育部/省招委政策与 deekur 2008 大纲1理综适用地区，逐格记录于 [`catalog/common_mappings.csv`](catalog/common_mappings.csv) |
+| **合计** | **{stats.get('supplement_papers', 0)} 套 + 映射** | **{stats.get('supplement_filled_cells', 0) + stats.get('mapped_common_cells', 0)} 格** | 2008–2026 覆盖格 4,937 → **{cov_ok}**（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）；缺失/占位 363 → **{cov_missing}** |
 
-> 补充试卷全部为纯文字版（MD / DOCX / PDF），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、1 套回忆整理（2023 上海）、11 套图版 OCR；其余为 qingshuo 整理文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
+> 补充试卷全部为纯文字版（MD / DOCX / PDF），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)；共用卷映射见 [`catalog/common_mappings.csv`](catalog/common_mappings.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、1 套回忆整理（2023 上海）、11 套图版 OCR；其余为 qingshuo 整理文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
 
 ## 🧭 快速导航
 
@@ -505,7 +506,7 @@ archive/物理/1952/全国/全国卷/
 
 ## ✅ 覆盖范围与已知缺口（诚实说明）
 
-- **2008–2026 九科**：覆盖矩阵 {cov_ok + cov_analysis + cov_missing} 格中已覆盖 **{cov_ok} 格（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）**（原始上游 4,937 格 + 本轮补充 {stats.get('supplement_filled_cells', 0)} 格），另有仅解析 {cov_analysis} 格、缺失/占位 **{cov_missing} 格（{cov_missing/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）**。剩余缺口按科目：{ '、'.join(f"{s} {sum(1 for m in miss if m['科目'] == s)}" for s in SUBJECTS if any(m['科目'] == s for m in miss)) }；主要集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年部分自主命题选考科目（政治、化学、生物、英语、语文、历史、地理）。逐格清单见 [`catalog/missing_or_partial.csv`](catalog/missing_or_partial.csv)。
+- **2008–2026 九科**：覆盖矩阵 {cov_ok + cov_analysis + cov_missing} 格中已覆盖 **{cov_ok} 格（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）**（原始上游 4,937 格 + 本轮补充 {stats.get('supplement_filled_cells', 0)} 格 + 共用卷映射 {stats.get('mapped_common_cells', 0)} 格），另有仅解析 {cov_analysis} 格、缺失/占位 **{cov_missing} 格（{cov_missing/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）**。剩余缺口按科目：{ '、'.join(f"{s} {sum(1 for m in miss if m['科目'] == s)}" for s in SUBJECTS if any(m['科目'] == s for m in miss)) }；主要集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年部分自主命题选考科目（政治、化学、生物、英语、语文、历史、地理）。逐格清单见 [`catalog/missing_or_partial.csv`](catalog/missing_or_partial.csv)。
 - **1952–2007**：收录数学 351 套、物理 157 套，以及本轮补充的 **2006–2007 四川/重庆文科综合地理部分 4 套**；其余科目早期试卷在公开开源整理中高度分散，尚未纳入本版本，欢迎按 `SOURCES.md` 第 4 节线索贡献。
 - **答案/评分细则/听力**：当前以完整试卷文本为主，未系统收录答案、评分细则与英语听力音频（MuqueX 地理补充与 deekur 物理文本层中自带的部分答案/解析随文保留）。
 - **纯文字版不含插图**：为满足「全部文字版而非图片」的要求，PDF/DOCX/MD 均不嵌入原卷扫描页、几何图、地图、实验图或化学结构式；这类信息需通过 `source_url` 查看上游原卷。
