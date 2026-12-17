@@ -3275,7 +3275,7 @@
 - 海南 · 海南文综 — [PDF](../archive/政治/2008/海南/海南文综/2008_政治_海南文综.pdf) · [DOCX](../archive/政治/2008/海南/海南文综/2008_政治_海南文综.docx) · [MD](../archive/政治/2008/海南/海南文综/2008_政治_海南文综.md)
 
 <a id="历史"></a>
-## 历史（353 套）
+## 历史（357 套）
 
 科目说明：[archive/历史/README.md](../archive/历史/README.md)
 
@@ -3300,6 +3300,7 @@
 - 湖北 · 湖北卷 — [PDF](../archive/历史/2026/湖北/湖北卷/2026_历史_湖北卷.pdf) · [DOCX](../archive/历史/2026/湖北/湖北卷/2026_历史_湖北卷.docx) · [MD](../archive/历史/2026/湖北/湖北卷/2026_历史_湖北卷.md) ⚠ `supplement;jillax_catalog`
 - 湖南 · 湖南卷 — [PDF](../archive/历史/2026/湖南/湖南卷/2026_历史_湖南卷.pdf) · [DOCX](../archive/历史/2026/湖南/湖南卷/2026_历史_湖南卷.docx) · [MD](../archive/历史/2026/湖南/湖南卷/2026_历史_湖南卷.md)
 - 甘肃 · 甘肃卷 — [PDF](../archive/历史/2026/甘肃/甘肃卷/2026_历史_甘肃卷.pdf) · [DOCX](../archive/历史/2026/甘肃/甘肃卷/2026_历史_甘肃卷.docx) · [MD](../archive/历史/2026/甘肃/甘肃卷/2026_历史_甘肃卷.md) ⚠ `supplement;jillax_catalog`
+- 重庆 · 重庆卷 — [PDF](../archive/历史/2026/重庆/重庆卷/2026_历史_重庆卷.pdf) · [DOCX](../archive/历史/2026/重庆/重庆卷/2026_历史_重庆卷.docx) · [MD](../archive/历史/2026/重庆/重庆卷/2026_历史_重庆卷.md) ⚠ `supplement;jillax_catalog;jillax_image_ocr_source`
 - 陕西 · 陕西卷 — [PDF](../archive/历史/2026/陕西/陕西卷/2026_历史_陕西卷.pdf) · [DOCX](../archive/历史/2026/陕西/陕西卷/2026_历史_陕西卷.docx) · [MD](../archive/历史/2026/陕西/陕西卷/2026_历史_陕西卷.md)
 - 青海 · 青海卷 — [PDF](../archive/历史/2026/青海/青海卷/2026_历史_青海卷.pdf) · [DOCX](../archive/历史/2026/青海/青海卷/2026_历史_青海卷.docx) · [MD](../archive/历史/2026/青海/青海卷/2026_历史_青海卷.md)
 
@@ -3327,6 +3328,7 @@
 - 湖南 · 湖南卷 — [PDF](../archive/历史/2025/湖南/湖南卷/2025_历史_湖南卷.pdf) · [DOCX](../archive/历史/2025/湖南/湖南卷/2025_历史_湖南卷.docx) · [MD](../archive/历史/2025/湖南/湖南卷/2025_历史_湖南卷.md)
 - 甘肃 · 甘肃卷 — [PDF](../archive/历史/2025/甘肃/甘肃卷/2025_历史_甘肃卷.pdf) · [DOCX](../archive/历史/2025/甘肃/甘肃卷/2025_历史_甘肃卷.docx) · [MD](../archive/历史/2025/甘肃/甘肃卷/2025_历史_甘肃卷.md)
 - 福建 · 福建卷 — [PDF](../archive/历史/2025/福建/福建卷/2025_历史_福建卷.pdf) · [DOCX](../archive/历史/2025/福建/福建卷/2025_历史_福建卷.docx) · [MD](../archive/历史/2025/福建/福建卷/2025_历史_福建卷.md) ⚠ `supplement;jillax_catalog;jillax_image_ocr_source`
+- 贵州 · 贵州卷 — [PDF](../archive/历史/2025/贵州/贵州卷/2025_历史_贵州卷.pdf) · [DOCX](../archive/历史/2025/贵州/贵州卷/2025_历史_贵州卷.docx) · [MD](../archive/历史/2025/贵州/贵州卷/2025_历史_贵州卷.md) ⚠ `supplement;jillax_catalog`
 - 辽宁 · 内蒙古卷 — [PDF](../archive/历史/2025/辽宁/内蒙古卷/2025_历史_辽宁内蒙古卷.pdf) · [DOCX](../archive/历史/2025/辽宁/内蒙古卷/2025_历史_辽宁内蒙古卷.docx) · [MD](../archive/历史/2025/辽宁/内蒙古卷/2025_历史_辽宁内蒙古卷.md)
 - 重庆 · 重庆卷 — [PDF](../archive/历史/2025/重庆/重庆卷/2025_历史_重庆卷.pdf) · [DOCX](../archive/历史/2025/重庆/重庆卷/2025_历史_重庆卷.docx) · [MD](../archive/历史/2025/重庆/重庆卷/2025_历史_重庆卷.md)
 - 陕西 · 山西卷 — [PDF](../archive/历史/2025/陕西/山西卷/2025_历史_陕西山西卷.pdf) · [DOCX](../archive/历史/2025/陕西/山西卷/2025_历史_陕西山西卷.docx) · [MD](../archive/历史/2025/陕西/山西卷/2025_历史_陕西山西卷.md)
@@ -3350,8 +3352,10 @@
 - 广东 · 广东卷 — [PDF](../archive/历史/2024/广东/广东卷/2024_历史_广东卷.pdf) · [DOCX](../archive/历史/2024/广东/广东卷/2024_历史_广东卷.docx) · [MD](../archive/历史/2024/广东/广东卷/2024_历史_广东卷.md) ⚠ `watermarked_source`
 - 广西 · 广西卷 — [PDF](../archive/历史/2024/广西/广西卷/2024_历史_广西卷.pdf) · [DOCX](../archive/历史/2024/广西/广西卷/2024_历史_广西卷.docx) · [MD](../archive/历史/2024/广西/广西卷/2024_历史_广西卷.md) ⚠ `supplement;jillax_catalog;jillax_image_ocr_source`
 - 江苏 · 江苏卷 — [PDF](../archive/历史/2024/江苏/江苏卷/2024_历史_江苏卷.pdf) · [DOCX](../archive/历史/2024/江苏/江苏卷/2024_历史_江苏卷.docx) · [MD](../archive/历史/2024/江苏/江苏卷/2024_历史_江苏卷.md) ⚠ `watermarked_source`
+- 江西 · 江西卷 — [PDF](../archive/历史/2024/江西/江西卷/2024_历史_江西卷.pdf) · [DOCX](../archive/历史/2024/江西/江西卷/2024_历史_江西卷.docx) · [MD](../archive/历史/2024/江西/江西卷/2024_历史_江西卷.md) ⚠ `supplement;jillax_catalog;jillax_image_ocr_source`
 - 河北 · 河北卷 — [PDF](../archive/历史/2024/河北/河北卷/2024_历史_河北卷.pdf) · [DOCX](../archive/历史/2024/河北/河北卷/2024_历史_河北卷.docx) · [MD](../archive/历史/2024/河北/河北卷/2024_历史_河北卷.md) ⚠ `supplement;jillax_catalog`
 - 浙江 · 浙江卷 — [PDF](../archive/历史/2024/浙江/浙江卷/2024_历史_浙江卷.pdf) · [DOCX](../archive/历史/2024/浙江/浙江卷/2024_历史_浙江卷.docx) · [MD](../archive/历史/2024/浙江/浙江卷/2024_历史_浙江卷.md) ⚠ `watermarked_source`
+- 海南 · 海南卷 — [PDF](../archive/历史/2024/海南/海南卷/2024_历史_海南卷.pdf) · [DOCX](../archive/历史/2024/海南/海南卷/2024_历史_海南卷.docx) · [MD](../archive/历史/2024/海南/海南卷/2024_历史_海南卷.md) ⚠ `supplement;jillax_catalog;jillax_image_ocr_source`
 - 湖北 · 湖北卷 — [PDF](../archive/历史/2024/湖北/湖北卷/2024_历史_湖北卷.pdf) · [DOCX](../archive/历史/2024/湖北/湖北卷/2024_历史_湖北卷.docx) · [MD](../archive/历史/2024/湖北/湖北卷/2024_历史_湖北卷.md) ⚠ `watermarked_source`
 - 湖南 · 湖南卷 — [PDF](../archive/历史/2024/湖南/湖南卷/2024_历史_湖南卷.pdf) · [DOCX](../archive/历史/2024/湖南/湖南卷/2024_历史_湖南卷.docx) · [MD](../archive/历史/2024/湖南/湖南卷/2024_历史_湖南卷.md) ⚠ `watermarked_source`
 - 甘肃 · 甘肃卷 — [PDF](../archive/历史/2024/甘肃/甘肃卷/2024_历史_甘肃卷.pdf) · [DOCX](../archive/历史/2024/甘肃/甘肃卷/2024_历史_甘肃卷.docx) · [MD](../archive/历史/2024/甘肃/甘肃卷/2024_历史_甘肃卷.md) ⚠ `watermarked_source`

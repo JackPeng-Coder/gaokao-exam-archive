@@ -436,11 +436,11 @@ def main():
 | --- | ---: | ---: | --- |
 | [qingshuo/China-Gaokao-Papers-Collection](https://github.com/qingshuo/China-Gaokao-Papers-Collection) | 44 | 18 数学 + 9 物理 = 27 格 | 2008–2011 安徽/福建/湖北/重庆 数学文理 32 套；2024–2026 天津/福建/重庆/贵州物理、北京/上海/浙江数学物理等 |
 | [MuqueX/gaokao-geography](https://github.com/MuqueX/gaokao-geography) | 36 | 31 格 | 2008–2011 重庆文综地理；2022–2026 北京/天津/上海/河北/江苏/福建/江西/广西/海南/重庆/贵州/浙江/河南/湖北/云南/甘肃地理（含 2006–2007 四川/重庆 4 套历史地理） |
-| [Jillax/gaokao-history-papers](https://github.com/Jillax/gaokao-history-papers) | 24 | 24 格 | 2018–2026 上海/天津/河北/浙江/福建/江西/广西/海南/湖北/北京/贵州/甘肃历史（含网页整理版、Word 版、PDF 文本层与 8 套图版 OCR） |
+| [Jillax/gaokao-history-papers](https://github.com/Jillax/gaokao-history-papers) | 28 | 28 格 | 2018–2026 上海/天津/河北/浙江/福建/江西/广西/海南/湖北/北京/贵州/重庆/甘肃历史（含网页整理版、Word 版、PDF 文本层与 11 套图版 OCR） |
 | [deekur/gaokaophysics](https://github.com/deekur/gaokaophysics) | 16 | 21 格 | 2008–2011 安徽/福建/重庆/辽宁/宁夏理综物理；2025–2026 全国理综（西藏/新疆）、2026 重庆物理 |
 | **合计** | **{stats.get('supplement_papers', 0)}** | **{stats.get('supplement_filled_cells', 0)} 格** | 2008–2026 覆盖格 4,937 → **{cov_ok}**（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）；缺失/占位 363 → **{cov_missing}** |
 
-> 补充试卷全部为纯文字版（MD / DOCX / PDF），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、1 套回忆整理（2023 上海）、8 套图版 OCR；其余为 qingshuo 整理文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
+> 补充试卷全部为纯文字版（MD / DOCX / PDF），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、1 套回忆整理（2023 上海）、11 套图版 OCR；其余为 qingshuo 整理文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
 
 ## 🧭 快速导航
 

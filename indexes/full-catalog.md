@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3290** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3294** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3296,3 +3296,7 @@
 | 3288 | 2024 | 历史 | 福建 | 福建卷 | 20 | [PDF](../archive/历史/2024/福建/福建卷/2024_历史_福建卷.pdf) | [DOCX](../archive/历史/2024/福建/福建卷/2024_历史_福建卷.docx) | [MD](../archive/历史/2024/福建/福建卷/2024_历史_福建卷.md) | supplement jillax_catalog jillax_image_ocr_source |
 | 3289 | 2024 | 历史 | 贵州 | 贵州卷 | 13 | [PDF](../archive/历史/2024/贵州/贵州卷/2024_历史_贵州卷.pdf) | [DOCX](../archive/历史/2024/贵州/贵州卷/2024_历史_贵州卷.docx) | [MD](../archive/历史/2024/贵州/贵州卷/2024_历史_贵州卷.md) | supplement jillax_catalog |
 | 3290 | 2025 | 历史 | 海南 | 海南卷 | 9 | [PDF](../archive/历史/2025/海南/海南卷/2025_历史_海南卷.pdf) | [DOCX](../archive/历史/2025/海南/海南卷/2025_历史_海南卷.docx) | [MD](../archive/历史/2025/海南/海南卷/2025_历史_海南卷.md) | supplement jillax_catalog jillax_image_ocr_source |
+| 3291 | 2024 | 历史 | 海南 | 海南卷 | 22 | [PDF](../archive/历史/2024/海南/海南卷/2024_历史_海南卷.pdf) | [DOCX](../archive/历史/2024/海南/海南卷/2024_历史_海南卷.docx) | [MD](../archive/历史/2024/海南/海南卷/2024_历史_海南卷.md) | supplement jillax_catalog jillax_image_ocr_source |
+| 3292 | 2025 | 历史 | 贵州 | 贵州卷 | 1 | [PDF](../archive/历史/2025/贵州/贵州卷/2025_历史_贵州卷.pdf) | [DOCX](../archive/历史/2025/贵州/贵州卷/2025_历史_贵州卷.docx) | [MD](../archive/历史/2025/贵州/贵州卷/2025_历史_贵州卷.md) | supplement jillax_catalog |
+| 3293 | 2026 | 历史 | 重庆 | 重庆卷 | 4 | [PDF](../archive/历史/2026/重庆/重庆卷/2026_历史_重庆卷.pdf) | [DOCX](../archive/历史/2026/重庆/重庆卷/2026_历史_重庆卷.docx) | [MD](../archive/历史/2026/重庆/重庆卷/2026_历史_重庆卷.md) | supplement jillax_catalog jillax_image_ocr_source |
+| 3294 | 2024 | 历史 | 江西 | 江西卷 | 9 | [PDF](../archive/历史/2024/江西/江西卷/2024_历史_江西卷.pdf) | [DOCX](../archive/历史/2024/江西/江西卷/2024_历史_江西卷.docx) | [MD](../archive/历史/2024/江西/江西卷/2024_历史_江西卷.md) | supplement jillax_catalog jillax_image_ocr_source |

@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17 11:43:12",
- "total_papers": 3290,
+ "generated_at": "2026-12-17 11:54:52",
+ "total_papers": 3294,
  "years": [
   1952,
   2026
  ],
- "total_pages": 24247,
+ "total_pages": 24283,
  "by_year": {
   "1952": 2,
   "1953": 2,
@@ -68,9 +68,9 @@
   "2021": 117,
   "2022": 118,
   "2023": 147,
-  "2024": 146,
-  "2025": 150,
-  "2026": 130
+  "2024": 148,
+  "2025": 151,
+  "2026": 131
  },
  "by_subject": {
   "语文": 221,
@@ -80,7 +80,7 @@
   "化学": 339,
   "生物": 335,
   "政治": 269,
-  "历史": 353,
+  "历史": 357,
   "地理": 369
  },
  "by_area": {
@@ -92,9 +92,9 @@
   "浙江": 168,
   "广东": 137,
   "山东": 127,
-  "海南": 105,
+  "海南": 106,
   "四川": 96,
-  "重庆": 89,
+  "重庆": 90,
   "福建": 83,
   "安徽": 71,
   "湖南": 71,
@@ -102,13 +102,13 @@
   "辽宁": 56,
   "河北": 38,
   "陕西": 33,
-  "江西": 31,
+  "江西": 32,
   "广西": 28,
   "甘肃": 22,
   "青海": 22,
+  "贵州": 19,
   "黑龙江": 19,
   "吉林": 18,
-  "贵州": 18,
   "宁夏": 15,
   "河南": 15,
   "云南": 14,
@@ -125,7 +125,7 @@
   "supplement-muque-geography": 36,
   "supplement-qingshuo": 44,
   "supplement-deekur-physics": 16,
-  "supplement-jillax-history": 24
+  "supplement-jillax-history": 28
  },
  "by_subject_year": {
   "语文": {
@@ -652,9 +652,9 @@
    "2021": 16,
    "2022": 16,
    "2023": 21,
-   "2024": 25,
-   "2025": 27,
-   "2026": 21
+   "2024": 27,
+   "2025": 28,
+   "2026": 22
   },
   "地理": {
    "1952": 0,
@@ -735,67 +735,67 @@
   "recalled_version": 14,
   "replaced_source_qingshuo": 2,
   "source_verified_clean": 2,
-  "supplement": 120,
+  "supplement": 124,
   "supplement_partial_or_unverified_source": 9,
   "muque_verified_full": 23,
   "pre2008_geo_partial_source": 4,
   "qingshuo_curated": 44,
   "deekur_physics_textlayer": 16,
-  "jillax_catalog": 24,
+  "jillax_catalog": 28,
   "supplement_partial_source": 2,
-  "jillax_image_ocr_source": 8
+  "jillax_image_ocr_source": 11
  },
  "missing_hist": [],
- "upstream_missing_cells": 261,
- "upstream_coverage_cells": 5040,
+ "upstream_missing_cells": 257,
+ "upstream_coverage_cells": 5044,
  "upstream_total_cells": 5301,
  "build": {
-  "ok": 3290,
+  "ok": 3294,
   "fail": 0,
   "pending": 0,
   "pdf_mode": {
-   "text_rewrite": 3290
+   "text_rewrite": 3294
   },
   "docx_mode": {
-   "text_rewrite": 3290
+   "text_rewrite": 3294
   },
   "md_ocr": {
    "pymupdf": 319,
    "pymupdf+rapidocr": 182,
    "pymupdf-textlayer": 72,
-   "rapidocr": 273,
+   "rapidocr": 276,
    "pypdf": 2389,
    "latex-markdown": 2,
    "structured-json-latex": 4,
    "structured-yaml": 36,
-   "html-text": 12,
+   "html-text": 13,
    "docx-text": 1
   },
-  "text_pdf_pages": 14748,
-  "total_pdf_chars": 20058928,
+  "text_pdf_pages": 14785,
+  "total_pdf_chars": 20107113,
   "total_pdf_images": 0,
-  "total_pdf_bytes": 626759315,
-  "total_docx_bytes": 148337846,
-  "total_md_bytes": 42598305,
-  "total_bytes": 817695466,
-  "total_pages_actual": 24247
+  "total_pdf_bytes": 627990393,
+  "total_docx_bytes": 148551901,
+  "total_md_bytes": 42727048,
+  "total_bytes": 819269342,
+  "total_pages_actual": 24283
  },
- "total_pages_manifest": 24247,
- "text_pdf_pages": 14748,
- "total_pdf_chars": 20058928,
+ "total_pages_manifest": 24283,
+ "text_pdf_pages": 14785,
+ "total_pdf_chars": 20107113,
  "total_pdf_images": 0,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4937,
  "original_missing_cells": 363,
- "supplement_papers": 120,
- "supplement_filled_cells": 103,
- "coverage_gain_pct": 1.94,
+ "supplement_papers": 124,
+ "supplement_filled_cells": 107,
+ "coverage_gain_pct": 2.02,
  "supplement_by_subject": {
   "地理": 31,
   "数学": 18,
   "物理": 30,
-  "历史": 24
+  "历史": 28
  },
  "supplement_by_year": {
   "2008": 10,
@@ -807,15 +807,15 @@
   "2021": 1,
   "2022": 3,
   "2023": 2,
-  "2024": 16,
-  "2025": 17,
-  "2026": 26
+  "2024": 18,
+  "2025": 18,
+  "2026": 27
  },
  "supplement_by_source": {
   "supplement-muque-geography": 36,
   "supplement-qingshuo": 44,
   "supplement-deekur-physics": 16,
-  "supplement-jillax-history": 24
+  "supplement-jillax-history": 28
  },
  "pre2008_geo": [
   [
