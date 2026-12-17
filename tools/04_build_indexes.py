@@ -67,7 +67,7 @@ def main():
         rs = by_subject[subj]
         ymin, ymax = min(r['year'] for r in rs), max(r['year'] for r in rs)
         lines = [f"# {subj} · 历年高考真题", '',
-                 f"共 **{len(rs)}** 套，覆盖 **{ymin}–{ymax}** 年。每套试卷提供 `PDF`（文本重排 · 可检索）、`DOCX`（可编辑文本版）、`MD`（可检索 Markdown）三种格式，三者同源排版；2011–2026 年部分基础卷在对应页末附原卷页面影像（`assets/`，PDF/DOCX 内嵌、MD 相对链接）。",
+                 f"共 **{len(rs)}** 套，覆盖 **{ymin}–{ymax}** 年。每套试卷提供 `PDF`（文本重排 · 可检索）、`DOCX`（可编辑文本版）、`MD`（可检索 Markdown）三种格式，三者同源排版；2010–2026 年部分基础卷在对应页末附原卷页面影像（`assets/`，PDF/DOCX 内嵌、MD 相对链接）。",
                  '', '> 目录结构：`<年份>/<地区>/<卷种>/<年份_科目_卷种>.{pdf,docx,md}`。质检查询请看 [完整目录](../../indexes/full-catalog.md) 与 [质检说明](../../docs/QUALITY.md)。', '']
         cy = collections.Counter(r['year'] for r in rs)
         lines.append('## 年份速览')
@@ -219,7 +219,7 @@ def main():
     cov_missing = sum(1 for c in cov if c['状态'] in ('missing', 'placeholder'))
     cov_analysis = sum(1 for c in cov if c['状态'] == 'analysis_only')
     lines = ['# 覆盖范围与缺口报告', '',
-             f"生成时间：{time.strftime('%Y-%m-%d')}。数据口径：本仓库实收独立试卷 {total} 套（全部具备可检索文本版 PDF/DOCX/MD，2011–2026 年部分基础卷另附原卷页面影像）；2008–2026 覆盖矩阵来自 biabwish/gaokao-papers-index。", '',
+             f"生成时间：{time.strftime('%Y-%m-%d')}。数据口径：本仓库实收独立试卷 {total} 套（全部具备可检索文本版 PDF/DOCX/MD，2010–2026 年部分基础卷另附原卷页面影像）；2008–2026 覆盖矩阵来自 biabwish/gaokao-papers-index。", '',
              '## 1. 总览', '',
              '| 范围 | 科目 | 覆盖情况 | 实收独立试卷 |', '| --- | --- | --- | ---: |',
              f"| 1952–2007 | 数学、物理、地理（2006–2007 补充） | 1952–1965 全国卷及 1958 分省卷、1977 恢复高考各省卷、1980s–2007 全国/分省卷、2000–2007 春季高考等；1966–1976 停招；2006–2007 四川/重庆文综地理 4 套 | {sum(1 for r in records if r['year'] < 2008)} |",
@@ -301,10 +301,10 @@ def main():
     lines = ['# 质量说明与质检标记', '',
              '## 1. 三种格式的定位与保真度', '',
              '| 格式 | 定位 | 保真度 | 使用建议 |', '| --- | --- | --- | --- |',
-             '| `.pdf` | 可检索文本 PDF（部分附原卷页面影像） | 由文本 blocks 排版生成：A4 页面、宋体/黑体/楷体（子集嵌入）、页眉页脚与页码、标题/分隔线/表格；文字可选可搜；2011–2026 年部分基础卷在对应页末内嵌上游原卷 PDF 渲染的灰度页面影像（JPEG），用于对照插图、公式与版式 | 打印、阅读、全文检索（首选） |',
-             '| `.docx` | 可编辑文本 DOCX（部分附原卷页面影像） | 与 PDF 同源的可编辑 Word：A4 页面、宋体/Times New Roman 正文、黑体标题、页眉页脚与 PAGE/NUMPAGES 域、表格；2011–2026 年部分基础卷在对应页末内嵌同源原卷页面影像，正文段落与文字仍可直接编辑 | 二次编辑、批注、教师组卷、复制粘贴 |',
+             '| `.pdf` | 可检索文本 PDF（部分附原卷页面影像） | 由文本 blocks 排版生成：A4 页面、宋体/黑体/楷体（子集嵌入）、页眉页脚与页码、标题/分隔线/表格；文字可选可搜；2010–2026 年部分基础卷在对应页末内嵌上游原卷 PDF 渲染的灰度页面影像（JPEG），用于对照插图、公式与版式 | 打印、阅读、全文检索（首选） |',
+             '| `.docx` | 可编辑文本 DOCX（部分附原卷页面影像） | 与 PDF 同源的可编辑 Word：A4 页面、宋体/Times New Roman 正文、黑体标题、页眉页脚与 PAGE/NUMPAGES 域、表格；2010–2026 年部分基础卷在对应页末内嵌同源原卷页面影像，正文段落与文字仍可直接编辑 | 二次编辑、批注、教师组卷、复制粘贴 |',
              f'| `.md` | 可检索 Markdown（可链接原卷页面影像） | 与 PDF/DOCX 同源的 Markdown：YAML 元数据、`### 第 N 页` 分页标记、表格/小标题；2008–2026 来自上游 OCR/pypdf 文本，1952–2007 中 {n_hist_text} 套为 PDF 文本层、{n_ocr_hist} 套为 RapidOCR 文本；有页面影像处以 `assets/` 相对路径链接引用 | 全文检索、版本管理、AI/语料处理、快速浏览 |', '',
-             f"> **文本为主、原卷影像为辅说明**：三种格式以同一份可检索文本 blocks 为主体。仓库不存放上游整份扫描 PDF；2011–2026 年 {stats.get('image_papers', 0)} 套基础卷共 {stats.get('page_image_pages', 0)} 页从上游原卷 PDF 渲染为灰度 JPEG（2021–2026 年为 100 dpi/品质 60，2011–2020 年为 90 dpi/品质 55；`assets/`，约 {stats.get('page_image_asset_bytes', 0)/1e6:.1f} MB），置于对应页末用于对照原卷插图、地图、实验装置图、化学结构式与版式。其余记录仍为纯文字重排，公式/上下标/图形题 OCR 文本可能有错漏，完整原卷请核对 `source_url`。原卷影像可能保留上游水印（见 `watermarked_source` 标记）。", '',
+             f"> **文本为主、原卷影像为辅说明**：三种格式以同一份可检索文本 blocks 为主体。仓库不存放上游整份扫描 PDF；2010–2026 年 {stats.get('image_papers', 0)} 套基础卷共 {stats.get('page_image_pages', 0)} 页从上游原卷 PDF 渲染为灰度 JPEG（2021–2026 年为 100 dpi/品质 60，2010–2020 年为 90 dpi/品质 55；`assets/`，约 {stats.get('page_image_asset_bytes', 0)/1e6:.1f} MB），置于对应页末用于对照原卷插图、地图、实验装置图、化学结构式与版式。其余记录仍为纯文字重排，公式/上下标/图形题 OCR 文本可能有错漏，完整原卷请核对 `source_url`。原卷影像可能保留上游水印（见 `watermarked_source` 标记）。", '',
              '## 2. 自动质检标记汇总', '',
              '质检规则基于上游 OCR Markdown 首页文本与历史文件名启发式判断，仅为复核提示，**不是定论**。完整清单见 [`catalog/quality_report.csv`](../catalog/quality_report.csv)。', '',
              '| 标记 | 含义 | 涉及试卷数 |', '| --- | --- | ---: |',
@@ -332,7 +332,7 @@ def main():
     lines += ['', '## 4. 其他已知限制', '',
               '- **OCR 文字**：数学公式、上下标、分式、化学式与有机结构式在 OCR 文本中常有错漏或顺序错乱；不要以 MD 作为公式依据，请以 PDF/DOCX 为准。',
               f'- **历史扫描卷的文本来源**：1952–2007 年 508 套数学/物理中，{n_hist_text} 套有 PDF 文本层可直接提取，{n_ocr_hist} 套纯扫描卷（含 1977 年各省卷等）由 RapidOCR 逐页识别；全部 {total} 套均已生成文字版 MD/DOCX/PDF。早期扫描件印刷模糊、公式多，OCR 错漏率高于现代试卷。',
-              f'- **原卷页面影像范围**：仓库不存放上游整份扫描 PDF；目前仅对 2011–2026 年 biabwish 基础卷中未被替换/映射的 {stats.get("image_papers", 0)} 套、{stats.get("page_image_pages", 0)} 页按页渲染灰度 JPEG（`archive/.../assets/`，约 {stats.get("page_image_asset_bytes", 0)/1e6:.1f} MB），置于对应页末，用于对照插图、公式与版式。其余年份尚未批量附页面影像，仍为纯文字重排；如需核对原卷版式、插图与原始字体，可通过每条记录的 `source_url` 访问上游原件。页面影像可能保留上游水印，已在 `watermarked_source` 标记中提示。',
+              f'- **原卷页面影像范围**：仓库不存放上游整份扫描 PDF；目前仅对 2010–2026 年 biabwish 基础卷中未被替换/映射的 {stats.get("image_papers", 0)} 套、{stats.get("page_image_pages", 0)} 页按页渲染灰度 JPEG（`archive/.../assets/`，约 {stats.get("page_image_asset_bytes", 0)/1e6:.1f} MB），置于对应页末，用于对照插图、公式与版式。其余年份尚未批量附页面影像，仍为纯文字重排；如需核对原卷版式、插图与原始字体，可通过每条记录的 `source_url` 访问上游原件。页面影像可能保留上游水印，已在 `watermarked_source` 标记中提示。',
               '- **上游版本差异**：同一套全国卷在不同省份的扫描件清晰度/水印可能不同；本库按上游目录保留一份，不做多版本合并。',
               '- **历史卷来源**：1952–2007 年数学、物理来自 deekur 项目，其中 1958 年安徽卷已标注来源存疑，1958 年一套数学卷地区不明；1977 年各省卷包含部分地市初试卷/预选卷，命名中已保留说明。',
               '- **反馈**：发现错配、缺页、解析版误标为原卷等问题，请提交 GitHub Issue 并注明 `catalog/papers.csv` 中的 `seq` 或文件路径。', '']
@@ -382,7 +382,7 @@ def main():
 
 > **1952–2026 年 · 九科 · 全国卷与各省自主命题卷 · 每套试卷均提供 Markdown / DOCX / PDF 三种格式**
 >
-> 按「科目 → 年份 → 地区 → 卷种」统一分类；三种格式同源排版，正文为可检索、可编辑文字；2011–2026 年部分基础卷在对应页末附原卷页面影像（`assets/`，PDF/DOCX 内嵌、MD 相对链接），用于对照插图、公式与版式。PDF 嵌入宋体/黑体/楷体，DOCX 可直接编辑，MD 为纯文本源。
+> 按「科目 → 年份 → 地区 → 卷种」统一分类；三种格式同源排版，正文为可检索、可编辑文字；2010–2026 年部分基础卷在对应页末附原卷页面影像（`assets/`，PDF/DOCX 内嵌、MD 相对链接），用于对照插图、公式与版式。PDF 嵌入宋体/黑体/楷体，DOCX 可直接编辑，MD 为纯文本源。
 
 [![Papers](https://img.shields.io/badge/Papers-{total}-blue)](#-数据总览)
 [![Formats](https://img.shields.io/badge/Formats-PDF%20%7C%20DOCX%20%7C%20MD-green)](#-三种格式)
@@ -398,7 +398,7 @@ def main():
 | 原卷页数（目录记录） | 约 **{stats['total_pages']:,} 页** |
 | 文本重排 PDF 实际页数 | **{text_pages:,} 页**（按 A4 文本流重新分页） |
 | PDF 可检索字符总数 | 约 **{total_pdf_chars/1e4:.0f} 万字符**（内嵌原卷页面影像 {stats.get('pdf_embedded_images', 0)} 张） |
-| 原卷页面影像（灰度 JPEG） | **{stats.get('page_image_pages', 0)} 页 / {stats.get('page_image_asset_bytes', 0)/1e6:.1f} MB**（2011–2026 年 {stats.get('image_papers', 0)} 套基础卷；更早年份待扩展） |
+| 原卷页面影像（灰度 JPEG） | **{stats.get('page_image_pages', 0)} 页 / {stats.get('page_image_asset_bytes', 0)/1e6:.1f} MB**（2010–2026 年 {stats.get('image_papers', 0)} 套基础卷；更早年份待扩展） |
 | 年份范围 | **1952–2026**（1966–1976 年高考停招） |
 | 2008–2026：九科 × 31 省 × 19 年覆盖矩阵 | **{cov_ok}/{cov_ok + cov_analysis + cov_missing} 格（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）** |
 | 2008–2026：独立试卷 | **{sum(1 for r in records if r['year'] >= 2008)} 套**（九科：语文、数学、英语、物理、化学、生物、政治、历史、地理） |
@@ -451,14 +451,14 @@ def main():
 | 共用全国卷映射（无新文件，复用已有全国卷文本） | — | {stats.get('mapped_common_cells', 0)} 格 | 2008 安徽/福建/辽宁综合科 15 格（全国Ⅰ卷）；2015 广西文综政治（新课标全国Ⅱ卷）1 格；2018 广东文综地理（新课标全国Ⅰ卷）1 格；2011 贵州文综历史（全国大纲卷，复用内蒙古文综）1 格；2019 江西语文、2020 安徽语文（全国Ⅰ卷）2 格；逐格记录于 [`catalog/common_mappings.csv`](catalog/common_mappings.csv) |
 | **合计** | **{stats.get('supplement_papers', 0)} 套 + 映射** | **{stats.get('supplement_filled_cells', 0) + stats.get('mapped_common_cells', 0)} 格** | 2008–2026 覆盖格 4,935 → **{cov_ok}**（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）；缺失/占位 363 → **{cov_missing}** |
 
-> 补充试卷全部为文本版（MD / DOCX / PDF，目前未附原卷页面影像），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)；共用卷映射见 [`catalog/common_mappings.csv`](catalog/common_mappings.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、11 套图版 OCR（2023 上海历史回忆版已改用高考直通车完整试题文本）；gaokzx 共 {stats.get('gaokzx_papers', 0)} 套为 2024–2026 图版 RapidOCR 文本（含原页参考答案，其中 2 套跨省共用卷分别对应 4 个省级缺口格；2024 海南化学条目因站点图片错配已剔除）；renrendoc 共 {stats.get('renrendoc_papers', 0)} 套为 2024–2025 年网页预览文本（公式/图表及页末解析有缺失）；高考直通车共 {stats.get('gztcc_papers', 0)} 套补充、另替换 3 套 2021 语文（全国乙/新高考全国Ⅱ/浙江），含 2011–2026 年网页文本 10 套补充及 3 套替换（试题/答案主体完整或部分，图表/听力缺失并逐卷标注）、2026 新疆/西藏全国理综化学/生物及全国文综政治/历史/地理图片版 OCR 5 套（覆盖 10 格，OCR 公式/图表错漏较多），以及 2026 上海生物/贵州政治/贵州地理回忆版/不完全版图片 OCR 3 套（内容有阙漏、无完整答案，已标注 `recalled_version`）；组卷网 {stats.get('zujuan_papers', 0)} 套为 2024 海南政治完整试题（无答案，图表缺失）；搜狐号 {stats.get('sohu_papers', 0)} 套为 2026 北京语文网页文本（官方版试题及答案）；学科网单卷分析 {stats.get('zxxk_papers', 0)} 套为 2026 北京英语笔试完整试题及解析；其余为 qingshuo 整理文本、四川省情网网页文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
+> 补充试卷全部为文本版（MD / DOCX / PDF，目前未附原卷页面影像），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)；共用卷映射见 [`catalog/common_mappings.csv`](catalog/common_mappings.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、11 套图版 OCR（2023 上海历史回忆版已改用高考直通车完整试题文本）；gaokzx 共 {stats.get('gaokzx_papers', 0)} 套为 2024–2026 图版 RapidOCR 文本（含原页参考答案，其中 2 套跨省共用卷分别对应 4 个省级缺口格；2024 海南化学条目因站点图片错配已剔除）；renrendoc 共 {stats.get('renrendoc_papers', 0)} 套为 2024–2025 年网页预览文本（公式/图表及页末解析有缺失）；高考直通车共 {stats.get('gztcc_papers', 0)} 套补充、另替换 3 套 2021 语文（全国乙/新高考全国Ⅱ/浙江），含 2010–2026 年网页文本 10 套补充及 3 套替换（试题/答案主体完整或部分，图表/听力缺失并逐卷标注）、2026 新疆/西藏全国理综化学/生物及全国文综政治/历史/地理图片版 OCR 5 套（覆盖 10 格，OCR 公式/图表错漏较多），以及 2026 上海生物/贵州政治/贵州地理回忆版/不完全版图片 OCR 3 套（内容有阙漏、无完整答案，已标注 `recalled_version`）；组卷网 {stats.get('zujuan_papers', 0)} 套为 2024 海南政治完整试题（无答案，图表缺失）；搜狐号 {stats.get('sohu_papers', 0)} 套为 2026 北京语文网页文本（官方版试题及答案）；学科网单卷分析 {stats.get('zxxk_papers', 0)} 套为 2026 北京英语笔试完整试题及解析；其余为 qingshuo 整理文本、四川省情网网页文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
 
-### 原卷页面影像增强（2011–2026 年）
+### 原卷页面影像增强（2010–2026 年）
 
-- 对 2011–2026 年 biabwish 基础卷中未被替换/映射的 **{stats.get('image_papers', 0)} 套**，从其上游原卷 PDF 自动识别含扫描原页、可见插图/公式图片或矢量图表/表格的页面，按页渲染为灰度 JPEG（2021–2026 年 100 dpi/品质 60，2011–2020 年 90 dpi/品质 55），共 **{stats.get('page_image_pages', 0)} 页 / {stats.get('page_image_asset_bytes', 0)/1e6:.1f} MB**，存放在各卷同目录 `assets/` 下。
-- 对应页末插入 Markdown 图片语法（替代文本为“第 N 页原卷影像（含插图/公式/版式）”，相对链接指向同目录 `assets/` 下的 JPEG），并在 DOCX/PDF 中内嵌为图片，保留同页可检索文本。目前覆盖 2011–2026 年 {stats.get('image_papers', 0)} 套 biabwish 基础卷；补充卷（gaokzx/gztcc 等）与 2010 年及更早年份尚未批量附影像。
-- 存储策略：2021–2026 年采用 100 dpi / 长边不超过约 1170 px / JPEG 品质 60；2011 年起沿用瘦身档 90 dpi / JPEG 品质 55（长边仍不超过约 1170 px）。当前累计 **{stats.get('image_papers', 0)} 套、{stats.get('page_image_pages', 0)} 页、{stats.get('page_image_asset_bytes', 0)/1e6:.1f} MB**。2008–2010 年继续按年份分批处理；若仓库体积进一步接近托管平台软上限，可用脚本 `--dpi` / `--quality` 参数继续下调品质或仅保留图表页，并在本说明与校验报告中同步记录实际参数。
-- 复现命令：`python work/add_original_page_images.py --years 2011,2012,2013,2014,2015,2016,2017,2018,2019,2020 --dpi 90 --quality 55`、`python work/add_original_page_images.py --years 2021,2022,2023,2024,2025`、`python work/add_original_page_images.py --years 2026`（依赖 `upstream/biabwish` 原始 PDF，不随仓库分发），随后按构建流程重建对应 `seq` 的 MD/DOCX/PDF。
+- 对 2010–2026 年 biabwish 基础卷中未被替换/映射的 **{stats.get('image_papers', 0)} 套**，从其上游原卷 PDF 自动识别含扫描原页、可见插图/公式图片或矢量图表/表格的页面，按页渲染为灰度 JPEG（2021–2026 年 100 dpi/品质 60，2010–2020 年 90 dpi/品质 55），共 **{stats.get('page_image_pages', 0)} 页 / {stats.get('page_image_asset_bytes', 0)/1e6:.1f} MB**，存放在各卷同目录 `assets/` 下。
+- 对应页末插入 Markdown 图片语法（替代文本为“第 N 页原卷影像（含插图/公式/版式）”，相对链接指向同目录 `assets/` 下的 JPEG），并在 DOCX/PDF 中内嵌为图片，保留同页可检索文本。目前覆盖 2010–2026 年 {stats.get('image_papers', 0)} 套 biabwish 基础卷；补充卷（gaokzx/gztcc 等）与 2009 年及更早年份尚未批量附影像。
+- 存储策略：2021–2026 年采用 100 dpi / 长边不超过约 1170 px / JPEG 品质 60；2010 年起沿用瘦身档 90 dpi / JPEG 品质 55（长边仍不超过约 1170 px）。当前累计 **{stats.get('image_papers', 0)} 套、{stats.get('page_image_pages', 0)} 页、{stats.get('page_image_asset_bytes', 0)/1e6:.1f} MB**。2008–2009 年继续按年份分批处理；若仓库体积进一步接近托管平台软上限，可用脚本 `--dpi` / `--quality` 参数继续下调品质或仅保留图表页，并在本说明与校验报告中同步记录实际参数。
+- 复现命令：`python work/add_original_page_images.py --years 2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020 --dpi 90 --quality 55`、`python work/add_original_page_images.py --years 2021,2022,2023,2024,2025`、`python work/add_original_page_images.py --years 2026`（依赖 `upstream/biabwish` 原始 PDF，不随仓库分发），随后按构建流程重建对应 `seq` 的 MD/DOCX/PDF。
 
 ## 🧭 快速导航
 
@@ -488,7 +488,7 @@ gaokao-exam-archive/
 │       ├── <年份_科目_卷种>.pdf    # 可检索文本 PDF（A4 重排、宋体/黑体/楷体子集嵌入；部分记录页末内嵌原卷页面影像）
 │       ├── <年份_科目_卷种>.docx   # 可编辑文本 DOCX（A4、宋体/Times New Roman、黑体标题、PAGE 域、表格；部分记录页末内嵌原卷页面影像）
 │       ├── <年份_科目_卷种>.md     # 可检索 Markdown（YAML 元数据 + 同源文本 blocks + 可选 assets/ 图片链接）
-│       └── assets/                 # 可选：原卷页面灰度影像（2011–2026 年；MD 相对链接、DOCX/PDF 内嵌）
+│       └── assets/                 # 可选：原卷页面灰度影像（2010–2026 年；MD 相对链接、DOCX/PDF 内嵌）
 ├── catalog/                      # papers.csv、覆盖矩阵、缺口清单、统计、质检报告、SHA-256
 ├── indexes/                      # 按科目 / 按年份 / 按地区 / 完整目录
 ├── docs/                         # COVERAGE.md、QUALITY.md、VERIFICATION.md
@@ -516,18 +516,18 @@ archive/物理/1952/全国/全国卷/
 
 | 格式 | 形态 | 说明 |
 | --- | --- | --- |
-| **PDF** | 可检索文本 PDF（部分附原卷页面影像） | 由文本 blocks 通过 ReportLab 排版：A4、宋体正文/黑体标题/楷体提示（字体子集嵌入）、页眉页脚、`第 X 页 / 共 Y 页`、Markdown 表格转真实表格；**文字可选、可搜、可复制**；2011–2026 年部分基础卷页末内嵌原卷页面灰度影像。 |
-| **DOCX** | 可编辑文本 Word（部分附原卷页面影像） | 与 PDF 同源的 `python-docx` 文档：A4、宋体/Times New Roman 正文、黑体标题、页眉页脚与 PAGE/NUMPAGES 域、真实表格；**段落与文字可直接编辑**；2011–2026 年部分基础卷页末内嵌原卷页面影像。 |
+| **PDF** | 可检索文本 PDF（部分附原卷页面影像） | 由文本 blocks 通过 ReportLab 排版：A4、宋体正文/黑体标题/楷体提示（字体子集嵌入）、页眉页脚、`第 X 页 / 共 Y 页`、Markdown 表格转真实表格；**文字可选、可搜、可复制**；2010–2026 年部分基础卷页末内嵌原卷页面灰度影像。 |
+| **DOCX** | 可编辑文本 Word（部分附原卷页面影像） | 与 PDF 同源的 `python-docx` 文档：A4、宋体/Times New Roman 正文、黑体标题、页眉页脚与 PAGE/NUMPAGES 域、真实表格；**段落与文字可直接编辑**；2010–2026 年部分基础卷页末内嵌原卷页面影像。 |
 | **MD** | 可检索 Markdown（可链接原卷页面影像） | 与 PDF/DOCX 同源的文本：YAML 元数据（年份/科目/地区/卷种/原卷页数/来源链接/质检标记）、`### 第 N 页` 分页标记、表格与小标题；有页面影像处以相对路径链接 `assets/`；可直接 `grep`、喂给 AI 或做版本管理。 |
 
-> **三者同源、文本与影像互补**：每套试卷的 MD、DOCX、PDF 由同一份解析后的文本 blocks 生成；2011–2026 年部分基础卷另附从上游原卷 PDF 渲染的页面影像（位于对应页末），用于对照插图、地图、实验图、化学结构式与原卷版式。头部保留 `source_url` 可核对上游原卷。其余年份与补充卷目前仍以纯文字重排为主，公式、上下标、图形题的文字由 OCR/文本层产生，可能有错漏（见 [`docs/QUALITY.md`](docs/QUALITY.md)）。
+> **三者同源、文本与影像互补**：每套试卷的 MD、DOCX、PDF 由同一份解析后的文本 blocks 生成；2010–2026 年部分基础卷另附从上游原卷 PDF 渲染的页面影像（位于对应页末），用于对照插图、地图、实验图、化学结构式与原卷版式。头部保留 `source_url` 可核对上游原卷。其余年份与补充卷目前仍以纯文字重排为主，公式、上下标、图形题的文字由 OCR/文本层产生，可能有错漏（见 [`docs/QUALITY.md`](docs/QUALITY.md)）。
 
 ## ✅ 覆盖范围与已知缺口（诚实说明）
 
 - **2008–2026 九科**：覆盖矩阵 {cov_ok + cov_analysis + cov_missing} 格中已覆盖 **{cov_ok} 格（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）**（原始上游有效覆盖 4,935 格 + 本轮补充 {stats.get('supplement_filled_cells', 0)} 格 + 共用卷映射 {stats.get('mapped_common_cells', 0)} 格），另有仅解析 {cov_analysis} 格、缺失/占位 **{cov_missing} 格（{cov_missing/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）**。剩余缺口按科目：{ '、'.join(f"{s} {sum(1 for m in miss if m['科目'] == s)}" for s in SUBJECTS if any(m['科目'] == s for m in miss)) }；主要集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2018–2023、2026 年部分自主命题选考科目（政治、化学、生物、英语、历史、地理）。逐格清单见 [`catalog/missing_or_partial.csv`](catalog/missing_or_partial.csv)。
 - **1952–2007**：收录数学 351 套、物理 157 套，以及本轮补充的 **2006–2007 四川/重庆文科综合地理部分 4 套**；其余科目早期试卷在公开开源整理中高度分散，尚未纳入本版本，欢迎按 `SOURCES.md` 第 4 节线索贡献。
 - **答案/评分细则/听力**：当前以完整试卷文本为主，未系统收录答案、评分细则与英语听力音频（MuqueX 地理补充与 deekur 物理文本层中自带的部分答案/解析随文保留）。
-- **原卷页面影像覆盖范围**：目前 2011–2026 年 {stats.get('image_papers', 0)} 套 biabwish 基础卷（{stats.get('page_image_pages', 0)} 页）在对应页末附原卷页面灰度影像，用于还原插图、地图、实验装置图、化学结构式与版式；2010 年及更早记录与补充卷仍为纯文字重排，这些信息需通过 `source_url` 查看上游原卷。后续可按同一流程扩展至其他年份。
+- **原卷页面影像覆盖范围**：目前 2010–2026 年 {stats.get('image_papers', 0)} 套 biabwish 基础卷（{stats.get('page_image_pages', 0)} 页）在对应页末附原卷页面灰度影像，用于还原插图、地图、实验装置图、化学结构式与版式；2009 年及更早记录与补充卷仍为纯文字重排，这些信息需通过 `source_url` 查看上游原卷。后续可按同一流程扩展至其他年份。
 - **质量标记**：自动检测发现 {flag_count.get('analysis_version', 0)} 套疑似解析版（`analysis_version`）、{flag_count.get('recalled_version', 0)} 套回忆版/回忆整理（`recalled_version`）、{flag_count.get('title_year_mismatch', 0)} 套标题年份与目录年份不一致（`title_year_mismatch`），以及水印来源 {flag_count.get('watermarked_source', 0)} 套；全部列入 [`catalog/quality_report.csv`](catalog/quality_report.csv)，详见 [`docs/QUALITY.md`](docs/QUALITY.md)。这些标记是复核提示，不代表已替换或已核验。补充试卷的来源与 partial/未核验/图版 OCR 等标记见 [`catalog/supplements.csv`](catalog/supplements.csv)。
 - **已替换修复**：已将 2 套原标记为回忆版的试卷（**2024 上海数学**、**2025 福建物理**）替换为 qingshuo 收录的完整文本；将 **8 套原标记为回忆版/误标的试卷**替换为学科网单卷分析试题卡片文本（2025 北京化学、2025 浙江化学、2026 江苏化学、2026 浙江化学，以及 2026 福建生物/新高考全国Ⅰ卷、2026 云南历史/新高考全国Ⅱ卷、2026 福建历史、2026 广西地理/新高考全国Ⅱ卷；其中 2026 江苏化学原文件实为物理回忆内容，已修正）；将 **3 套原年份误标的 2021 语文卷**（2021 全国乙卷、2021 新高考全国Ⅱ卷、2021 浙江卷，原文件分别为 2022 全国甲卷、2023 新高考Ⅱ卷、2024 新高考Ⅰ卷）替换为高考直通车正确年份文本；将 **2020 上海语文**（原文件实为 2019 上海春季语文）替换为教习网预览文本；将 **2011 浙江物理**（原文件实为 2010 浙江理综物理）替换为人人文库 2011 浙江理综物理解析预览文本（含完整第14—25题试题及第14—24题参考答案/解析，第25题答案解析在预览末尾截断）；将 **2023 上海历史**（原 Jillax 回忆整理 PDF）替换为高考直通车完整试题文本（第一至第四部分，第1—14题，页面未附参考答案）；将 **2023 上海物理**（原 biabwish 回忆版）替换为高考直通车完整试题及参考答案/解析文本；将 **2024 上海化学、2024 上海地理、2025 上海化学** 3 套水印 OCR 回忆版替换为高考直通车较清晰的回忆版文本（保留 `recalled_version`，清除 `watermarked_source`）；另将 **2019 江西语文、2020 安徽语文** 两个误配本地文件格改为复用新课标全国Ⅰ卷文本，并移除 2 套 2016 浙江/2017 江苏语文重复误标文件；将 **6 套原标记为解析版的数学卷**（2008 四川、2009 湖南、2010 四川、2011 天津、2011 浙江、2012 广东）替换为 LightYourJourney/gaokao-math-latex 与 mattochxueii/henan-gaokao-database 的 LaTeX/结构化文理试题+答案（公式为 LaTeX 文本源）。当前 `analysis_version` 16 → 8、标题年份不一致 7 → 0、`watermarked_source` 419 → 409；原有 `recalled_version` 由 16 降至 4，另新增 3 套明确标注回忆版/不完整的高考直通车补充卷（2026 上海生物、贵州政治、贵州地理），当前 `recalled_version` 合计 7；其余 8 套解析版/0 套年份不一致/4 套历史遗留回忆版仍待逐卷校订（见 `docs/QUALITY.md`）。
 - **为什么不能声称「百分之百有史以来全部」？** 1966–1976 年高考停招无卷；部分早期地方卷、副题/预选卷、2024–2026 部分选考卷在公开网络中没有可靠完整原卷；1977 年前部分科目原件散佚。本仓库以**可追溯、可复现、尽可能全**为原则，明确列出覆盖矩阵与缺口，并持续补全。
@@ -557,7 +557,7 @@ python tools/04_build_indexes.py               # 生成 README、indexes/、docs
 python tools/05_verify.py                      # 校验 3×{total} 个产物、文本层、页面影像引用/内嵌计数、MD 与链接
 ```
 
-上游原始数据放在 `upstream/`（已 gitignore，不随仓库分发）：`upstream/biabwish`（biabwish/gaokao-papers-index @ `6246d6d`）与 `upstream/deekur`（deekur 两个仓库 2007 年及以前 PDF），仅用于文本提取与 2011–2026 年页面影像渲染；**仓库本身不存放上游整份扫描 PDF，仅在各卷 `assets/` 中存放从原卷 PDF 渲染的页面灰度 JPEG**。
+上游原始数据放在 `upstream/`（已 gitignore，不随仓库分发）：`upstream/biabwish`（biabwish/gaokao-papers-index @ `6246d6d`）与 `upstream/deekur`（deekur 两个仓库 2007 年及以前 PDF），仅用于文本提取与 2010–2026 年页面影像渲染；**仓库本身不存放上游整份扫描 PDF，仅在各卷 `assets/` 中存放从原卷 PDF 渲染的页面灰度 JPEG**。
 
 ## 🙏 来源与致谢
 
