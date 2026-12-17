@@ -184,7 +184,7 @@
 | `supplement-renrendoc` | 28 | 37 | 政治 11、生物 10、化学 9、历史 2、地理 2、语文 2、英语 1 |
 | `supplement-gztcc` | 18 | 23 | 政治 7、生物 4、地理 3、英语 3、历史 2、化学 2、物理 1、语文 1 |
 | `supplement-deekur-physics` | 16 | 21 | 物理 21 |
-| `supplement-zxxk` | 2 | 2 | 英语 1、物理 1 |
+| `supplement-zxxk` | 2 | 2 | 物理 1、英语 1 |
 | `supplement-scsqw` | 1 | 1 | 英语 1 |
 | `supplement-zujuan` | 1 | 1 | 政治 1 |
 | `supplement-sohu` | 1 | 1 | 语文 1 |

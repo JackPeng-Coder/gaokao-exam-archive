@@ -19,12 +19,12 @@
 | `watermarked_source` | 上游扫描原卷/OCR 首页出现学科网、雪山学社、微信公众号等第三方水印；本仓库文本版已尽力清理 OCR 水印行，原卷水印请核对 source_url | 412 |
 | `analysis_version` | 首页含「参考答案与试题解析 / 答案与解析」等，疑似解析版而非空白原卷 | 8 |
 | `recalled_version` | 首页标题/说明含「回忆（版）」，为考生回忆整理而非官方原卷 | 9 |
-| `title_year_mismatch` | 首页标题明确写出的年份与目录年份不一致（如 2019 年目录下文件实为 2016 年卷） | 1 |
+| `title_year_mismatch` | 首页标题明确写出的年份与目录年份不一致（如 2019 年目录下文件实为 2016 年卷） | 0 |
 | `source_uncertain` | 历史文件名标注「来源网络，不确定真实性」（如 1958 安徽数学） | 1 |
 | `region_unknown` | 历史文件名标注「不明」（如 1958 数学一套地区不明） | 1 |
 | `choice_section_note` | 历史文件名含选做/文理选做说明 | 1 |
 
-**本轮补充试卷标记**（共 221 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 221 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 28 套；`jillax_image_ocr_source` 11 套；`gaokzx_catalog` 46 套；`gaokzx_image_ocr_source` 46 套；`renrendoc_catalog` 28 套；`renrendoc_text_source` 28 套；`scsqw_catalog` 1 套；`scsqw_text_source` 1 套；`gztcc_catalog` 18 套；`gztcc_text_source` 13 套；`gztcc_image_ocr_source` 8 套；`zujuan_catalog` 1 套；`zujuan_text_source` 1 套；`sohu_catalog` 1 套；`sohu_text_source` 1 套；`zxxk_catalog` 2 套；`zxxk_text_source` 10 套；`supplement_partial_source` 38 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套；`replaced_source_structured_math` 6 套；`source_structured_latex` 6 套；`replaced_source_zxxk` 8 套；`replaced_source_gztcc` 3 套；`replaced_source_jiaoxi` 1 套；`jiaoxi_text_source` 1 套；`mapped_common_paper` 10 套。
+**本轮补充试卷标记**（共 221 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 221 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 28 套；`jillax_image_ocr_source` 11 套；`gaokzx_catalog` 46 套；`gaokzx_image_ocr_source` 46 套；`renrendoc_catalog` 28 套；`renrendoc_text_source` 29 套；`scsqw_catalog` 1 套；`scsqw_text_source` 1 套；`gztcc_catalog` 18 套；`gztcc_text_source` 13 套；`gztcc_image_ocr_source` 8 套；`zujuan_catalog` 1 套；`zujuan_text_source` 1 套；`sohu_catalog` 1 套；`sohu_text_source` 1 套；`zxxk_catalog` 2 套；`zxxk_text_source` 10 套；`supplement_partial_source` 39 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套；`replaced_source_structured_math` 6 套；`source_structured_latex` 6 套；`replaced_source_zxxk` 8 套；`replaced_source_gztcc` 3 套；`replaced_source_jiaoxi` 1 套；`jiaoxi_text_source` 1 套；`replaced_source_renrendoc` 1 套；`mapped_common_paper` 10 套。
 
 ## 3. 需要重点复核的试卷（非水印、非补充来源类标记）
 
@@ -38,7 +38,6 @@
 | 993 | 2010 | 化学 | 山东 | 山东理综 | analysis_version | [PDF](../archive/化学/2010/山东/山东理综/2010_化学_山东理综.pdf) |
 | 1063 | 2010 | 历史 | 天津 | 天津文综 | analysis_version | [PDF](../archive/历史/2010/天津/天津文综/2010_历史_天津文综.pdf) |
 | 1065 | 2010 | 历史 | 广东 | 广东文综 | analysis_version | [PDF](../archive/历史/2010/广东/广东文综/2010_历史_广东文综.pdf) |
-| 1192 | 2011 | 物理 | 浙江 | 浙江理综 | title_year_2010 | [PDF](../archive/物理/2011/浙江/浙江理综/2011_物理_浙江理综.pdf) |
 | 1214 | 2011 | 化学 | 山东 | 山东理综 | analysis_version | [PDF](../archive/化学/2011/山东/山东理综/2011_化学_山东理综.pdf) |
 | 1750 | 2014 | 语文 | 广西 | 广西卷 | analysis_version | [PDF](../archive/语文/2014/广西/广西卷/2014_语文_广西卷.pdf) |
 | 2070 | 2016 | 生物 | 四川 | 四川理综 | analysis_version | [PDF](../archive/生物/2016/四川/四川理综/2016_生物_四川理综.pdf) |
