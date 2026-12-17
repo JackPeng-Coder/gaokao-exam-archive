@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3363** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3366** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3369,3 +3369,6 @@
 | 3361 | 2025 | 政治 | 海南 | 海南卷 | 30 | [PDF](../archive/政治/2025/海南/海南卷/2025_政治_海南卷.pdf) | [DOCX](../archive/政治/2025/海南/海南卷/2025_政治_海南卷.docx) | [MD](../archive/政治/2025/海南/海南卷/2025_政治_海南卷.md) | supplement renrendoc_catalog renrendoc_text_source |
 | 3362 | 2025 | 生物 | 江西 | 江西卷 | 30 | [PDF](../archive/生物/2025/江西/江西卷/2025_生物_江西卷.pdf) | [DOCX](../archive/生物/2025/江西/江西卷/2025_生物_江西卷.docx) | [MD](../archive/生物/2025/江西/江西卷/2025_生物_江西卷.md) | supplement renrendoc_catalog renrendoc_text_source |
 | 3363 | 2025 | 生物 | 广西 | 广西卷 | 30 | [PDF](../archive/生物/2025/广西/广西卷/2025_生物_广西卷.pdf) | [DOCX](../archive/生物/2025/广西/广西卷/2025_生物_广西卷.docx) | [MD](../archive/生物/2025/广西/广西卷/2025_生物_广西卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3364 | 2025 | 生物 | 海南 | 海南卷 | 26 | [PDF](../archive/生物/2025/海南/海南卷/2025_生物_海南卷.pdf) | [DOCX](../archive/生物/2025/海南/海南卷/2025_生物_海南卷.docx) | [MD](../archive/生物/2025/海南/海南卷/2025_生物_海南卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3365 | 2025 | 生物 | 贵州 | 贵州卷 | 25 | [PDF](../archive/生物/2025/贵州/贵州卷/2025_生物_贵州卷.pdf) | [DOCX](../archive/生物/2025/贵州/贵州卷/2025_生物_贵州卷.docx) | [MD](../archive/生物/2025/贵州/贵州卷/2025_生物_贵州卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3366 | 2025 | 化学 | 海南 | 海南卷 | 21 | [PDF](../archive/化学/2025/海南/海南卷/2025_化学_海南卷.pdf) | [DOCX](../archive/化学/2025/海南/海南卷/2025_化学_海南卷.docx) | [MD](../archive/化学/2025/海南/海南卷/2025_化学_海南卷.md) | supplement renrendoc_catalog renrendoc_text_source |
