@@ -2157,7 +2157,7 @@
 - 全国 · 全国卷 — [PDF](../archive/物理/1952/全国/全国卷/1952_物理_全国卷.pdf) · [DOCX](../archive/物理/1952/全国/全国卷/1952_物理_全国卷.docx) · [MD](../archive/物理/1952/全国/全国卷/1952_物理_全国卷.md)
 
 <a id="化学"></a>
-## 化学（361 套）
+## 化学（362 套）
 
 科目说明：[archive/化学/README.md](../archive/化学/README.md)
 
@@ -2165,6 +2165,7 @@
 
 - 上海 · 上海卷 — [PDF](../archive/化学/2026/上海/上海卷/2026_化学_上海卷.pdf) · [DOCX](../archive/化学/2026/上海/上海卷/2026_化学_上海卷.docx) · [MD](../archive/化学/2026/上海/上海卷/2026_化学_上海卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 云南 · 云南卷 — [PDF](../archive/化学/2026/云南/云南卷/2026_化学_云南卷.pdf) · [DOCX](../archive/化学/2026/云南/云南卷/2026_化学_云南卷.docx) · [MD](../archive/化学/2026/云南/云南卷/2026_化学_云南卷.md)
+- 全国 · 全国理综卷·化学 — [PDF](../archive/化学/2026/全国/全国理综卷·化学/2026_化学_全国理综卷·化学.pdf) · [DOCX](../archive/化学/2026/全国/全国理综卷·化学/2026_化学_全国理综卷·化学.docx) · [MD](../archive/化学/2026/全国/全国理综卷·化学/2026_化学_全国理综卷·化学.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;supplement_partial_source`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/化学/2026/内蒙古/内蒙古卷/2026_化学_内蒙古卷.pdf) · [DOCX](../archive/化学/2026/内蒙古/内蒙古卷/2026_化学_内蒙古卷.docx) · [MD](../archive/化学/2026/内蒙古/内蒙古卷/2026_化学_内蒙古卷.md)
 - 北京 · 北京卷 — [PDF](../archive/化学/2026/北京/北京卷/2026_化学_北京卷.pdf) · [DOCX](../archive/化学/2026/北京/北京卷/2026_化学_北京卷.docx) · [MD](../archive/化学/2026/北京/北京卷/2026_化学_北京卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 吉林 · 吉林卷 — [PDF](../archive/化学/2026/吉林/吉林卷/2026_化学_吉林卷.pdf) · [DOCX](../archive/化学/2026/吉林/吉林卷/2026_化学_吉林卷.docx) · [MD](../archive/化学/2026/吉林/吉林卷/2026_化学_吉林卷.md)
@@ -2580,13 +2581,14 @@
 - 海南 · 海南理综 — [PDF](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.pdf) · [DOCX](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.docx) · [MD](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.md)
 
 <a id="生物"></a>
-## 生物（358 套）
+## 生物（359 套）
 
 科目说明：[archive/生物/README.md](../archive/生物/README.md)
 
 ### 2026 年
 
 - 云南 · 云南卷 — [PDF](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.pdf) · [DOCX](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.docx) · [MD](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.md)
+- 全国 · 全国理综卷·生物 — [PDF](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.pdf) · [DOCX](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.docx) · [MD](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;supplement_partial_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.docx) · [MD](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.md) ⚠ `recalled_version`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/生物/2026/内蒙古/内蒙古卷/2026_生物_内蒙古卷.pdf) · [DOCX](../archive/生物/2026/内蒙古/内蒙古卷/2026_生物_内蒙古卷.docx) · [MD](../archive/生物/2026/内蒙古/内蒙古卷/2026_生物_内蒙古卷.md)
 - 北京 · 北京卷 — [PDF](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.pdf) · [DOCX](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.docx) · [MD](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
@@ -3000,7 +3002,7 @@
 - 海南 · 海南理综 — [PDF](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.pdf) · [DOCX](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.docx) · [MD](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.md)
 
 <a id="政治"></a>
-## 政治（295 套）
+## 政治（296 套）
 
 科目说明：[archive/政治/README.md](../archive/政治/README.md)
 
@@ -3008,6 +3010,7 @@
 
 - 上海 · 上海卷 — [PDF](../archive/政治/2026/上海/上海卷/2026_政治_上海卷.pdf) · [DOCX](../archive/政治/2026/上海/上海卷/2026_政治_上海卷.docx) · [MD](../archive/政治/2026/上海/上海卷/2026_政治_上海卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 云南 · 云南卷 — [PDF](../archive/政治/2026/云南/云南卷/2026_政治_云南卷.pdf) · [DOCX](../archive/政治/2026/云南/云南卷/2026_政治_云南卷.docx) · [MD](../archive/政治/2026/云南/云南卷/2026_政治_云南卷.md)
+- 全国 · 全国文综卷·政治 — [PDF](../archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.pdf) · [DOCX](../archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.docx) · [MD](../archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;supplement_partial_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/政治/2026/全国/新高考全国Ⅰ卷/2026_政治_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/政治/2026/全国/新高考全国Ⅰ卷/2026_政治_新高考全国Ⅰ卷.docx) · [MD](../archive/政治/2026/全国/新高考全国Ⅰ卷/2026_政治_新高考全国Ⅰ卷.md)
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/政治/2026/全国/新高考全国Ⅱ卷/2026_政治_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/政治/2026/全国/新高考全国Ⅱ卷/2026_政治_新高考全国Ⅱ卷.docx) · [MD](../archive/政治/2026/全国/新高考全国Ⅱ卷/2026_政治_新高考全国Ⅱ卷.md)
 - 北京 · 北京卷 — [PDF](../archive/政治/2026/北京/北京卷/2026_政治_北京卷.pdf) · [DOCX](../archive/政治/2026/北京/北京卷/2026_政治_北京卷.docx) · [MD](../archive/政治/2026/北京/北京卷/2026_政治_北京卷.md)
@@ -3357,12 +3360,13 @@
 - 海南 · 海南文综 — [PDF](../archive/政治/2008/海南/海南文综/2008_政治_海南文综.pdf) · [DOCX](../archive/政治/2008/海南/海南文综/2008_政治_海南文综.docx) · [MD](../archive/政治/2008/海南/海南文综/2008_政治_海南文综.md)
 
 <a id="历史"></a>
-## 历史（358 套）
+## 历史（359 套）
 
 科目说明：[archive/历史/README.md](../archive/历史/README.md)
 
 ### 2026 年
 
+- 全国 · 全国文综卷·历史 — [PDF](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.pdf) · [DOCX](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.docx) · [MD](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;supplement_partial_source`
 - 全国 · 广东卷 — [PDF](../archive/历史/2026/全国/广东卷/2026_历史_广东卷.pdf) · [DOCX](../archive/历史/2026/全国/广东卷/2026_历史_广东卷.docx) · [MD](../archive/历史/2026/全国/广东卷/2026_历史_广东卷.md)
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.docx) · [MD](../archive/历史/2026/全国/新高考全国Ⅱ卷/2026_历史_新高考全国Ⅱ卷.md) ⚠ `recalled_version`
 - 全国 · 福建卷 — [PDF](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.pdf) · [DOCX](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.docx) · [MD](../archive/历史/2026/全国/福建卷/2026_历史_福建卷.md) ⚠ `recalled_version`
@@ -3777,7 +3781,7 @@
 - 海南 · 海南文综 — [PDF](../archive/历史/2008/海南/海南文综/2008_历史_海南文综.pdf) · [DOCX](../archive/历史/2008/海南/海南文综/2008_历史_海南文综.docx) · [MD](../archive/历史/2008/海南/海南文综/2008_历史_海南文综.md)
 
 <a id="地理"></a>
-## 地理（370 套）
+## 地理（371 套）
 
 科目说明：[archive/地理/README.md](../archive/地理/README.md)
 
@@ -3785,6 +3789,7 @@
 
 - 上海 · 上海卷 — [PDF](../archive/地理/2026/上海/上海卷/2026_地理_上海卷.pdf) · [DOCX](../archive/地理/2026/上海/上海卷/2026_地理_上海卷.docx) · [MD](../archive/地理/2026/上海/上海卷/2026_地理_上海卷.md) ⚠ `supplement;supplement_partial_or_unverified_source`
 - 云南 · 云南卷 — [PDF](../archive/地理/2026/云南/云南卷/2026_地理_云南卷.pdf) · [DOCX](../archive/地理/2026/云南/云南卷/2026_地理_云南卷.docx) · [MD](../archive/地理/2026/云南/云南卷/2026_地理_云南卷.md) ⚠ `supplement;muque_verified_full`
+- 全国 · 全国文综卷·地理 — [PDF](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.pdf) · [DOCX](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.docx) · [MD](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;supplement_partial_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/地理/2026/全国/新高考全国Ⅰ卷/2026_地理_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/地理/2026/全国/新高考全国Ⅰ卷/2026_地理_新高考全国Ⅰ卷.docx) · [MD](../archive/地理/2026/全国/新高考全国Ⅰ卷/2026_地理_新高考全国Ⅰ卷.md)
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/地理/2026/全国/新高考全国Ⅱ卷/2026_地理_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/地理/2026/全国/新高考全国Ⅱ卷/2026_地理_新高考全国Ⅱ卷.docx) · [MD](../archive/地理/2026/全国/新高考全国Ⅱ卷/2026_地理_新高考全国Ⅱ卷.md) ⚠ `recalled_version`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/地理/2026/内蒙古/内蒙古卷/2026_地理_内蒙古卷.pdf) · [DOCX](../archive/地理/2026/内蒙古/内蒙古卷/2026_地理_内蒙古卷.docx) · [MD](../archive/地理/2026/内蒙古/内蒙古卷/2026_地理_内蒙古卷.md)

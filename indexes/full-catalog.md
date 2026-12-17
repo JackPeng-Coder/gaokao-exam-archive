@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3378** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3383** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3384,3 +3384,8 @@
 | 3376 | 2026 | 语文 | 上海 | 上海卷 | 1 | [PDF](../archive/语文/2026/上海/上海卷/2026_语文_上海卷.pdf) | [DOCX](../archive/语文/2026/上海/上海卷/2026_语文_上海卷.docx) | [MD](../archive/语文/2026/上海/上海卷/2026_语文_上海卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
 | 3377 | 2026 | 物理 | 海南 | 海南卷 | 1 | [PDF](../archive/物理/2026/海南/海南卷/2026_物理_海南卷.pdf) | [DOCX](../archive/物理/2026/海南/海南卷/2026_物理_海南卷.docx) | [MD](../archive/物理/2026/海南/海南卷/2026_物理_海南卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
 | 3378 | 2026 | 政治 | 江西 | 江西卷 | 1 | [PDF](../archive/政治/2026/江西/江西卷/2026_政治_江西卷.pdf) | [DOCX](../archive/政治/2026/江西/江西卷/2026_政治_江西卷.docx) | [MD](../archive/政治/2026/江西/江西卷/2026_政治_江西卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
+| 3379 | 2026 | 化学 | 全国 | 全国理综卷·化学 | 1 | [PDF](../archive/化学/2026/全国/全国理综卷·化学/2026_化学_全国理综卷·化学.pdf) | [DOCX](../archive/化学/2026/全国/全国理综卷·化学/2026_化学_全国理综卷·化学.docx) | [MD](../archive/化学/2026/全国/全国理综卷·化学/2026_化学_全国理综卷·化学.md) | supplement gztcc_catalog gztcc_image_ocr_source supplement_partial_source |
+| 3380 | 2026 | 生物 | 全国 | 全国理综卷·生物 | 1 | [PDF](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.pdf) | [DOCX](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.docx) | [MD](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.md) | supplement gztcc_catalog gztcc_image_ocr_source supplement_partial_source |
+| 3381 | 2026 | 政治 | 全国 | 全国文综卷·政治 | 1 | [PDF](../archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.pdf) | [DOCX](../archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.docx) | [MD](../archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.md) | supplement gztcc_catalog gztcc_image_ocr_source supplement_partial_source |
+| 3382 | 2026 | 历史 | 全国 | 全国文综卷·历史 | 1 | [PDF](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.pdf) | [DOCX](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.docx) | [MD](../archive/历史/2026/全国/全国文综卷·历史/2026_历史_全国文综卷·历史.md) | supplement gztcc_catalog gztcc_image_ocr_source supplement_partial_source |
+| 3383 | 2026 | 地理 | 全国 | 全国文综卷·地理 | 1 | [PDF](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.pdf) | [DOCX](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.docx) | [MD](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.md) | supplement gztcc_catalog gztcc_image_ocr_source supplement_partial_source |
