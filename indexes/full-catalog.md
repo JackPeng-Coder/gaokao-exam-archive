@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3388** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3391** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3394,3 +3394,6 @@
 | 3386 | 2026 | 生物 | 上海 | 上海卷 | 1 | [PDF](../archive/生物/2026/上海/上海卷/2026_生物_上海卷.pdf) | [DOCX](../archive/生物/2026/上海/上海卷/2026_生物_上海卷.docx) | [MD](../archive/生物/2026/上海/上海卷/2026_生物_上海卷.md) | supplement gztcc_catalog gztcc_image_ocr_source recalled_version supplement_partial_source |
 | 3387 | 2026 | 政治 | 贵州 | 贵州卷 | 1 | [PDF](../archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.pdf) | [DOCX](../archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.docx) | [MD](../archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.md) | supplement gztcc_catalog gztcc_image_ocr_source recalled_version supplement_partial_source |
 | 3388 | 2026 | 地理 | 贵州 | 贵州卷 | 1 | [PDF](../archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.pdf) | [DOCX](../archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.docx) | [MD](../archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.md) | supplement gztcc_catalog gztcc_image_ocr_source recalled_version supplement_partial_source |
+| 3389 | 2021 | 政治 | 重庆 | 重庆卷 | 1 | [PDF](../archive/政治/2021/重庆/重庆卷/2021_政治_重庆卷.pdf) | [DOCX](../archive/政治/2021/重庆/重庆卷/2021_政治_重庆卷.docx) | [MD](../archive/政治/2021/重庆/重庆卷/2021_政治_重庆卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
+| 3390 | 2022 | 政治 | 河北 | 河北卷 | 1 | [PDF](../archive/政治/2022/河北/河北卷/2022_政治_河北卷.pdf) | [DOCX](../archive/政治/2022/河北/河北卷/2022_政治_河北卷.docx) | [MD](../archive/政治/2022/河北/河北卷/2022_政治_河北卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
+| 3391 | 2024 | 英语 | 上海 | 上海卷 | 1 | [PDF](../archive/英语/2024/上海/上海卷/2024_英语_上海卷.pdf) | [DOCX](../archive/英语/2024/上海/上海卷/2024_英语_上海卷.docx) | [MD](../archive/英语/2024/上海/上海卷/2024_英语_上海卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
