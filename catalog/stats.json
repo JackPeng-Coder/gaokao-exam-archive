@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 16:59:04",
+ "generated_at": "2026-12-17 17:02:35",
  "total_papers": 3391,
  "years": [
   1952,
@@ -804,19 +804,19 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 27233,
-  "total_pdf_chars": 22642677,
-  "total_pdf_images": 7976,
-  "total_pdf_bytes": 1284200764,
-  "total_docx_bytes": 606164642,
-  "total_md_bytes": 47114429,
-  "total_bytes": 1937479835,
+  "text_pdf_pages": 28370,
+  "total_pdf_chars": 22754046,
+  "total_pdf_images": 8772,
+  "total_pdf_bytes": 1339199349,
+  "total_docx_bytes": 645849841,
+  "total_md_bytes": 47221946,
+  "total_bytes": 2032271136,
   "total_pages_actual": 25159
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 27233,
- "total_pdf_chars": 22642677,
- "total_pdf_images": 7976,
+ "text_pdf_pages": 28370,
+ "total_pdf_chars": 22754046,
+ "total_pdf_images": 8772,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
@@ -904,9 +904,9 @@
  "sohu_cells": 1,
  "zxxk_papers": 2,
  "zxxk_cells": 2,
- "image_papers": 1336,
- "page_image_pages": 7976,
- "page_image_asset_files": 7976,
- "page_image_asset_bytes": 492136816,
- "pdf_embedded_images": 7976
+ "image_papers": 1469,
+ "page_image_pages": 8772,
+ "page_image_asset_files": 8772,
+ "page_image_asset_bytes": 535050979,
+ "pdf_embedded_images": 8772
 }
