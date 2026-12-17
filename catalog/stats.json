@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 15:14:44",
+ "generated_at": "2026-12-17 15:22:17",
  "total_papers": 3391,
  "years": [
   1952,
@@ -804,18 +804,18 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 15688,
-  "total_pdf_chars": 21497327,
+  "text_pdf_pages": 15689,
+  "total_pdf_chars": 21497943,
   "total_pdf_images": 0,
-  "total_pdf_bytes": 654352859,
-  "total_docx_bytes": 153633345,
-  "total_md_bytes": 45982373,
-  "total_bytes": 853968577,
+  "total_pdf_bytes": 654354188,
+  "total_docx_bytes": 153633728,
+  "total_md_bytes": 45983487,
+  "total_bytes": 853971403,
   "total_pages_actual": 25159
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 15688,
- "total_pdf_chars": 21497327,
+ "text_pdf_pages": 15689,
+ "total_pdf_chars": 21497943,
  "total_pdf_images": 0,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,

@@ -1,5 +1,5 @@
 {
- "verified_at": "2026-12-17 15:14:57",
+ "verified_at": "2026-12-17 15:22:58",
  "total": 3391,
  "pdf_ok": 3391,
  "docx_ok": 3391,
@@ -10,16 +10,16 @@
  "links_broken": 0,
  "broken_links": [],
  "totals": {
-  "pdf_bytes": 654352859,
-  "docx_bytes": 153633345,
-  "md_bytes": 45982373,
-  "pdf_pages": 15688,
-  "pdf_chars": 21481639,
+  "pdf_bytes": 654354188,
+  "docx_bytes": 153633728,
+  "md_bytes": 45983487,
+  "pdf_pages": 15689,
+  "pdf_chars": 21482254,
   "pdf_images": 0,
-  "docx_chars": 18206128,
+  "docx_chars": 18206699,
   "docx_images": 0,
   "docx_tables": 19,
-  "md_chars": 17445118
+  "md_chars": 17445599
  },
  "md_residual_watermark_lines": 0,
  "pdf_modes": {
@@ -41,5 +41,5 @@
   "docx-text": 1,
   "renrendoc-preview-text": 28
  },
- "elapsed_sec": 13.4
+ "elapsed_sec": 13.3
 }
