@@ -15,9 +15,9 @@
 字段取值说明：
 
 - `quality_flags`：分号分隔。`title_year_YYYY` 表示首页标题年份为 YYYY 且与目录年份不一致；其余见 `docs/QUALITY.md`。
-- `pdf_mode`：`text_rewrite`（由文本 blocks 排版生成的纯文字 PDF，当前全部记录）。
-- `docx_mode`：`text_rewrite`（由同一文本源生成的可编辑 DOCX，当前全部记录）。
-- `text_pdf_pages` / `pdf_chars` / `pdf_images`：文本 PDF 的排版页数、可提取字符数、内嵌位图数（应为 0）。
+- `pdf_mode`：`text_rewrite`（由文本 blocks 排版生成的可检索文本 PDF，当前全部记录；部分记录页末内嵌原卷页面影像）。
+- `docx_mode`：`text_rewrite`（由同一文本源生成的可编辑 DOCX，当前全部记录；部分记录页末内嵌原卷页面影像）。
+- `text_pdf_pages` / `pdf_chars` / `pdf_images`：文本 PDF 的排版页数、可提取字符数、内嵌原卷页面影像数（无页面影像的记录为 0）。
 - `md_ocr`：文本来源。`pypdf` / `rapidocr`（2008–2026 上游 OCR）、`pymupdf`（历史卷文本层）、`pymupdf+rapidocr`（含 1977 等历史纯扫描卷 OCR）、`pymupdf-textlayer`。
 - `built` / `text_built`：三格式是否已生成并通过校验。
 

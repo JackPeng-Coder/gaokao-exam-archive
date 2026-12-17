@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Step 7: rebuild ALL artifacts as text versions (Markdown + editable DOCX + selectable PDF).
+"""Step 7: rebuild ALL artifacts (Markdown + editable DOCX + selectable PDF).
 
-All three formats are generated from the same parsed plain-text blocks; no page
-images or bitmap scans are embedded. Requires Windows CJK fonts (SimSun, SimHei,
-KaiTi) or GAOKAO_FONTS_DIR pointing to them.
+All three formats are generated from the same parsed text blocks. Records whose
+archive Markdown contains `![...](assets/....jpg)` image blocks embed those
+original-page images into DOCX/PDF and keep the relative links in Markdown.
+Requires Windows CJK fonts (SimSun, SimHei, KaiTi) or GAOKAO_FONTS_DIR pointing to them.
 """
 import os, sys, re, json, time, argparse, traceback, collections
 sys.path.insert(0, os.path.dirname(__file__))
@@ -14,7 +15,8 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 NOTE_TEXT = ('文本版说明：本文件为可检索、可编辑的文本重排版（Markdown / DOCX / PDF 同源）。'
              '试卷正文由上游 OCR 或 PDF 文本层提取，公式、上下标、表格与图形题可能存在识别错漏；'
-             '原卷版式与插图请核对原始来源（source_url）。')
+             '部分页面末附有从原卷 PDF 渲染的灰度页面影像（assets/ 目录，PDF/DOCX 内嵌），'
+             '用于对照原卷插图、公式与版式；完整原卷请核对原始来源（source_url）。')
 
 _WM_RE = re.compile(r'关注微信公众号|电子版无水印|学科网[（(]?北京|^更多资料|^微信搜索|^免费下载|^高清无水印|'
                     r'^请关注|^扫码|^公众号[：:]|^本文档由|^仅供学习交流|^www\.|^QQ群|^试卷第\s*\d+\s*页[，,]\s*共\s*\d+\s*页$|'
@@ -120,7 +122,7 @@ def process_one(rec, force=False):
             'source_repo': rec['source_repo'], 'source_url': rec['source_url'],
             'text_source': text_source, 'text_version': True,
             'formats': ['pdf', 'docx', 'md'],
-            'layout': 'pdf=文本重排PDF（可检索）, docx=可编辑文本DOCX, md=可检索Markdown（三者同源文本）',
+            'layout': 'pdf=文本重排PDF（可检索，附原卷页面影像处内嵌）, docx=可编辑文本DOCX（附原卷页面影像处内嵌）, md=可检索Markdown（附原卷页面影像处链接 assets/）',
         }
         md_txt = T.md_from_blocks(new_meta, title, NOTE_TEXT, blocks)
         # count body text chars

@@ -22,8 +22,9 @@ from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY, TA_LEFT
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import (BaseDocTemplate, PageTemplate, Frame, Paragraph, Spacer, Table, TableStyle,
-                                KeepTogether, HRFlowable)
+                                KeepTogether, HRFlowable, Image as RLImage)
 from reportlab.pdfgen import canvas as rl_canvas
+from PIL import Image as PILImage
 
 # ----------------------------------------------------------------------------- text normalisation
 PUA_RE = re.compile(r'[\uf000-\uf8ff\ufffe\uffff\ud800-\udfff\u200b-\u200f\u202a-\u202e\u2028\u2029\ufeff]')
@@ -173,6 +174,9 @@ def parse_archive_md(text):
         m = PAGE_HEAD_RE.match(s)
         if m:
             flush(); blocks.append(dict(type='page', num=int(m.group(1)))); i += 1; continue
+        m_img = re.match(r'^!\[([^\]]*)\]\(([^)]+)\)\s*$', s)
+        if m_img:
+            flush(); blocks.append(dict(type='image', alt=m_img.group(1), src=m_img.group(2))); i += 1; continue
         if s.startswith('### '):
             flush(); blocks.append(dict(type='h3', text=s[4:].strip())); i += 1; continue
         if s.startswith('## '):
@@ -225,6 +229,8 @@ def md_from_blocks(meta, title, note, blocks):
             out += [f"- {b['text']}", '']
         elif t == 'p':
             out += [b['text'], '']
+        elif t == 'image':
+            out += [f"![{b.get('alt', '')}]({b['src']})", '']
         elif t == 'table':
             hdr = b['header']; rows = b['rows']
             ncol = max([len(hdr)] + [len(r) for r in rows]) if rows else len(hdr)
@@ -384,6 +390,21 @@ def build_docx_text(meta, title, note, blocks, out_path):
         elif t == 'bullet':
             p = doc.add_paragraph(); p.paragraph_format.left_indent = Cm(0.5); p.paragraph_format.space_after = Pt(2)
             _docx_run_font(p.add_run('· ' + b['text']), size=10.5)
+        elif t == 'image':
+            src = b.get('src', '')
+            ipath = src if os.path.isabs(src) else os.path.join(os.path.dirname(out_path), src)
+            if os.path.exists(ipath):
+                try:
+                    with PILImage.open(ipath) as im:
+                        wpx, hpx = im.size
+                    wcm = wpx / 96.0 * 2.54
+                    hcm = hpx / 96.0 * 2.54
+                    scale = min(1.0, 15.5 / max(wcm, 0.01), 20.0 / max(hcm, 0.01))
+                    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                    p.paragraph_format.space_before = Pt(2); p.paragraph_format.space_after = Pt(2)
+                    p.add_run().add_picture(ipath, width=Cm(wcm * scale))
+                except Exception:
+                    pass
         elif t == 'table':
             hdr = b['header']; rows = b['rows']
             ncol = max([len(hdr)] + [len(r) for r in rows]) if rows else len(hdr)
@@ -515,6 +536,20 @@ def build_pdf_text(meta, title, note, blocks, out_path):
             story.append(Paragraph(_esc(b['text']), st['note']))
         elif t == 'bullet':
             story.append(Paragraph(_esc(b['text']), st['bullet'], bulletText='·'))
+        elif t == 'image':
+            src = b.get('src', '')
+            ipath = src if os.path.isabs(src) else os.path.join(os.path.dirname(out_path), src)
+            if os.path.exists(ipath):
+                try:
+                    with PILImage.open(ipath) as im:
+                        wpx, hpx = im.size
+                    max_w = flow_w
+                    max_h = (H - tm - bm) * 0.92
+                    scale = min(1.0, max_w / max(wpx, 1), max_h / max(hpx, 1))
+                    story.append(RLImage(ipath, width=wpx * scale, height=hpx * scale))
+                    story.append(Spacer(1, 2))
+                except Exception:
+                    pass
         elif t == 'table':
             hdr = b['header']; rows = b['rows']
             ncol = max([len(hdr)] + [len(r) for r in rows]) if rows else len(hdr)
