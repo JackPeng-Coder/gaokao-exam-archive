@@ -5184,7 +5184,7 @@
 2026,生物,辽宁,present_local,local,辽宁卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\黑吉辽蒙卷\生物\26年高考（黑吉辽蒙卷）生物学试卷真题.pdf,papers/2026/生物/辽宁/辽宁卷/2026_生物_辽宁_辽宁卷_原卷.pdf,2
 2026,生物,吉林,present_local,local,吉林卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\黑吉辽蒙卷\生物\26年高考（黑吉辽蒙卷）生物学试卷真题.pdf,papers/2026/生物/吉林/吉林卷/2026_生物_吉林_吉林卷_原卷.pdf,2
 2026,生物,黑龙江,present_local,local,黑龙江卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\黑吉辽蒙卷\生物\26年高考（黑吉辽蒙卷）生物学试卷真题.pdf,papers/2026/生物/黑龙江/黑龙江卷/2026_生物_黑龙江_黑龙江卷_原卷.pdf,2
-2026,生物,上海,missing,missing,,,,0
+2026,生物,上海,present_extra,extra,上海卷,https://app.gaokaozhitongche.com/newsexam/h/0wYrBkbg,archive/生物/2026/上海/上海卷/2026_生物_上海卷.md,1
 2026,生物,江苏,present_extra,extra,江苏卷,https://www.gaokzx.com/gk/shitiku/161299.html,archive/生物/2026/江苏/江苏卷/2026_生物_江苏卷.md,1
 2026,生物,浙江,present_extra,extra,浙江卷,https://www.gaokzx.com/gk/shitiku/160013.html,archive/生物/2026/浙江/浙江卷/2026_生物_浙江卷.md,1
 2026,生物,安徽,present_local,local,安徽卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\安徽卷\生物\2026年安徽生物卷高考真题答案及解析.pdf,papers/2026/生物/安徽/安徽卷/2026_生物_安徽_安徽卷_原卷.pdf,2
@@ -5230,7 +5230,7 @@
 2026,政治,海南,present_local,local,海南卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\海南卷\政治\2026年海南高考政治真题（回忆版）.jpg,papers/2026/政治/海南/海南卷/2026_政治_海南_海南卷_原卷.jpg,2
 2026,政治,重庆,present_common,common,新高考II卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\重庆卷\政治\2026重庆高考（新高考Ⅱ卷）政治回忆版试题_auto_QMmzPBlw_试卷.pdf,papers/2026/政治/全国/新高考II卷/2026_政治_重庆_新高考II卷_原卷.pdf,2
 2026,政治,四川,present_local,local,四川卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\四川卷\政治\2026四川高考政治真题（回忆版）.png,papers/2026/政治/四川/四川卷/2026_政治_四川_四川卷_原卷.png,2
-2026,政治,贵州,placeholder,local,贵州卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\贵州卷\政治\2026年高考政治试题和答案.rar,papers/2026/政治/贵州/贵州卷/2026_政治_贵州_贵州卷_placeholder.rar,1
+2026,政治,贵州,present_extra,extra,贵州卷,https://app.gaokaozhitongche.com/newsexam/h/Ew5LkxYM,archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.md,1
 2026,政治,云南,present_local,local,云南卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\云南卷\政治\2026年云南思想政治卷高考真题及答案解析.pdf,papers/2026/政治/云南/云南卷/2026_政治_云南_云南卷_原卷.pdf,2
 2026,政治,西藏,present_extra,extra,全国文综卷·政治,https://app.gaokaozhitongche.com/newsexam/h/jw2ydZvM,archive/政治/2026/全国/全国文综卷·政治/2026_政治_全国文综卷·政治.md,1
 2026,政治,陕西,present_local,local,陕西卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\陕晋宁青卷\政治\陕西省2026年普通高中政治试卷真题.pdf,papers/2026/政治/陕西/陕西卷/2026_政治_陕西_陕西卷_原卷.pdf,2
@@ -5292,7 +5292,7 @@
 2026,地理,海南,present_extra,extra,海南卷,https://github.com/MuqueX/gaokao-geography/blob/main/data/2026/%E6%B5%B7%E5%8D%97%E5%8D%B7.yaml,archive/地理/2026/海南/海南卷/2026_地理_海南卷.md,1
 2026,地理,重庆,present_extra,extra,重庆卷,https://github.com/MuqueX/gaokao-geography/blob/main/data/2026/%E9%87%8D%E5%BA%86%E5%8D%B7.yaml,archive/地理/2026/重庆/重庆卷/2026_地理_重庆卷.md,1
 2026,地理,四川,present_local,local,四川卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\四川卷\地理\四川省地理考考生回忆版.pdf,papers/2026/地理/四川/四川卷/2026_地理_四川_四川卷_原卷.pdf,2
-2026,地理,贵州,placeholder,local,贵州卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\贵州卷\地理\2026年高考地理试题和答案.rar,papers/2026/地理/贵州/贵州卷/2026_地理_贵州_贵州卷_placeholder.rar,1
+2026,地理,贵州,present_extra,extra,贵州卷,https://app.gaokaozhitongche.com/newsexam/h/Vw7EkoPD,archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.md,1
 2026,地理,云南,present_extra,extra,云南卷,https://github.com/MuqueX/gaokao-geography/blob/main/data/2026/%E4%BA%91%E5%8D%97%E5%8D%B7.yaml,archive/地理/2026/云南/云南卷/2026_地理_云南卷.md,1
 2026,地理,西藏,present_extra,extra,全国文综卷·地理,https://app.gaokaozhitongche.com/newsexam/h/jw2ydZvM,archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.md,1
 2026,地理,陕西,present_local,local,陕西卷,H:\New folder\2026高考真题+答案\2026年高考真题答案（按省份分类）\陕晋宁青卷\地理\陕西省高考地理真题.pdf,papers/2026/地理/陕西/陕西卷/2026_地理_陕西_陕西卷_原卷.pdf,2

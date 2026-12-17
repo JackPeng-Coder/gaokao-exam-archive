@@ -2583,12 +2583,13 @@
 - 海南 · 海南理综 — [PDF](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.pdf) · [DOCX](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.docx) · [MD](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.md)
 
 <a id="生物"></a>
-## 生物（359 套）
+## 生物（360 套）
 
 科目说明：[archive/生物/README.md](../archive/生物/README.md)
 
 ### 2026 年
 
+- 上海 · 上海卷 — [PDF](../archive/生物/2026/上海/上海卷/2026_生物_上海卷.pdf) · [DOCX](../archive/生物/2026/上海/上海卷/2026_生物_上海卷.docx) · [MD](../archive/生物/2026/上海/上海卷/2026_生物_上海卷.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;recalled_version;supplement_partial_source`
 - 云南 · 云南卷 — [PDF](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.pdf) · [DOCX](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.docx) · [MD](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.md)
 - 全国 · 全国理综卷·生物 — [PDF](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.pdf) · [DOCX](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.docx) · [MD](../archive/生物/2026/全国/全国理综卷·生物/2026_生物_全国理综卷·生物.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;supplement_partial_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.docx) · [MD](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.md) ⚠ `replaced_source_zxxk;zxxk_text_source;supplement_partial_source`
@@ -3004,7 +3005,7 @@
 - 海南 · 海南理综 — [PDF](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.pdf) · [DOCX](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.docx) · [MD](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.md)
 
 <a id="政治"></a>
-## 政治（296 套）
+## 政治（297 套）
 
 科目说明：[archive/政治/README.md](../archive/政治/README.md)
 
@@ -3028,6 +3029,7 @@
 - 浙江 · 浙江卷 — [PDF](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.pdf) · [DOCX](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.docx) · [MD](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 湖北 · 湖北卷 — [PDF](../archive/政治/2026/湖北/湖北卷/2026_政治_湖北卷.pdf) · [DOCX](../archive/政治/2026/湖北/湖北卷/2026_政治_湖北卷.docx) · [MD](../archive/政治/2026/湖北/湖北卷/2026_政治_湖北卷.md)
 - 甘肃 · 甘肃卷 — [PDF](../archive/政治/2026/甘肃/甘肃卷/2026_政治_甘肃卷.pdf) · [DOCX](../archive/政治/2026/甘肃/甘肃卷/2026_政治_甘肃卷.docx) · [MD](../archive/政治/2026/甘肃/甘肃卷/2026_政治_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
+- 贵州 · 贵州卷 — [PDF](../archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.pdf) · [DOCX](../archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.docx) · [MD](../archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;recalled_version;supplement_partial_source`
 - 陕西 · 陕西卷 — [PDF](../archive/政治/2026/陕西/陕西卷/2026_政治_陕西卷.pdf) · [DOCX](../archive/政治/2026/陕西/陕西卷/2026_政治_陕西卷.docx) · [MD](../archive/政治/2026/陕西/陕西卷/2026_政治_陕西卷.md)
 - 青海 · 陕西卷 — [PDF](../archive/政治/2026/青海/陕西卷/2026_政治_青海陕西卷.pdf) · [DOCX](../archive/政治/2026/青海/陕西卷/2026_政治_青海陕西卷.docx) · [MD](../archive/政治/2026/青海/陕西卷/2026_政治_青海陕西卷.md)
 - 黑吉辽蒙 · 黑吉辽蒙卷 — [PDF](../archive/政治/2026/黑吉辽蒙/黑吉辽蒙卷/2026_政治_黑吉辽蒙卷.pdf) · [DOCX](../archive/政治/2026/黑吉辽蒙/黑吉辽蒙卷/2026_政治_黑吉辽蒙卷.docx) · [MD](../archive/政治/2026/黑吉辽蒙/黑吉辽蒙卷/2026_政治_黑吉辽蒙卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
@@ -3783,7 +3785,7 @@
 - 海南 · 海南文综 — [PDF](../archive/历史/2008/海南/海南文综/2008_历史_海南文综.pdf) · [DOCX](../archive/历史/2008/海南/海南文综/2008_历史_海南文综.docx) · [MD](../archive/历史/2008/海南/海南文综/2008_历史_海南文综.md)
 
 <a id="地理"></a>
-## 地理（371 套）
+## 地理（372 套）
 
 科目说明：[archive/地理/README.md](../archive/地理/README.md)
 
@@ -3812,6 +3814,7 @@
 - 湖北 · 湖北卷 — [PDF](../archive/地理/2026/湖北/湖北卷/2026_地理_湖北卷.pdf) · [DOCX](../archive/地理/2026/湖北/湖北卷/2026_地理_湖北卷.docx) · [MD](../archive/地理/2026/湖北/湖北卷/2026_地理_湖北卷.md) ⚠ `supplement;muque_verified_full`
 - 湖南 · 湖南卷 — [PDF](../archive/地理/2026/湖南/湖南卷/2026_地理_湖南卷.pdf) · [DOCX](../archive/地理/2026/湖南/湖南卷/2026_地理_湖南卷.docx) · [MD](../archive/地理/2026/湖南/湖南卷/2026_地理_湖南卷.md)
 - 甘肃 · 甘肃卷 — [PDF](../archive/地理/2026/甘肃/甘肃卷/2026_地理_甘肃卷.pdf) · [DOCX](../archive/地理/2026/甘肃/甘肃卷/2026_地理_甘肃卷.docx) · [MD](../archive/地理/2026/甘肃/甘肃卷/2026_地理_甘肃卷.md) ⚠ `supplement;muque_verified_full`
+- 贵州 · 贵州卷 — [PDF](../archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.pdf) · [DOCX](../archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.docx) · [MD](../archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.md) ⚠ `supplement;gztcc_catalog;gztcc_image_ocr_source;recalled_version;supplement_partial_source`
 - 辽宁 · 辽宁卷 — [PDF](../archive/地理/2026/辽宁/辽宁卷/2026_地理_辽宁卷.pdf) · [DOCX](../archive/地理/2026/辽宁/辽宁卷/2026_地理_辽宁卷.docx) · [MD](../archive/地理/2026/辽宁/辽宁卷/2026_地理_辽宁卷.md)
 - 重庆 · 重庆卷 — [PDF](../archive/地理/2026/重庆/重庆卷/2026_地理_重庆卷.pdf) · [DOCX](../archive/地理/2026/重庆/重庆卷/2026_地理_重庆卷.docx) · [MD](../archive/地理/2026/重庆/重庆卷/2026_地理_重庆卷.md) ⚠ `supplement;supplement_partial_or_unverified_source`
 - 陕西 · 陕西卷 — [PDF](../archive/地理/2026/陕西/陕西卷/2026_地理_陕西卷.pdf) · [DOCX](../archive/地理/2026/陕西/陕西卷/2026_地理_陕西卷.docx) · [MD](../archive/地理/2026/陕西/陕西卷/2026_地理_陕西卷.md)

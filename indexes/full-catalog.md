@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3385** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3388** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3391,3 +3391,6 @@
 | 3383 | 2026 | 地理 | 全国 | 全国文综卷·地理 | 1 | [PDF](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.pdf) | [DOCX](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.docx) | [MD](../archive/地理/2026/全国/全国文综卷·地理/2026_地理_全国文综卷·地理.md) | supplement gztcc_catalog gztcc_image_ocr_source supplement_partial_source |
 | 3384 | 2026 | 英语 | 北京 | 北京卷 | 1 | [PDF](../archive/英语/2026/北京/北京卷/2026_英语_北京卷.pdf) | [DOCX](../archive/英语/2026/北京/北京卷/2026_英语_北京卷.docx) | [MD](../archive/英语/2026/北京/北京卷/2026_英语_北京卷.md) | supplement zxxk_catalog zxxk_text_source supplement_partial_source |
 | 3385 | 2026 | 物理 | 广西 | 广西卷 | 1 | [PDF](../archive/物理/2026/广西/广西卷/2026_物理_广西卷.pdf) | [DOCX](../archive/物理/2026/广西/广西卷/2026_物理_广西卷.docx) | [MD](../archive/物理/2026/广西/广西卷/2026_物理_广西卷.md) | supplement zxxk_catalog zxxk_text_source supplement_partial_source |
+| 3386 | 2026 | 生物 | 上海 | 上海卷 | 1 | [PDF](../archive/生物/2026/上海/上海卷/2026_生物_上海卷.pdf) | [DOCX](../archive/生物/2026/上海/上海卷/2026_生物_上海卷.docx) | [MD](../archive/生物/2026/上海/上海卷/2026_生物_上海卷.md) | supplement gztcc_catalog gztcc_image_ocr_source recalled_version supplement_partial_source |
+| 3387 | 2026 | 政治 | 贵州 | 贵州卷 | 1 | [PDF](../archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.pdf) | [DOCX](../archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.docx) | [MD](../archive/政治/2026/贵州/贵州卷/2026_政治_贵州卷.md) | supplement gztcc_catalog gztcc_image_ocr_source recalled_version supplement_partial_source |
+| 3388 | 2026 | 地理 | 贵州 | 贵州卷 | 1 | [PDF](../archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.pdf) | [DOCX](../archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.docx) | [MD](../archive/地理/2026/贵州/贵州卷/2026_地理_贵州卷.md) | supplement gztcc_catalog gztcc_image_ocr_source recalled_version supplement_partial_source |
