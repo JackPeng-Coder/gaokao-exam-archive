@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3367** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3371** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3373,3 +3373,7 @@
 | 3365 | 2025 | 生物 | 贵州 | 贵州卷 | 25 | [PDF](../archive/生物/2025/贵州/贵州卷/2025_生物_贵州卷.pdf) | [DOCX](../archive/生物/2025/贵州/贵州卷/2025_生物_贵州卷.docx) | [MD](../archive/生物/2025/贵州/贵州卷/2025_生物_贵州卷.md) | supplement renrendoc_catalog renrendoc_text_source |
 | 3366 | 2025 | 化学 | 海南 | 海南卷 | 21 | [PDF](../archive/化学/2025/海南/海南卷/2025_化学_海南卷.pdf) | [DOCX](../archive/化学/2025/海南/海南卷/2025_化学_海南卷.docx) | [MD](../archive/化学/2025/海南/海南卷/2025_化学_海南卷.md) | supplement renrendoc_catalog renrendoc_text_source |
 | 3367 | 2012 | 英语 | 四川 | 四川卷 | 1 | [PDF](../archive/英语/2012/四川/四川卷/2012_英语_四川卷.pdf) | [DOCX](../archive/英语/2012/四川/四川卷/2012_英语_四川卷.docx) | [MD](../archive/英语/2012/四川/四川卷/2012_英语_四川卷.md) | supplement scsqw_catalog scsqw_text_source |
+| 3368 | 2024 | 生物 | 上海 | 上海卷 | 1 | [PDF](../archive/生物/2024/上海/上海卷/2024_生物_上海卷.pdf) | [DOCX](../archive/生物/2024/上海/上海卷/2024_生物_上海卷.docx) | [MD](../archive/生物/2024/上海/上海卷/2024_生物_上海卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
+| 3369 | 2024 | 政治 | 上海 | 上海卷 | 1 | [PDF](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.pdf) | [DOCX](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.docx) | [MD](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
+| 3370 | 2025 | 英语 | 天津 | 天津卷 | 1 | [PDF](../archive/英语/2025/天津/天津卷/2025_英语_天津卷.pdf) | [DOCX](../archive/英语/2025/天津/天津卷/2025_英语_天津卷.docx) | [MD](../archive/英语/2025/天津/天津卷/2025_英语_天津卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
+| 3371 | 2025 | 英语 | 上海 | 上海卷 | 1 | [PDF](../archive/英语/2025/上海/上海卷/2025_英语_上海卷.pdf) | [DOCX](../archive/英语/2025/上海/上海卷/2025_英语_上海卷.docx) | [MD](../archive/英语/2025/上海/上海卷/2025_英语_上海卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |

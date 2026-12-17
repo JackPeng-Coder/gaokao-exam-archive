@@ -1140,7 +1140,7 @@
 - 全国 · 全国卷 — [PDF](../archive/数学/1952/全国/全国卷/1952_数学_全国卷.pdf) · [DOCX](../archive/数学/1952/全国/全国卷/1952_数学_全国卷.docx) · [MD](../archive/数学/1952/全国/全国卷/1952_数学_全国卷.md)
 
 <a id="英语"></a>
-## 英语（225 套）
+## 英语（227 套）
 
 科目说明：[archive/英语/README.md](../archive/英语/README.md)
 
@@ -1152,9 +1152,11 @@
 
 ### 2025 年
 
+- 上海 · 上海卷 — [PDF](../archive/英语/2025/上海/上海卷/2025_英语_上海卷.pdf) · [DOCX](../archive/英语/2025/上海/上海卷/2025_英语_上海卷.docx) · [MD](../archive/英语/2025/上海/上海卷/2025_英语_上海卷.md) ⚠ `supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/英语/2025/全国/新高考全国Ⅰ卷/2025_英语_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/英语/2025/全国/新高考全国Ⅰ卷/2025_英语_新高考全国Ⅰ卷.docx) · [MD](../archive/英语/2025/全国/新高考全国Ⅰ卷/2025_英语_新高考全国Ⅰ卷.md) ⚠ `watermarked_source`
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/英语/2025/全国/新高考全国Ⅱ卷/2025_英语_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/英语/2025/全国/新高考全国Ⅱ卷/2025_英语_新高考全国Ⅱ卷.docx) · [MD](../archive/英语/2025/全国/新高考全国Ⅱ卷/2025_英语_新高考全国Ⅱ卷.md)
 - 北京 · 北京卷 — [PDF](../archive/英语/2025/北京/北京卷/2025_英语_北京卷.pdf) · [DOCX](../archive/英语/2025/北京/北京卷/2025_英语_北京卷.docx) · [MD](../archive/英语/2025/北京/北京卷/2025_英语_北京卷.md)
+- 天津 · 天津卷 — [PDF](../archive/英语/2025/天津/天津卷/2025_英语_天津卷.pdf) · [DOCX](../archive/英语/2025/天津/天津卷/2025_英语_天津卷.docx) · [MD](../archive/英语/2025/天津/天津卷/2025_英语_天津卷.md) ⚠ `supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source`
 
 ### 2024 年
 
@@ -2573,7 +2575,7 @@
 - 海南 · 海南理综 — [PDF](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.pdf) · [DOCX](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.docx) · [MD](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.md)
 
 <a id="生物"></a>
-## 生物（357 套）
+## 生物（358 套）
 
 科目说明：[archive/生物/README.md](../archive/生物/README.md)
 
@@ -2639,6 +2641,7 @@
 
 ### 2024 年
 
+- 上海 · 上海卷 — [PDF](../archive/生物/2024/上海/上海卷/2024_生物_上海卷.pdf) · [DOCX](../archive/生物/2024/上海/上海卷/2024_生物_上海卷.docx) · [MD](../archive/生物/2024/上海/上海卷/2024_生物_上海卷.md) ⚠ `supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source`
 - 全国 · 云南理综 — [PDF](../archive/生物/2024/全国/云南理综/2024_生物_云南理综.pdf) · [DOCX](../archive/生物/2024/全国/云南理综/2024_生物_云南理综.docx) · [MD](../archive/生物/2024/全国/云南理综/2024_生物_云南理综.md) ⚠ `watermarked_source`
 - 全国 · 全国甲卷理综 — [PDF](../archive/生物/2024/全国/全国甲卷理综/2024_生物_全国甲卷理综.pdf) · [DOCX](../archive/生物/2024/全国/全国甲卷理综/2024_生物_全国甲卷理综.docx) · [MD](../archive/生物/2024/全国/全国甲卷理综/2024_生物_全国甲卷理综.md) ⚠ `watermarked_source`
 - 全国 · 山西理综 — [PDF](../archive/生物/2024/全国/山西理综/2024_生物_山西理综.pdf) · [DOCX](../archive/生物/2024/全国/山西理综/2024_生物_山西理综.docx) · [MD](../archive/生物/2024/全国/山西理综/2024_生物_山西理综.md) ⚠ `watermarked_source`
@@ -2992,7 +2995,7 @@
 - 海南 · 海南理综 — [PDF](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.pdf) · [DOCX](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.docx) · [MD](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.md)
 
 <a id="政治"></a>
-## 政治（292 套）
+## 政治（293 套）
 
 科目说明：[archive/政治/README.md](../archive/政治/README.md)
 
@@ -3043,6 +3046,7 @@
 
 ### 2024 年
 
+- 上海 · 上海卷 — [PDF](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.pdf) · [DOCX](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.docx) · [MD](../archive/政治/2024/上海/上海卷/2024_政治_上海卷.md) ⚠ `supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source`
 - 全国 · 云南文综 — [PDF](../archive/政治/2024/全国/云南文综/2024_政治_云南文综.pdf) · [DOCX](../archive/政治/2024/全国/云南文综/2024_政治_云南文综.docx) · [MD](../archive/政治/2024/全国/云南文综/2024_政治_云南文综.md) ⚠ `watermarked_source`
 - 全国 · 全国甲卷文综·政治 — [PDF](../archive/政治/2024/全国/全国甲卷文综·政治/2024_政治_全国甲卷文综·政治.pdf) · [DOCX](../archive/政治/2024/全国/全国甲卷文综·政治/2024_政治_全国甲卷文综·政治.docx) · [MD](../archive/政治/2024/全国/全国甲卷文综·政治/2024_政治_全国甲卷文综·政治.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 全国 · 山西文综 — [PDF](../archive/政治/2024/全国/山西文综/2024_政治_山西文综.pdf) · [DOCX](../archive/政治/2024/全国/山西文综/2024_政治_山西文综.docx) · [MD](../archive/政治/2024/全国/山西文综/2024_政治_山西文综.md) ⚠ `watermarked_source`
