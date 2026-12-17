@@ -16,15 +16,15 @@
 
 | 标记 | 含义 | 涉及试卷数 |
 | --- | --- | ---: |
-| `watermarked_source` | 上游扫描原卷/OCR 首页出现学科网、雪山学社、微信公众号等第三方水印；本仓库文本版已尽力清理 OCR 水印行，原卷水印请核对 source_url | 418 |
-| `analysis_version` | 首页含「参考答案与试题解析 / 答案与解析」等，疑似解析版而非空白原卷 | 10 |
+| `watermarked_source` | 上游扫描原卷/OCR 首页出现学科网、雪山学社、微信公众号等第三方水印；本仓库文本版已尽力清理 OCR 水印行，原卷水印请核对 source_url | 413 |
+| `analysis_version` | 首页含「参考答案与试题解析 / 答案与解析」等，疑似解析版而非空白原卷 | 8 |
 | `recalled_version` | 首页标题/说明含「回忆（版）」，为考生回忆整理而非官方原卷 | 9 |
-| `title_year_mismatch` | 首页标题明确写出的年份与目录年份不一致（如 2019 年目录下文件实为 2016 年卷） | 7 |
+| `title_year_mismatch` | 首页标题明确写出的年份与目录年份不一致（如 2019 年目录下文件实为 2016 年卷） | 2 |
 | `source_uncertain` | 历史文件名标注「来源网络，不确定真实性」（如 1958 安徽数学） | 1 |
 | `region_unknown` | 历史文件名标注「不明」（如 1958 数学一套地区不明） | 1 |
 | `choice_section_note` | 历史文件名含选做/文理选做说明 | 1 |
 
-**本轮补充试卷标记**（共 221 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 221 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 28 套；`jillax_image_ocr_source` 11 套；`gaokzx_catalog` 46 套；`gaokzx_image_ocr_source` 46 套；`renrendoc_catalog` 28 套；`renrendoc_text_source` 28 套；`scsqw_catalog` 1 套；`scsqw_text_source` 1 套；`gztcc_catalog` 18 套；`gztcc_text_source` 10 套；`gztcc_image_ocr_source` 8 套；`zujuan_catalog` 1 套；`zujuan_text_source` 1 套；`sohu_catalog` 1 套；`sohu_text_source` 1 套；`zxxk_catalog` 2 套；`zxxk_text_source` 10 套；`supplement_partial_source` 34 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套；`replaced_source_structured_math` 6 套；`source_structured_latex` 6 套；`replaced_source_zxxk` 8 套；`mapped_common_paper` 8 套。
+**本轮补充试卷标记**（共 221 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 221 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 28 套；`jillax_image_ocr_source` 11 套；`gaokzx_catalog` 46 套；`gaokzx_image_ocr_source` 46 套；`renrendoc_catalog` 28 套；`renrendoc_text_source` 28 套；`scsqw_catalog` 1 套；`scsqw_text_source` 1 套；`gztcc_catalog` 18 套；`gztcc_text_source` 13 套；`gztcc_image_ocr_source` 8 套；`zujuan_catalog` 1 套；`zujuan_text_source` 1 套；`sohu_catalog` 1 套；`sohu_text_source` 1 套；`zxxk_catalog` 2 套；`zxxk_text_source` 10 套；`supplement_partial_source` 37 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套；`replaced_source_structured_math` 6 套；`source_structured_latex` 6 套；`replaced_source_zxxk` 8 套；`replaced_source_gztcc` 3 套；`mapped_common_paper` 10 套。
 
 ## 3. 需要重点复核的试卷（非水印、非补充来源类标记）
 
@@ -42,12 +42,7 @@
 | 1214 | 2011 | 化学 | 山东 | 山东理综 | analysis_version | [PDF](../archive/化学/2011/山东/山东理综/2011_化学_山东理综.pdf) |
 | 1750 | 2014 | 语文 | 广西 | 广西卷 | analysis_version | [PDF](../archive/语文/2014/广西/广西卷/2014_语文_广西卷.pdf) |
 | 2070 | 2016 | 生物 | 四川 | 四川理综 | analysis_version | [PDF](../archive/生物/2016/四川/四川理综/2016_生物_四川理综.pdf) |
-| 2266 | 2019 | 语文 | 江西 | 浙江卷 | title_year_2016; analysis_version | [PDF](../archive/语文/2019/江西/浙江卷/2019_语文_江西浙江卷.pdf) |
 | 2338 | 2020 | 语文 | 全国 | 上海卷 | title_year_2019 | [PDF](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.pdf) |
-| 2347 | 2020 | 语文 | 安徽 | 江苏卷 | title_year_2017; analysis_version | [PDF](../archive/语文/2020/安徽/江苏卷/2020_语文_安徽江苏卷.pdf) |
-| 2430 | 2021 | 语文 | 全国 | 全国乙卷 | title_year_2022 | [PDF](../archive/语文/2021/全国/全国乙卷/2021_语文_全国乙卷.pdf) |
-| 2433 | 2021 | 语文 | 全国 | 新高考全国Ⅱ卷 | title_year_2023 | [PDF](../archive/语文/2021/全国/新高考全国Ⅱ卷/2021_语文_新高考全国Ⅱ卷.pdf) |
-| 2436 | 2021 | 语文 | 浙江 | 浙江卷 | title_year_2024 | [PDF](../archive/语文/2021/浙江/浙江卷/2021_语文_浙江卷.pdf) |
 | 2682 | 2023 | 物理 | 上海 | 上海卷 | recalled_version | [PDF](../archive/物理/2023/上海/上海卷/2023_物理_上海卷.pdf) |
 | 2842 | 2024 | 化学 | 上海 | 上海卷 | recalled_version | [PDF](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.pdf) |
 | 2914 | 2024 | 地理 | 上海 | 上海卷 | recalled_version | [PDF](../archive/地理/2024/上海/上海卷/2024_地理_上海卷.pdf) |
@@ -61,7 +56,7 @@
 ## 4. 其他已知限制
 
 - **OCR 文字**：数学公式、上下标、分式、化学式与有机结构式在 OCR 文本中常有错漏或顺序错乱；不要以 MD 作为公式依据，请以 PDF/DOCX 为准。
-- **历史扫描卷的文本来源**：1952–2007 年 508 套数学/物理中，391 套有 PDF 文本层可直接提取，182 套纯扫描卷（含 1977 年各省卷等）由 RapidOCR 逐页识别；全部 3391 套均已生成文字版 MD/DOCX/PDF。早期扫描件印刷模糊、公式多，OCR 错漏率高于现代试卷。
+- **历史扫描卷的文本来源**：1952–2007 年 508 套数学/物理中，391 套有 PDF 文本层可直接提取，182 套纯扫描卷（含 1977 年各省卷等）由 RapidOCR 逐页识别；全部 3389 套均已生成文字版 MD/DOCX/PDF。早期扫描件印刷模糊、公式多，OCR 错漏率高于现代试卷。
 - **不保留扫描原件**：为贯彻「全部文字版」要求，本仓库不存放上游扫描 PDF 或页面图片；如需核对原卷版式、插图与原始字体，请通过每条记录的 `source_url` 访问上游原件。
 - **上游版本差异**：同一套全国卷在不同省份的扫描件清晰度/水印可能不同；本库按上游目录保留一份，不做多版本合并。
 - **历史卷来源**：1952–2007 年数学、物理来自 deekur 项目，其中 1958 年安徽卷已标注来源存疑，1958 年一套数学卷地区不明；1977 年各省卷包含部分地市初试卷/预选卷，命名中已保留说明。

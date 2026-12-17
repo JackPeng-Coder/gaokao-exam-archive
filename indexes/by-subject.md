@@ -3,7 +3,7 @@
 共 9 个科目；每套试卷列出 PDF / DOCX / MD 三种格式。返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
 <a id="语文"></a>
-## 语文（226 套）
+## 语文（224 套）
 
 科目说明：[archive/语文/README.md](../archive/语文/README.md)
 
@@ -55,19 +55,19 @@
 
 - 上海 · 上海卷 — [PDF](../archive/语文/2021/上海/上海卷/2021_语文_上海卷.pdf) · [DOCX](../archive/语文/2021/上海/上海卷/2021_语文_上海卷.docx) · [MD](../archive/语文/2021/上海/上海卷/2021_语文_上海卷.md) ⚠ `watermarked_source`
 - 全国 · 上海卷 — [PDF](../archive/语文/2021/全国/上海卷/2021_语文_上海卷.pdf) · [DOCX](../archive/语文/2021/全国/上海卷/2021_语文_上海卷.docx) · [MD](../archive/语文/2021/全国/上海卷/2021_语文_上海卷.md) ⚠ `watermarked_source`
-- 全国 · 全国乙卷 — [PDF](../archive/语文/2021/全国/全国乙卷/2021_语文_全国乙卷.pdf) · [DOCX](../archive/语文/2021/全国/全国乙卷/2021_语文_全国乙卷.docx) · [MD](../archive/语文/2021/全国/全国乙卷/2021_语文_全国乙卷.md) ⚠ `title_year_2022;watermarked_source`
+- 全国 · 全国乙卷 — [PDF](../archive/语文/2021/全国/全国乙卷/2021_语文_全国乙卷.pdf) · [DOCX](../archive/语文/2021/全国/全国乙卷/2021_语文_全国乙卷.docx) · [MD](../archive/语文/2021/全国/全国乙卷/2021_语文_全国乙卷.md) ⚠ `replaced_source_gztcc;gztcc_text_source;supplement_partial_source`
 - 全国 · 全国甲卷 — [PDF](../archive/语文/2021/全国/全国甲卷/2021_语文_全国甲卷.pdf) · [DOCX](../archive/语文/2021/全国/全国甲卷/2021_语文_全国甲卷.docx) · [MD](../archive/语文/2021/全国/全国甲卷/2021_语文_全国甲卷.md) ⚠ `watermarked_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/语文/2021/全国/新高考全国Ⅰ卷/2021_语文_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2021/全国/新高考全国Ⅰ卷/2021_语文_新高考全国Ⅰ卷.docx) · [MD](../archive/语文/2021/全国/新高考全国Ⅰ卷/2021_语文_新高考全国Ⅰ卷.md) ⚠ `watermarked_source`
-- 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/语文/2021/全国/新高考全国Ⅱ卷/2021_语文_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/语文/2021/全国/新高考全国Ⅱ卷/2021_语文_新高考全国Ⅱ卷.docx) · [MD](../archive/语文/2021/全国/新高考全国Ⅱ卷/2021_语文_新高考全国Ⅱ卷.md) ⚠ `title_year_2023;watermarked_source`
+- 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/语文/2021/全国/新高考全国Ⅱ卷/2021_语文_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/语文/2021/全国/新高考全国Ⅱ卷/2021_语文_新高考全国Ⅱ卷.docx) · [MD](../archive/语文/2021/全国/新高考全国Ⅱ卷/2021_语文_新高考全国Ⅱ卷.md) ⚠ `replaced_source_gztcc;gztcc_text_source;supplement_partial_source`
 - 北京 · 北京卷 — [PDF](../archive/语文/2021/北京/北京卷/2021_语文_北京卷.pdf) · [DOCX](../archive/语文/2021/北京/北京卷/2021_语文_北京卷.docx) · [MD](../archive/语文/2021/北京/北京卷/2021_语文_北京卷.md) ⚠ `watermarked_source`
 - 天津 · 天津卷 — [PDF](../archive/语文/2021/天津/天津卷/2021_语文_天津卷.pdf) · [DOCX](../archive/语文/2021/天津/天津卷/2021_语文_天津卷.docx) · [MD](../archive/语文/2021/天津/天津卷/2021_语文_天津卷.md) ⚠ `watermarked_source`
-- 浙江 · 浙江卷 — [PDF](../archive/语文/2021/浙江/浙江卷/2021_语文_浙江卷.pdf) · [DOCX](../archive/语文/2021/浙江/浙江卷/2021_语文_浙江卷.docx) · [MD](../archive/语文/2021/浙江/浙江卷/2021_语文_浙江卷.md) ⚠ `title_year_2024;watermarked_source`
+- 浙江 · 浙江卷 — [PDF](../archive/语文/2021/浙江/浙江卷/2021_语文_浙江卷.pdf) · [DOCX](../archive/语文/2021/浙江/浙江卷/2021_语文_浙江卷.docx) · [MD](../archive/语文/2021/浙江/浙江卷/2021_语文_浙江卷.md) ⚠ `replaced_source_gztcc;gztcc_text_source;supplement_partial_source`
 
 ### 2020 年
 
 - 上海 · 上海卷 — [PDF](../archive/语文/2020/上海/上海卷/2020_语文_上海卷.pdf) · [DOCX](../archive/语文/2020/上海/上海卷/2020_语文_上海卷.docx) · [MD](../archive/语文/2020/上海/上海卷/2020_语文_上海卷.md) ⚠ `watermarked_source`
 - 全国 · 上海卷 — [PDF](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.pdf) · [DOCX](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.docx) · [MD](../archive/语文/2020/全国/上海卷/2020_语文_上海卷.md) ⚠ `title_year_2019;watermarked_source`
-- 全国 · 新课标全国Ⅰ卷 — [PDF](../archive/语文/2020/全国/新课标全国Ⅰ卷/2020_语文_新课标全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2020/全国/新课标全国Ⅰ卷/2020_语文_新课标全国Ⅰ卷.docx) · [MD](../archive/语文/2020/全国/新课标全国Ⅰ卷/2020_语文_新课标全国Ⅰ卷.md) ⚠ `watermarked_source`
+- 全国 · 新课标全国Ⅰ卷 — [PDF](../archive/语文/2020/全国/新课标全国Ⅰ卷/2020_语文_新课标全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2020/全国/新课标全国Ⅰ卷/2020_语文_新课标全国Ⅰ卷.docx) · [MD](../archive/语文/2020/全国/新课标全国Ⅰ卷/2020_语文_新课标全国Ⅰ卷.md) ⚠ `watermarked_source;mapped_common_paper`
 - 全国 · 新课标全国Ⅱ卷 — [PDF](../archive/语文/2020/全国/新课标全国Ⅱ卷/2020_语文_新课标全国Ⅱ卷.pdf) · [DOCX](../archive/语文/2020/全国/新课标全国Ⅱ卷/2020_语文_新课标全国Ⅱ卷.docx) · [MD](../archive/语文/2020/全国/新课标全国Ⅱ卷/2020_语文_新课标全国Ⅱ卷.md) ⚠ `watermarked_source`
 - 全国 · 新课标全国Ⅲ卷 — [PDF](../archive/语文/2020/全国/新课标全国Ⅲ卷/2020_语文_新课标全国Ⅲ卷.pdf) · [DOCX](../archive/语文/2020/全国/新课标全国Ⅲ卷/2020_语文_新课标全国Ⅲ卷.docx) · [MD](../archive/语文/2020/全国/新课标全国Ⅲ卷/2020_语文_新课标全国Ⅲ卷.md) ⚠ `watermarked_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/语文/2020/全国/新高考全国Ⅰ卷/2020_语文_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2020/全国/新高考全国Ⅰ卷/2020_语文_新高考全国Ⅰ卷.docx) · [MD](../archive/语文/2020/全国/新高考全国Ⅰ卷/2020_语文_新高考全国Ⅰ卷.md) ⚠ `watermarked_source`
@@ -75,21 +75,19 @@
 - 全国 · 江苏卷 — [PDF](../archive/语文/2020/全国/江苏卷/2020_语文_江苏卷.pdf) · [DOCX](../archive/语文/2020/全国/江苏卷/2020_语文_江苏卷.docx) · [MD](../archive/语文/2020/全国/江苏卷/2020_语文_江苏卷.md) ⚠ `watermarked_source`
 - 北京 · 北京卷 — [PDF](../archive/语文/2020/北京/北京卷/2020_语文_北京卷.pdf) · [DOCX](../archive/语文/2020/北京/北京卷/2020_语文_北京卷.docx) · [MD](../archive/语文/2020/北京/北京卷/2020_语文_北京卷.md) ⚠ `watermarked_source`
 - 天津 · 天津卷 — [PDF](../archive/语文/2020/天津/天津卷/2020_语文_天津卷.pdf) · [DOCX](../archive/语文/2020/天津/天津卷/2020_语文_天津卷.docx) · [MD](../archive/语文/2020/天津/天津卷/2020_语文_天津卷.md) ⚠ `watermarked_source`
-- 安徽 · 江苏卷 — [PDF](../archive/语文/2020/安徽/江苏卷/2020_语文_安徽江苏卷.pdf) · [DOCX](../archive/语文/2020/安徽/江苏卷/2020_语文_安徽江苏卷.docx) · [MD](../archive/语文/2020/安徽/江苏卷/2020_语文_安徽江苏卷.md) ⚠ `title_year_2017;analysis_version;watermarked_source`
 - 江苏 · 江苏卷 — [PDF](../archive/语文/2020/江苏/江苏卷/2020_语文_江苏卷.pdf) · [DOCX](../archive/语文/2020/江苏/江苏卷/2020_语文_江苏卷.docx) · [MD](../archive/语文/2020/江苏/江苏卷/2020_语文_江苏卷.md) ⚠ `watermarked_source`
 - 浙江 · 浙江卷 — [PDF](../archive/语文/2020/浙江/浙江卷/2020_语文_浙江卷.pdf) · [DOCX](../archive/语文/2020/浙江/浙江卷/2020_语文_浙江卷.docx) · [MD](../archive/语文/2020/浙江/浙江卷/2020_语文_浙江卷.md) ⚠ `watermarked_source`
 
 ### 2019 年
 
 - 上海 · 上海卷 — [PDF](../archive/语文/2019/上海/上海卷/2019_语文_上海卷.pdf) · [DOCX](../archive/语文/2019/上海/上海卷/2019_语文_上海卷.docx) · [MD](../archive/语文/2019/上海/上海卷/2019_语文_上海卷.md) ⚠ `watermarked_source`
-- 全国 · 新课标全国Ⅰ卷 — [PDF](../archive/语文/2019/全国/新课标全国Ⅰ卷/2019_语文_新课标全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2019/全国/新课标全国Ⅰ卷/2019_语文_新课标全国Ⅰ卷.docx) · [MD](../archive/语文/2019/全国/新课标全国Ⅰ卷/2019_语文_新课标全国Ⅰ卷.md) ⚠ `watermarked_source`
+- 全国 · 新课标全国Ⅰ卷 — [PDF](../archive/语文/2019/全国/新课标全国Ⅰ卷/2019_语文_新课标全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2019/全国/新课标全国Ⅰ卷/2019_语文_新课标全国Ⅰ卷.docx) · [MD](../archive/语文/2019/全国/新课标全国Ⅰ卷/2019_语文_新课标全国Ⅰ卷.md) ⚠ `watermarked_source;mapped_common_paper`
 - 全国 · 新课标全国Ⅱ卷 — [PDF](../archive/语文/2019/全国/新课标全国Ⅱ卷/2019_语文_新课标全国Ⅱ卷.pdf) · [DOCX](../archive/语文/2019/全国/新课标全国Ⅱ卷/2019_语文_新课标全国Ⅱ卷.docx) · [MD](../archive/语文/2019/全国/新课标全国Ⅱ卷/2019_语文_新课标全国Ⅱ卷.md) ⚠ `watermarked_source`
 - 全国 · 新课标全国Ⅲ卷 — [PDF](../archive/语文/2019/全国/新课标全国Ⅲ卷/2019_语文_新课标全国Ⅲ卷.pdf) · [DOCX](../archive/语文/2019/全国/新课标全国Ⅲ卷/2019_语文_新课标全国Ⅲ卷.docx) · [MD](../archive/语文/2019/全国/新课标全国Ⅲ卷/2019_语文_新课标全国Ⅲ卷.md) ⚠ `watermarked_source`
 - 全国 · 浙江卷 — [PDF](../archive/语文/2019/全国/浙江卷/2019_语文_浙江卷.pdf) · [DOCX](../archive/语文/2019/全国/浙江卷/2019_语文_浙江卷.docx) · [MD](../archive/语文/2019/全国/浙江卷/2019_语文_浙江卷.md) ⚠ `watermarked_source`
 - 北京 · 北京卷 — [PDF](../archive/语文/2019/北京/北京卷/2019_语文_北京卷.pdf) · [DOCX](../archive/语文/2019/北京/北京卷/2019_语文_北京卷.docx) · [MD](../archive/语文/2019/北京/北京卷/2019_语文_北京卷.md) ⚠ `watermarked_source`
 - 天津 · 天津卷 — [PDF](../archive/语文/2019/天津/天津卷/2019_语文_天津卷.pdf) · [DOCX](../archive/语文/2019/天津/天津卷/2019_语文_天津卷.docx) · [MD](../archive/语文/2019/天津/天津卷/2019_语文_天津卷.md) ⚠ `watermarked_source`
 - 江苏 · 江苏卷 — [PDF](../archive/语文/2019/江苏/江苏卷/2019_语文_江苏卷.pdf) · [DOCX](../archive/语文/2019/江苏/江苏卷/2019_语文_江苏卷.docx) · [MD](../archive/语文/2019/江苏/江苏卷/2019_语文_江苏卷.md) ⚠ `watermarked_source`
-- 江西 · 浙江卷 — [PDF](../archive/语文/2019/江西/浙江卷/2019_语文_江西浙江卷.pdf) · [DOCX](../archive/语文/2019/江西/浙江卷/2019_语文_江西浙江卷.docx) · [MD](../archive/语文/2019/江西/浙江卷/2019_语文_江西浙江卷.md) ⚠ `title_year_2016;analysis_version;watermarked_source`
 - 浙江 · 浙江卷 — [PDF](../archive/语文/2019/浙江/浙江卷/2019_语文_浙江卷.pdf) · [DOCX](../archive/语文/2019/浙江/浙江卷/2019_语文_浙江卷.docx) · [MD](../archive/语文/2019/浙江/浙江卷/2019_语文_浙江卷.md) ⚠ `watermarked_source`
 
 ### 2018 年
