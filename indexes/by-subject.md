@@ -2571,7 +2571,7 @@
 - 海南 · 海南理综 — [PDF](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.pdf) · [DOCX](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.docx) · [MD](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.md)
 
 <a id="生物"></a>
-## 生物（353 套）
+## 生物（355 套）
 
 科目说明：[archive/生物/README.md](../archive/生物/README.md)
 
@@ -2620,7 +2620,9 @@
 - 山东 · 山东卷 — [PDF](../archive/生物/2025/山东/山东卷/2025_生物_山东卷.pdf) · [DOCX](../archive/生物/2025/山东/山东卷/2025_生物_山东卷.docx) · [MD](../archive/生物/2025/山东/山东卷/2025_生物_山东卷.md)
 - 山西 · 山西卷 — [PDF](../archive/生物/2025/山西/山西卷/2025_生物_山西卷.pdf) · [DOCX](../archive/生物/2025/山西/山西卷/2025_生物_山西卷.docx) · [MD](../archive/生物/2025/山西/山西卷/2025_生物_山西卷.md)
 - 广东 · 广东卷 — [PDF](../archive/生物/2025/广东/广东卷/2025_生物_广东卷.pdf) · [DOCX](../archive/生物/2025/广东/广东卷/2025_生物_广东卷.docx) · [MD](../archive/生物/2025/广东/广东卷/2025_生物_广东卷.md)
+- 广西 · 广西卷 — [PDF](../archive/生物/2025/广西/广西卷/2025_生物_广西卷.pdf) · [DOCX](../archive/生物/2025/广西/广西卷/2025_生物_广西卷.docx) · [MD](../archive/生物/2025/广西/广西卷/2025_生物_广西卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 江苏 · 江苏卷 — [PDF](../archive/生物/2025/江苏/江苏卷/2025_生物_江苏卷.pdf) · [DOCX](../archive/生物/2025/江苏/江苏卷/2025_生物_江苏卷.docx) · [MD](../archive/生物/2025/江苏/江苏卷/2025_生物_江苏卷.md) ⚠ `watermarked_source`
+- 江西 · 江西卷 — [PDF](../archive/生物/2025/江西/江西卷/2025_生物_江西卷.pdf) · [DOCX](../archive/生物/2025/江西/江西卷/2025_生物_江西卷.docx) · [MD](../archive/生物/2025/江西/江西卷/2025_生物_江西卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 河北 · 河北卷 — [PDF](../archive/生物/2025/河北/河北卷/2025_生物_河北卷.pdf) · [DOCX](../archive/生物/2025/河北/河北卷/2025_生物_河北卷.docx) · [MD](../archive/生物/2025/河北/河北卷/2025_生物_河北卷.md)
 - 河南 · 河南卷 — [PDF](../archive/生物/2025/河南/河南卷/2025_生物_河南卷.pdf) · [DOCX](../archive/生物/2025/河南/河南卷/2025_生物_河南卷.docx) · [MD](../archive/生物/2025/河南/河南卷/2025_生物_河南卷.md)
 - 湖北 · 湖北卷 — [PDF](../archive/生物/2025/湖北/湖北卷/2025_生物_湖北卷.pdf) · [DOCX](../archive/生物/2025/湖北/湖北卷/2025_生物_湖北卷.docx) · [MD](../archive/生物/2025/湖北/湖北卷/2025_生物_湖北卷.md) ⚠ `watermarked_source`
