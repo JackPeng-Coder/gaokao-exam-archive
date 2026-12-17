@@ -7,8 +7,8 @@
 | 年份 | 套数 | 语文 | 数学 | 英语 | 物理 | 化学 | 生物 | 政治 | 历史 | 地理 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [2026](#y2026) | 157 | 3 | 5 | 3 | 24 | 27 | 27 | 19 | 22 | 27 |
-| [2025](#y2025) | 159 | 3 | 5 | 3 | 29 | 25 | 21 | 17 | 29 | 27 |
-| [2024](#y2024) | 165 | 4 | 6 | 6 | 26 | 23 | 23 | 23 | 27 | 27 |
+| [2025](#y2025) | 161 | 3 | 5 | 3 | 29 | 27 | 21 | 17 | 29 | 27 |
+| [2024](#y2024) | 172 | 6 | 6 | 6 | 26 | 25 | 24 | 25 | 27 | 27 |
 | [2023](#y2023) | 147 | 7 | 7 | 9 | 21 | 21 | 20 | 20 | 21 | 21 |
 | [2022](#y2022) | 118 | 8 | 8 | 8 | 16 | 16 | 16 | 14 | 16 | 16 |
 | [2021](#y2021) | 117 | 9 | 7 | 7 | 16 | 16 | 16 | 14 | 16 | 16 |
@@ -259,7 +259,7 @@
 - 黑龙江 · 黑龙江卷 — [PDF](../archive/地理/2026/黑龙江/黑龙江卷/2026_地理_黑龙江卷.pdf) · [DOCX](../archive/地理/2026/黑龙江/黑龙江卷/2026_地理_黑龙江卷.docx) · [MD](../archive/地理/2026/黑龙江/黑龙江卷/2026_地理_黑龙江卷.md)
 
 <a id="y2025"></a>
-## 2025 年（159 套）
+## 2025 年（161 套）
 
 ### 语文（3）
 
@@ -313,7 +313,7 @@
 - 青海 · 山西卷 — [PDF](../archive/物理/2025/青海/山西卷/2025_物理_青海山西卷.pdf) · [DOCX](../archive/物理/2025/青海/山西卷/2025_物理_青海山西卷.docx) · [MD](../archive/物理/2025/青海/山西卷/2025_物理_青海山西卷.md)
 - 黑龙江 · 内蒙古卷 — [PDF](../archive/物理/2025/黑龙江/内蒙古卷/2025_物理_黑龙江内蒙古卷.pdf) · [DOCX](../archive/物理/2025/黑龙江/内蒙古卷/2025_物理_黑龙江内蒙古卷.docx) · [MD](../archive/物理/2025/黑龙江/内蒙古卷/2025_物理_黑龙江内蒙古卷.md)
 
-### 化学（25）
+### 化学（27）
 
 - 上海 · 上海卷 — [PDF](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.pdf) · [DOCX](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.docx) · [MD](../archive/化学/2025/上海/上海卷/2025_化学_上海卷.md) ⚠ `recalled_version;watermarked_source`
 - 云南 · 云南卷 — [PDF](../archive/化学/2025/云南/云南卷/2025_化学_云南卷.pdf) · [DOCX](../archive/化学/2025/云南/云南卷/2025_化学_云南卷.docx) · [MD](../archive/化学/2025/云南/云南卷/2025_化学_云南卷.md)
@@ -322,6 +322,7 @@
 - 北京 · 北京卷 — [PDF](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.pdf) · [DOCX](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.docx) · [MD](../archive/化学/2025/北京/北京卷/2025_化学_北京卷.md) ⚠ `recalled_version`
 - 吉林 · 吉林卷 — [PDF](../archive/化学/2025/吉林/吉林卷/2025_化学_吉林卷.pdf) · [DOCX](../archive/化学/2025/吉林/吉林卷/2025_化学_吉林卷.docx) · [MD](../archive/化学/2025/吉林/吉林卷/2025_化学_吉林卷.md) ⚠ `watermarked_source`
 - 四川 · 四川卷 — [PDF](../archive/化学/2025/四川/四川卷/2025_化学_四川卷.pdf) · [DOCX](../archive/化学/2025/四川/四川卷/2025_化学_四川卷.docx) · [MD](../archive/化学/2025/四川/四川卷/2025_化学_四川卷.md)
+- 天津 · 天津卷 — [PDF](../archive/化学/2025/天津/天津卷/2025_化学_天津卷.pdf) · [DOCX](../archive/化学/2025/天津/天津卷/2025_化学_天津卷.docx) · [MD](../archive/化学/2025/天津/天津卷/2025_化学_天津卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 宁夏 · 山西卷 — [PDF](../archive/化学/2025/宁夏/山西卷/2025_化学_宁夏山西卷.pdf) · [DOCX](../archive/化学/2025/宁夏/山西卷/2025_化学_宁夏山西卷.docx) · [MD](../archive/化学/2025/宁夏/山西卷/2025_化学_宁夏山西卷.md)
 - 安徽 · 安徽卷 — [PDF](../archive/化学/2025/安徽/安徽卷/2025_化学_安徽卷.pdf) · [DOCX](../archive/化学/2025/安徽/安徽卷/2025_化学_安徽卷.docx) · [MD](../archive/化学/2025/安徽/安徽卷/2025_化学_安徽卷.md)
 - 山东 · 山东卷 — [PDF](../archive/化学/2025/山东/山东卷/2025_化学_山东卷.pdf) · [DOCX](../archive/化学/2025/山东/山东卷/2025_化学_山东卷.docx) · [MD](../archive/化学/2025/山东/山东卷/2025_化学_山东卷.md) ⚠ `watermarked_source`
@@ -335,6 +336,7 @@
 - 湖南 · 湖南卷 — [PDF](../archive/化学/2025/湖南/湖南卷/2025_化学_湖南卷.pdf) · [DOCX](../archive/化学/2025/湖南/湖南卷/2025_化学_湖南卷.docx) · [MD](../archive/化学/2025/湖南/湖南卷/2025_化学_湖南卷.md)
 - 甘肃 · 甘肃卷 — [PDF](../archive/化学/2025/甘肃/甘肃卷/2025_化学_甘肃卷.pdf) · [DOCX](../archive/化学/2025/甘肃/甘肃卷/2025_化学_甘肃卷.docx) · [MD](../archive/化学/2025/甘肃/甘肃卷/2025_化学_甘肃卷.md) ⚠ `watermarked_source`
 - 福建 · 福建卷 — [PDF](../archive/化学/2025/福建/福建卷/2025_化学_福建卷.pdf) · [DOCX](../archive/化学/2025/福建/福建卷/2025_化学_福建卷.docx) · [MD](../archive/化学/2025/福建/福建卷/2025_化学_福建卷.md)
+- 贵州 · 贵州卷 — [PDF](../archive/化学/2025/贵州/贵州卷/2025_化学_贵州卷.pdf) · [DOCX](../archive/化学/2025/贵州/贵州卷/2025_化学_贵州卷.docx) · [MD](../archive/化学/2025/贵州/贵州卷/2025_化学_贵州卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 辽宁 · 辽宁卷 — [PDF](../archive/化学/2025/辽宁/辽宁卷/2025_化学_辽宁卷.pdf) · [DOCX](../archive/化学/2025/辽宁/辽宁卷/2025_化学_辽宁卷.docx) · [MD](../archive/化学/2025/辽宁/辽宁卷/2025_化学_辽宁卷.md) ⚠ `watermarked_source`
 - 重庆 · 重庆卷 — [PDF](../archive/化学/2025/重庆/重庆卷/2025_化学_重庆卷.pdf) · [DOCX](../archive/化学/2025/重庆/重庆卷/2025_化学_重庆卷.docx) · [MD](../archive/化学/2025/重庆/重庆卷/2025_化学_重庆卷.md)
 - 陕西 · 山西卷 — [PDF](../archive/化学/2025/陕西/山西卷/2025_化学_陕西山西卷.pdf) · [DOCX](../archive/化学/2025/陕西/山西卷/2025_化学_陕西山西卷.docx) · [MD](../archive/化学/2025/陕西/山西卷/2025_化学_陕西山西卷.md)
@@ -448,14 +450,16 @@
 - 黑龙江 · 内蒙古卷 — [PDF](../archive/地理/2025/黑龙江/内蒙古卷/2025_地理_黑龙江内蒙古卷.pdf) · [DOCX](../archive/地理/2025/黑龙江/内蒙古卷/2025_地理_黑龙江内蒙古卷.docx) · [MD](../archive/地理/2025/黑龙江/内蒙古卷/2025_地理_黑龙江内蒙古卷.md) ⚠ `watermarked_source`
 
 <a id="y2024"></a>
-## 2024 年（165 套）
+## 2024 年（172 套）
 
-### 语文（4）
+### 语文（6）
 
+- 上海 · 上海卷 — [PDF](../archive/语文/2024/上海/上海卷/2024_语文_上海卷.pdf) · [DOCX](../archive/语文/2024/上海/上海卷/2024_语文_上海卷.docx) · [MD](../archive/语文/2024/上海/上海卷/2024_语文_上海卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 全国 · 全国甲卷 — [PDF](../archive/语文/2024/全国/全国甲卷/2024_语文_全国甲卷.pdf) · [DOCX](../archive/语文/2024/全国/全国甲卷/2024_语文_全国甲卷.docx) · [MD](../archive/语文/2024/全国/全国甲卷/2024_语文_全国甲卷.md) ⚠ `watermarked_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/语文/2024/全国/新高考全国Ⅰ卷/2024_语文_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2024/全国/新高考全国Ⅰ卷/2024_语文_新高考全国Ⅰ卷.docx) · [MD](../archive/语文/2024/全国/新高考全国Ⅰ卷/2024_语文_新高考全国Ⅰ卷.md) ⚠ `watermarked_source`
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/语文/2024/全国/新高考全国Ⅱ卷/2024_语文_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/语文/2024/全国/新高考全国Ⅱ卷/2024_语文_新高考全国Ⅱ卷.docx) · [MD](../archive/语文/2024/全国/新高考全国Ⅱ卷/2024_语文_新高考全国Ⅱ卷.md) ⚠ `watermarked_source`
 - 北京 · 北京卷 — [PDF](../archive/语文/2024/北京/北京卷/2024_语文_北京卷.pdf) · [DOCX](../archive/语文/2024/北京/北京卷/2024_语文_北京卷.docx) · [MD](../archive/语文/2024/北京/北京卷/2024_语文_北京卷.md)
+- 天津 · 天津卷 — [PDF](../archive/语文/2024/天津/天津卷/2024_语文_天津卷.pdf) · [DOCX](../archive/语文/2024/天津/天津卷/2024_语文_天津卷.docx) · [MD](../archive/语文/2024/天津/天津卷/2024_语文_天津卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 
 ### 数学（6）
 
@@ -504,7 +508,7 @@
 - 重庆 · 重庆卷 — [PDF](../archive/物理/2024/重庆/重庆卷/2024_物理_重庆卷.pdf) · [DOCX](../archive/物理/2024/重庆/重庆卷/2024_物理_重庆卷.docx) · [MD](../archive/物理/2024/重庆/重庆卷/2024_物理_重庆卷.md) ⚠ `supplement;qingshuo_curated`
 - 黑龙江 · 辽宁卷 — [PDF](../archive/物理/2024/黑龙江/辽宁卷/2024_物理_黑龙江辽宁卷.pdf) · [DOCX](../archive/物理/2024/黑龙江/辽宁卷/2024_物理_黑龙江辽宁卷.docx) · [MD](../archive/物理/2024/黑龙江/辽宁卷/2024_物理_黑龙江辽宁卷.md) ⚠ `watermarked_source`
 
-### 化学（23）
+### 化学（25）
 
 - 上海 · 上海卷 — [PDF](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.pdf) · [DOCX](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.docx) · [MD](../archive/化学/2024/上海/上海卷/2024_化学_上海卷.md) ⚠ `recalled_version;watermarked_source`
 - 全国 · 云南理综 — [PDF](../archive/化学/2024/全国/云南理综/2024_化学_云南理综.pdf) · [DOCX](../archive/化学/2024/全国/云南理综/2024_化学_云南理综.docx) · [MD](../archive/化学/2024/全国/云南理综/2024_化学_云南理综.md) ⚠ `watermarked_source`
@@ -517,10 +521,12 @@
 - 安徽 · 安徽卷 — [PDF](../archive/化学/2024/安徽/安徽卷/2024_化学_安徽卷.pdf) · [DOCX](../archive/化学/2024/安徽/安徽卷/2024_化学_安徽卷.docx) · [MD](../archive/化学/2024/安徽/安徽卷/2024_化学_安徽卷.md) ⚠ `watermarked_source`
 - 山东 · 山东卷 — [PDF](../archive/化学/2024/山东/山东卷/2024_化学_山东卷.pdf) · [DOCX](../archive/化学/2024/山东/山东卷/2024_化学_山东卷.docx) · [MD](../archive/化学/2024/山东/山东卷/2024_化学_山东卷.md) ⚠ `watermarked_source`
 - 广东 · 广东卷 — [PDF](../archive/化学/2024/广东/广东卷/2024_化学_广东卷.pdf) · [DOCX](../archive/化学/2024/广东/广东卷/2024_化学_广东卷.docx) · [MD](../archive/化学/2024/广东/广东卷/2024_化学_广东卷.md) ⚠ `watermarked_source`
+- 广西 · 广西卷 — [PDF](../archive/化学/2024/广西/广西卷/2024_化学_广西卷.pdf) · [DOCX](../archive/化学/2024/广西/广西卷/2024_化学_广西卷.docx) · [MD](../archive/化学/2024/广西/广西卷/2024_化学_广西卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 江苏 · 江苏卷 — [PDF](../archive/化学/2024/江苏/江苏卷/2024_化学_江苏卷.pdf) · [DOCX](../archive/化学/2024/江苏/江苏卷/2024_化学_江苏卷.docx) · [MD](../archive/化学/2024/江苏/江苏卷/2024_化学_江苏卷.md) ⚠ `watermarked_source`
 - 江西 · 江西卷 — [PDF](../archive/化学/2024/江西/江西卷/2024_化学_江西卷.pdf) · [DOCX](../archive/化学/2024/江西/江西卷/2024_化学_江西卷.docx) · [MD](../archive/化学/2024/江西/江西卷/2024_化学_江西卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 河北 · 河北卷 — [PDF](../archive/化学/2024/河北/河北卷/2024_化学_河北卷.pdf) · [DOCX](../archive/化学/2024/河北/河北卷/2024_化学_河北卷.docx) · [MD](../archive/化学/2024/河北/河北卷/2024_化学_河北卷.md) ⚠ `watermarked_source`
 - 浙江 · 浙江卷 — [PDF](../archive/化学/2024/浙江/浙江卷/2024_化学_浙江卷.pdf) · [DOCX](../archive/化学/2024/浙江/浙江卷/2024_化学_浙江卷.docx) · [MD](../archive/化学/2024/浙江/浙江卷/2024_化学_浙江卷.md) ⚠ `watermarked_source`
+- 海南 · 海南卷 — [PDF](../archive/化学/2024/海南/海南卷/2024_化学_海南卷.pdf) · [DOCX](../archive/化学/2024/海南/海南卷/2024_化学_海南卷.docx) · [MD](../archive/化学/2024/海南/海南卷/2024_化学_海南卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 湖北 · 湖北卷 — [PDF](../archive/化学/2024/湖北/湖北卷/2024_化学_湖北卷.pdf) · [DOCX](../archive/化学/2024/湖北/湖北卷/2024_化学_湖北卷.docx) · [MD](../archive/化学/2024/湖北/湖北卷/2024_化学_湖北卷.md) ⚠ `watermarked_source`
 - 湖南 · 湖南卷 — [PDF](../archive/化学/2024/湖南/湖南卷/2024_化学_湖南卷.pdf) · [DOCX](../archive/化学/2024/湖南/湖南卷/2024_化学_湖南卷.docx) · [MD](../archive/化学/2024/湖南/湖南卷/2024_化学_湖南卷.md) ⚠ `watermarked_source`
 - 甘肃 · 甘肃卷 — [PDF](../archive/化学/2024/甘肃/甘肃卷/2024_化学_甘肃卷.pdf) · [DOCX](../archive/化学/2024/甘肃/甘肃卷/2024_化学_甘肃卷.docx) · [MD](../archive/化学/2024/甘肃/甘肃卷/2024_化学_甘肃卷.md) ⚠ `watermarked_source`
@@ -530,7 +536,7 @@
 - 重庆 · 重庆卷 — [PDF](../archive/化学/2024/重庆/重庆卷/2024_化学_重庆卷.pdf) · [DOCX](../archive/化学/2024/重庆/重庆卷/2024_化学_重庆卷.docx) · [MD](../archive/化学/2024/重庆/重庆卷/2024_化学_重庆卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 黑龙江 · 辽宁卷 — [PDF](../archive/化学/2024/黑龙江/辽宁卷/2024_化学_黑龙江辽宁卷.pdf) · [DOCX](../archive/化学/2024/黑龙江/辽宁卷/2024_化学_黑龙江辽宁卷.docx) · [MD](../archive/化学/2024/黑龙江/辽宁卷/2024_化学_黑龙江辽宁卷.md) ⚠ `watermarked_source`
 
-### 生物（23）
+### 生物（24）
 
 - 全国 · 云南理综 — [PDF](../archive/生物/2024/全国/云南理综/2024_生物_云南理综.pdf) · [DOCX](../archive/生物/2024/全国/云南理综/2024_生物_云南理综.docx) · [MD](../archive/生物/2024/全国/云南理综/2024_生物_云南理综.md) ⚠ `watermarked_source`
 - 全国 · 全国甲卷理综 — [PDF](../archive/生物/2024/全国/全国甲卷理综/2024_生物_全国甲卷理综.pdf) · [DOCX](../archive/生物/2024/全国/全国甲卷理综/2024_生物_全国甲卷理综.docx) · [MD](../archive/生物/2024/全国/全国甲卷理综/2024_生物_全国甲卷理综.md) ⚠ `watermarked_source`
@@ -539,6 +545,7 @@
 - 全国 · 河南理综 — [PDF](../archive/生物/2024/全国/河南理综/2024_生物_河南理综.pdf) · [DOCX](../archive/生物/2024/全国/河南理综/2024_生物_河南理综.docx) · [MD](../archive/生物/2024/全国/河南理综/2024_生物_河南理综.md) ⚠ `watermarked_source`
 - 北京 · 北京卷 — [PDF](../archive/生物/2024/北京/北京卷/2024_生物_北京卷.pdf) · [DOCX](../archive/生物/2024/北京/北京卷/2024_生物_北京卷.docx) · [MD](../archive/生物/2024/北京/北京卷/2024_生物_北京卷.md) ⚠ `watermarked_source`
 - 吉林 · 辽宁卷 — [PDF](../archive/生物/2024/吉林/辽宁卷/2024_生物_吉林辽宁卷.pdf) · [DOCX](../archive/生物/2024/吉林/辽宁卷/2024_生物_吉林辽宁卷.docx) · [MD](../archive/生物/2024/吉林/辽宁卷/2024_生物_吉林辽宁卷.md) ⚠ `watermarked_source`
+- 天津 · 天津卷 — [PDF](../archive/生物/2024/天津/天津卷/2024_生物_天津卷.pdf) · [DOCX](../archive/生物/2024/天津/天津卷/2024_生物_天津卷.docx) · [MD](../archive/生物/2024/天津/天津卷/2024_生物_天津卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 安徽 · 安徽卷 — [PDF](../archive/生物/2024/安徽/安徽卷/2024_生物_安徽卷.pdf) · [DOCX](../archive/生物/2024/安徽/安徽卷/2024_生物_安徽卷.docx) · [MD](../archive/生物/2024/安徽/安徽卷/2024_生物_安徽卷.md) ⚠ `watermarked_source`
 - 山东 · 山东卷 — [PDF](../archive/生物/2024/山东/山东卷/2024_生物_山东卷.pdf) · [DOCX](../archive/生物/2024/山东/山东卷/2024_生物_山东卷.docx) · [MD](../archive/生物/2024/山东/山东卷/2024_生物_山东卷.md) ⚠ `watermarked_source`
 - 广东 · 广东卷 — [PDF](../archive/生物/2024/广东/广东卷/2024_生物_广东卷.pdf) · [DOCX](../archive/生物/2024/广东/广东卷/2024_生物_广东卷.docx) · [MD](../archive/生物/2024/广东/广东卷/2024_生物_广东卷.md) ⚠ `watermarked_source`
@@ -556,9 +563,10 @@
 - 重庆 · 重庆卷 — [PDF](../archive/生物/2024/重庆/重庆卷/2024_生物_重庆卷.pdf) · [DOCX](../archive/生物/2024/重庆/重庆卷/2024_生物_重庆卷.docx) · [MD](../archive/生物/2024/重庆/重庆卷/2024_生物_重庆卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 黑龙江 · 辽宁卷 — [PDF](../archive/生物/2024/黑龙江/辽宁卷/2024_生物_黑龙江辽宁卷.pdf) · [DOCX](../archive/生物/2024/黑龙江/辽宁卷/2024_生物_黑龙江辽宁卷.docx) · [MD](../archive/生物/2024/黑龙江/辽宁卷/2024_生物_黑龙江辽宁卷.md) ⚠ `watermarked_source`
 
-### 政治（23）
+### 政治（25）
 
 - 全国 · 云南文综 — [PDF](../archive/政治/2024/全国/云南文综/2024_政治_云南文综.pdf) · [DOCX](../archive/政治/2024/全国/云南文综/2024_政治_云南文综.docx) · [MD](../archive/政治/2024/全国/云南文综/2024_政治_云南文综.md) ⚠ `watermarked_source`
+- 全国 · 全国甲卷文综·政治 — [PDF](../archive/政治/2024/全国/全国甲卷文综·政治/2024_政治_全国甲卷文综·政治.pdf) · [DOCX](../archive/政治/2024/全国/全国甲卷文综·政治/2024_政治_全国甲卷文综·政治.docx) · [MD](../archive/政治/2024/全国/全国甲卷文综·政治/2024_政治_全国甲卷文综·政治.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 全国 · 山西文综 — [PDF](../archive/政治/2024/全国/山西文综/2024_政治_山西文综.pdf) · [DOCX](../archive/政治/2024/全国/山西文综/2024_政治_山西文综.docx) · [MD](../archive/政治/2024/全国/山西文综/2024_政治_山西文综.md) ⚠ `watermarked_source`
 - 全国 · 新疆文综 — [PDF](../archive/政治/2024/全国/新疆文综/2024_政治_新疆文综.pdf) · [DOCX](../archive/政治/2024/全国/新疆文综/2024_政治_新疆文综.docx) · [MD](../archive/政治/2024/全国/新疆文综/2024_政治_新疆文综.md) ⚠ `watermarked_source`
 - 全国 · 河南文综 — [PDF](../archive/政治/2024/全国/河南文综/2024_政治_河南文综.pdf) · [DOCX](../archive/政治/2024/全国/河南文综/2024_政治_河南文综.docx) · [MD](../archive/政治/2024/全国/河南文综/2024_政治_河南文综.md) ⚠ `watermarked_source`
@@ -578,6 +586,7 @@
 - 湖南 · 湖南卷 — [PDF](../archive/政治/2024/湖南/湖南卷/2024_政治_湖南卷.pdf) · [DOCX](../archive/政治/2024/湖南/湖南卷/2024_政治_湖南卷.docx) · [MD](../archive/政治/2024/湖南/湖南卷/2024_政治_湖南卷.md) ⚠ `watermarked_source`
 - 甘肃 · 甘肃卷 — [PDF](../archive/政治/2024/甘肃/甘肃卷/2024_政治_甘肃卷.pdf) · [DOCX](../archive/政治/2024/甘肃/甘肃卷/2024_政治_甘肃卷.docx) · [MD](../archive/政治/2024/甘肃/甘肃卷/2024_政治_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 福建 · 福建卷 — [PDF](../archive/政治/2024/福建/福建卷/2024_政治_福建卷.pdf) · [DOCX](../archive/政治/2024/福建/福建卷/2024_政治_福建卷.docx) · [MD](../archive/政治/2024/福建/福建卷/2024_政治_福建卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
+- 贵州 · 贵州卷 — [PDF](../archive/政治/2024/贵州/贵州卷/2024_政治_贵州卷.pdf) · [DOCX](../archive/政治/2024/贵州/贵州卷/2024_政治_贵州卷.docx) · [MD](../archive/政治/2024/贵州/贵州卷/2024_政治_贵州卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 辽宁 · 辽宁卷 — [PDF](../archive/政治/2024/辽宁/辽宁卷/2024_政治_辽宁卷.pdf) · [DOCX](../archive/政治/2024/辽宁/辽宁卷/2024_政治_辽宁卷.docx) · [MD](../archive/政治/2024/辽宁/辽宁卷/2024_政治_辽宁卷.md) ⚠ `watermarked_source`
 - 重庆 · 重庆卷 — [PDF](../archive/政治/2024/重庆/重庆卷/2024_政治_重庆卷.pdf) · [DOCX](../archive/政治/2024/重庆/重庆卷/2024_政治_重庆卷.docx) · [MD](../archive/政治/2024/重庆/重庆卷/2024_政治_重庆卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 黑龙江 · 辽宁卷 — [PDF](../archive/政治/2024/黑龙江/辽宁卷/2024_政治_黑龙江辽宁卷.pdf) · [DOCX](../archive/政治/2024/黑龙江/辽宁卷/2024_政治_黑龙江辽宁卷.docx) · [MD](../archive/政治/2024/黑龙江/辽宁卷/2024_政治_黑龙江辽宁卷.md) ⚠ `watermarked_source`

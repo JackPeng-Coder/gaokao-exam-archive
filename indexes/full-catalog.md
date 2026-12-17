@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3345** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3354** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3351,3 +3351,12 @@
 | 3343 | 2025 | 政治 | 全国 | 全国文综卷·政治 | 15 | [PDF](../archive/政治/2025/全国/全国文综卷·政治/2025_政治_全国文综卷·政治.pdf) | [DOCX](../archive/政治/2025/全国/全国文综卷·政治/2025_政治_全国文综卷·政治.docx) | [MD](../archive/政治/2025/全国/全国文综卷·政治/2025_政治_全国文综卷·政治.md) | supplement renrendoc_catalog renrendoc_text_source |
 | 3344 | 2025 | 历史 | 全国 | 全国文综卷·历史 | 15 | [PDF](../archive/历史/2025/全国/全国文综卷·历史/2025_历史_全国文综卷·历史.pdf) | [DOCX](../archive/历史/2025/全国/全国文综卷·历史/2025_历史_全国文综卷·历史.docx) | [MD](../archive/历史/2025/全国/全国文综卷·历史/2025_历史_全国文综卷·历史.md) | supplement renrendoc_catalog renrendoc_text_source |
 | 3345 | 2025 | 地理 | 全国 | 全国文综卷·地理 | 10 | [PDF](../archive/地理/2025/全国/全国文综卷·地理/2025_地理_全国文综卷·地理.pdf) | [DOCX](../archive/地理/2025/全国/全国文综卷·地理/2025_地理_全国文综卷·地理.docx) | [MD](../archive/地理/2025/全国/全国文综卷·地理/2025_地理_全国文综卷·地理.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3346 | 2024 | 政治 | 全国 | 全国甲卷文综·政治 | 13 | [PDF](../archive/政治/2024/全国/全国甲卷文综·政治/2024_政治_全国甲卷文综·政治.pdf) | [DOCX](../archive/政治/2024/全国/全国甲卷文综·政治/2024_政治_全国甲卷文综·政治.docx) | [MD](../archive/政治/2024/全国/全国甲卷文综·政治/2024_政治_全国甲卷文综·政治.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3347 | 2024 | 语文 | 天津 | 天津卷 | 23 | [PDF](../archive/语文/2024/天津/天津卷/2024_语文_天津卷.pdf) | [DOCX](../archive/语文/2024/天津/天津卷/2024_语文_天津卷.docx) | [MD](../archive/语文/2024/天津/天津卷/2024_语文_天津卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3348 | 2024 | 语文 | 上海 | 上海卷 | 15 | [PDF](../archive/语文/2024/上海/上海卷/2024_语文_上海卷.pdf) | [DOCX](../archive/语文/2024/上海/上海卷/2024_语文_上海卷.docx) | [MD](../archive/语文/2024/上海/上海卷/2024_语文_上海卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3349 | 2024 | 化学 | 广西 | 广西卷 | 22 | [PDF](../archive/化学/2024/广西/广西卷/2024_化学_广西卷.pdf) | [DOCX](../archive/化学/2024/广西/广西卷/2024_化学_广西卷.docx) | [MD](../archive/化学/2024/广西/广西卷/2024_化学_广西卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3350 | 2024 | 化学 | 海南 | 海南卷 | 14 | [PDF](../archive/化学/2024/海南/海南卷/2024_化学_海南卷.pdf) | [DOCX](../archive/化学/2024/海南/海南卷/2024_化学_海南卷.docx) | [MD](../archive/化学/2024/海南/海南卷/2024_化学_海南卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3351 | 2024 | 生物 | 天津 | 天津卷 | 9 | [PDF](../archive/生物/2024/天津/天津卷/2024_生物_天津卷.pdf) | [DOCX](../archive/生物/2024/天津/天津卷/2024_生物_天津卷.docx) | [MD](../archive/生物/2024/天津/天津卷/2024_生物_天津卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3352 | 2024 | 政治 | 贵州 | 贵州卷 | 8 | [PDF](../archive/政治/2024/贵州/贵州卷/2024_政治_贵州卷.pdf) | [DOCX](../archive/政治/2024/贵州/贵州卷/2024_政治_贵州卷.docx) | [MD](../archive/政治/2024/贵州/贵州卷/2024_政治_贵州卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3353 | 2025 | 化学 | 天津 | 天津卷 | 14 | [PDF](../archive/化学/2025/天津/天津卷/2025_化学_天津卷.pdf) | [DOCX](../archive/化学/2025/天津/天津卷/2025_化学_天津卷.docx) | [MD](../archive/化学/2025/天津/天津卷/2025_化学_天津卷.md) | supplement renrendoc_catalog renrendoc_text_source |
+| 3354 | 2025 | 化学 | 贵州 | 贵州卷 | 10 | [PDF](../archive/化学/2025/贵州/贵州卷/2025_化学_贵州卷.pdf) | [DOCX](../archive/化学/2025/贵州/贵州卷/2025_化学_贵州卷.docx) | [MD](../archive/化学/2025/贵州/贵州卷/2025_化学_贵州卷.md) | supplement renrendoc_catalog renrendoc_text_source |
