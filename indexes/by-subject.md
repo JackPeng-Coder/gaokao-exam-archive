@@ -1140,7 +1140,7 @@
 - 全国 · 全国卷 — [PDF](../archive/数学/1952/全国/全国卷/1952_数学_全国卷.pdf) · [DOCX](../archive/数学/1952/全国/全国卷/1952_数学_全国卷.docx) · [MD](../archive/数学/1952/全国/全国卷/1952_数学_全国卷.md)
 
 <a id="英语"></a>
-## 英语（223 套）
+## 英语（224 套）
 
 科目说明：[archive/英语/README.md](../archive/英语/README.md)
 
@@ -1163,6 +1163,7 @@
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/英语/2024/全国/新高考全国Ⅱ卷/2024_英语_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/英语/2024/全国/新高考全国Ⅱ卷/2024_英语_新高考全国Ⅱ卷.docx) · [MD](../archive/英语/2024/全国/新高考全国Ⅱ卷/2024_英语_新高考全国Ⅱ卷.md) ⚠ `watermarked_source`
 - 全国 · 浙江卷 — [PDF](../archive/英语/2024/全国/浙江卷/2024_英语_浙江卷.pdf) · [DOCX](../archive/英语/2024/全国/浙江卷/2024_英语_浙江卷.docx) · [MD](../archive/英语/2024/全国/浙江卷/2024_英语_浙江卷.md) ⚠ `watermarked_source`
 - 北京 · 北京卷 — [PDF](../archive/英语/2024/北京/北京卷/2024_英语_北京卷.pdf) · [DOCX](../archive/英语/2024/北京/北京卷/2024_英语_北京卷.docx) · [MD](../archive/英语/2024/北京/北京卷/2024_英语_北京卷.md) ⚠ `watermarked_source`
+- 天津 · 天津卷 — [PDF](../archive/英语/2024/天津/天津卷/2024_英语_天津卷.pdf) · [DOCX](../archive/英语/2024/天津/天津卷/2024_英语_天津卷.docx) · [MD](../archive/英语/2024/天津/天津卷/2024_英语_天津卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 浙江 · 浙江卷 — [PDF](../archive/英语/2024/浙江/浙江卷/2024_英语_浙江卷.pdf) · [DOCX](../archive/英语/2024/浙江/浙江卷/2024_英语_浙江卷.docx) · [MD](../archive/英语/2024/浙江/浙江卷/2024_英语_浙江卷.md) ⚠ `watermarked_source`
 
 ### 2023 年
@@ -2570,7 +2571,7 @@
 - 海南 · 海南理综 — [PDF](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.pdf) · [DOCX](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.docx) · [MD](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.md)
 
 <a id="生物"></a>
-## 生物（350 套）
+## 生物（353 套）
 
 科目说明：[archive/生物/README.md](../archive/生物/README.md)
 
@@ -2606,12 +2607,14 @@
 
 ### 2025 年
 
+- 上海 · 上海卷 — [PDF](../archive/生物/2025/上海/上海卷/2025_生物_上海卷.pdf) · [DOCX](../archive/生物/2025/上海/上海卷/2025_生物_上海卷.docx) · [MD](../archive/生物/2025/上海/上海卷/2025_生物_上海卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 云南 · 云南卷 — [PDF](../archive/生物/2025/云南/云南卷/2025_生物_云南卷.pdf) · [DOCX](../archive/生物/2025/云南/云南卷/2025_生物_云南卷.docx) · [MD](../archive/生物/2025/云南/云南卷/2025_生物_云南卷.md)
 - 全国 · 全国理综卷·生物 — [PDF](../archive/生物/2025/全国/全国理综卷·生物/2025_生物_全国理综卷·生物.pdf) · [DOCX](../archive/生物/2025/全国/全国理综卷·生物/2025_生物_全国理综卷·生物.docx) · [MD](../archive/生物/2025/全国/全国理综卷·生物/2025_生物_全国理综卷·生物.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/生物/2025/内蒙古/内蒙古卷/2025_生物_内蒙古卷.pdf) · [DOCX](../archive/生物/2025/内蒙古/内蒙古卷/2025_生物_内蒙古卷.docx) · [MD](../archive/生物/2025/内蒙古/内蒙古卷/2025_生物_内蒙古卷.md)
 - 北京 · 北京卷 — [PDF](../archive/生物/2025/北京/北京卷/2025_生物_北京卷.pdf) · [DOCX](../archive/生物/2025/北京/北京卷/2025_生物_北京卷.docx) · [MD](../archive/生物/2025/北京/北京卷/2025_生物_北京卷.md)
 - 吉林 · 内蒙古卷 — [PDF](../archive/生物/2025/吉林/内蒙古卷/2025_生物_吉林内蒙古卷.pdf) · [DOCX](../archive/生物/2025/吉林/内蒙古卷/2025_生物_吉林内蒙古卷.docx) · [MD](../archive/生物/2025/吉林/内蒙古卷/2025_生物_吉林内蒙古卷.md)
 - 四川 · 四川卷 — [PDF](../archive/生物/2025/四川/四川卷/2025_生物_四川卷.pdf) · [DOCX](../archive/生物/2025/四川/四川卷/2025_生物_四川卷.docx) · [MD](../archive/生物/2025/四川/四川卷/2025_生物_四川卷.md)
+- 天津 · 天津卷 — [PDF](../archive/生物/2025/天津/天津卷/2025_生物_天津卷.pdf) · [DOCX](../archive/生物/2025/天津/天津卷/2025_生物_天津卷.docx) · [MD](../archive/生物/2025/天津/天津卷/2025_生物_天津卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 宁夏 · 山西卷 — [PDF](../archive/生物/2025/宁夏/山西卷/2025_生物_宁夏山西卷.pdf) · [DOCX](../archive/生物/2025/宁夏/山西卷/2025_生物_宁夏山西卷.docx) · [MD](../archive/生物/2025/宁夏/山西卷/2025_生物_宁夏山西卷.md)
 - 安徽 · 安徽卷 — [PDF](../archive/生物/2025/安徽/安徽卷/2025_生物_安徽卷.pdf) · [DOCX](../archive/生物/2025/安徽/安徽卷/2025_生物_安徽卷.docx) · [MD](../archive/生物/2025/安徽/安徽卷/2025_生物_安徽卷.md)
 - 山东 · 山东卷 — [PDF](../archive/生物/2025/山东/山东卷/2025_生物_山东卷.pdf) · [DOCX](../archive/生物/2025/山东/山东卷/2025_生物_山东卷.docx) · [MD](../archive/生物/2025/山东/山东卷/2025_生物_山东卷.md)
@@ -2650,6 +2653,7 @@
 - 湖北 · 湖北卷 — [PDF](../archive/生物/2024/湖北/湖北卷/2024_生物_湖北卷.pdf) · [DOCX](../archive/生物/2024/湖北/湖北卷/2024_生物_湖北卷.docx) · [MD](../archive/生物/2024/湖北/湖北卷/2024_生物_湖北卷.md) ⚠ `watermarked_source`
 - 湖南 · 湖南卷 — [PDF](../archive/生物/2024/湖南/湖南卷/2024_生物_湖南卷.pdf) · [DOCX](../archive/生物/2024/湖南/湖南卷/2024_生物_湖南卷.docx) · [MD](../archive/生物/2024/湖南/湖南卷/2024_生物_湖南卷.md) ⚠ `watermarked_source`
 - 甘肃 · 甘肃卷 — [PDF](../archive/生物/2024/甘肃/甘肃卷/2024_生物_甘肃卷.pdf) · [DOCX](../archive/生物/2024/甘肃/甘肃卷/2024_生物_甘肃卷.docx) · [MD](../archive/生物/2024/甘肃/甘肃卷/2024_生物_甘肃卷.md) ⚠ `watermarked_source`
+- 福建 · 福建卷 — [PDF](../archive/生物/2024/福建/福建卷/2024_生物_福建卷.pdf) · [DOCX](../archive/生物/2024/福建/福建卷/2024_生物_福建卷.docx) · [MD](../archive/生物/2024/福建/福建卷/2024_生物_福建卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 贵州 · 贵州卷 — [PDF](../archive/生物/2024/贵州/贵州卷/2024_生物_贵州卷.pdf) · [DOCX](../archive/生物/2024/贵州/贵州卷/2024_生物_贵州卷.docx) · [MD](../archive/生物/2024/贵州/贵州卷/2024_生物_贵州卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 辽宁 · 辽宁卷 — [PDF](../archive/生物/2024/辽宁/辽宁卷/2024_生物_辽宁卷.pdf) · [DOCX](../archive/生物/2024/辽宁/辽宁卷/2024_生物_辽宁卷.docx) · [MD](../archive/生物/2024/辽宁/辽宁卷/2024_生物_辽宁卷.md) ⚠ `watermarked_source`
 - 重庆 · 重庆卷 — [PDF](../archive/生物/2024/重庆/重庆卷/2024_生物_重庆卷.pdf) · [DOCX](../archive/生物/2024/重庆/重庆卷/2024_生物_重庆卷.docx) · [MD](../archive/生物/2024/重庆/重庆卷/2024_生物_重庆卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
@@ -2982,7 +2986,7 @@
 - 海南 · 海南理综 — [PDF](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.pdf) · [DOCX](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.docx) · [MD](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.md)
 
 <a id="政治"></a>
-## 政治（289 套）
+## 政治（292 套）
 
 科目说明：[archive/政治/README.md](../archive/政治/README.md)
 
@@ -3010,6 +3014,7 @@
 
 ### 2025 年
 
+- 上海 · 上海卷 — [PDF](../archive/政治/2025/上海/上海卷/2025_政治_上海卷.pdf) · [DOCX](../archive/政治/2025/上海/上海卷/2025_政治_上海卷.docx) · [MD](../archive/政治/2025/上海/上海卷/2025_政治_上海卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 云南 · 云南卷 — [PDF](../archive/政治/2025/云南/云南卷/2025_政治_云南卷.pdf) · [DOCX](../archive/政治/2025/云南/云南卷/2025_政治_云南卷.docx) · [MD](../archive/政治/2025/云南/云南卷/2025_政治_云南卷.md)
 - 全国 · 全国文综卷·政治 — [PDF](../archive/政治/2025/全国/全国文综卷·政治/2025_政治_全国文综卷·政治.pdf) · [DOCX](../archive/政治/2025/全国/全国文综卷·政治/2025_政治_全国文综卷·政治.docx) · [MD](../archive/政治/2025/全国/全国文综卷·政治/2025_政治_全国文综卷·政治.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/政治/2025/内蒙古/内蒙古卷/2025_政治_内蒙古卷.pdf) · [DOCX](../archive/政治/2025/内蒙古/内蒙古卷/2025_政治_内蒙古卷.docx) · [MD](../archive/政治/2025/内蒙古/内蒙古卷/2025_政治_内蒙古卷.md) ⚠ `watermarked_source`
@@ -3021,6 +3026,8 @@
 - 江苏 · 江苏卷 — [PDF](../archive/政治/2025/江苏/江苏卷/2025_政治_江苏卷.pdf) · [DOCX](../archive/政治/2025/江苏/江苏卷/2025_政治_江苏卷.docx) · [MD](../archive/政治/2025/江苏/江苏卷/2025_政治_江苏卷.md) ⚠ `watermarked_source`
 - 河北 · 河北卷 — [PDF](../archive/政治/2025/河北/河北卷/2025_政治_河北卷.pdf) · [DOCX](../archive/政治/2025/河北/河北卷/2025_政治_河北卷.docx) · [MD](../archive/政治/2025/河北/河北卷/2025_政治_河北卷.md)
 - 河南 · 河南卷 — [PDF](../archive/政治/2025/河南/河南卷/2025_政治_河南卷.pdf) · [DOCX](../archive/政治/2025/河南/河南卷/2025_政治_河南卷.docx) · [MD](../archive/政治/2025/河南/河南卷/2025_政治_河南卷.md)
+- 浙江 · 浙江卷 — [PDF](../archive/政治/2025/浙江/浙江卷/2025_政治_浙江卷.pdf) · [DOCX](../archive/政治/2025/浙江/浙江卷/2025_政治_浙江卷.docx) · [MD](../archive/政治/2025/浙江/浙江卷/2025_政治_浙江卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
+- 海南 · 海南卷 — [PDF](../archive/政治/2025/海南/海南卷/2025_政治_海南卷.pdf) · [DOCX](../archive/政治/2025/海南/海南卷/2025_政治_海南卷.docx) · [MD](../archive/政治/2025/海南/海南卷/2025_政治_海南卷.md) ⚠ `supplement;renrendoc_catalog;renrendoc_text_source`
 - 湖北 · 湖北卷 — [PDF](../archive/政治/2025/湖北/湖北卷/2025_政治_湖北卷.pdf) · [DOCX](../archive/政治/2025/湖北/湖北卷/2025_政治_湖北卷.docx) · [MD](../archive/政治/2025/湖北/湖北卷/2025_政治_湖北卷.md)
 - 湖南 · 湖南卷 — [PDF](../archive/政治/2025/湖南/湖南卷/2025_政治_湖南卷.pdf) · [DOCX](../archive/政治/2025/湖南/湖南卷/2025_政治_湖南卷.docx) · [MD](../archive/政治/2025/湖南/湖南卷/2025_政治_湖南卷.md)
 - 甘肃 · 甘肃卷 — [PDF](../archive/政治/2025/甘肃/甘肃卷/2025_政治_甘肃卷.pdf) · [DOCX](../archive/政治/2025/甘肃/甘肃卷/2025_政治_甘肃卷.docx) · [MD](../archive/政治/2025/甘肃/甘肃卷/2025_政治_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
