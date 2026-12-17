@@ -1,14 +1,14 @@
 # 覆盖范围与缺口报告
 
-生成时间：2026-12-17。数据口径：本仓库实收独立试卷 3294 套（全部具备纯文字版 PDF/DOCX/MD）；2008–2026 覆盖矩阵来自 biabwish/gaokao-papers-index。
+生成时间：2026-12-17。数据口径：本仓库实收独立试卷 3323 套（全部具备纯文字版 PDF/DOCX/MD）；2008–2026 覆盖矩阵来自 biabwish/gaokao-papers-index。
 
 ## 1. 总览
 
 | 范围 | 科目 | 覆盖情况 | 实收独立试卷 |
 | --- | --- | --- | ---: |
 | 1952–2007 | 数学、物理、地理（2006–2007 补充） | 1952–1965 全国卷及 1958 分省卷、1977 恢复高考各省卷、1980s–2007 全国/分省卷、2000–2007 春季高考等；1966–1976 停招；2006–2007 四川/重庆文综地理 4 套 | 512 |
-| 2008–2026 | 语文、数学、英语、物理、化学、生物、政治、历史、地理 | 覆盖矩阵 5301 格：已覆盖 5054（95.34%，其中补充 107 格、共用卷映射 10 格）、仅解析 0、缺失/占位 247（4.66%） | 2782 |
-| **合计** | 九科（历史含数理 + 2006–2007 地理） | 1952–2026（不含停招期） | **3294** |
+| 2008–2026 | 语文、数学、英语、物理、化学、生物、政治、历史、地理 | 覆盖矩阵 5301 格：已覆盖 5089（96.00%，其中补充 142 格、共用卷映射 10 格）、仅解析 0、缺失/占位 212（4.00%） | 2811 |
+| **合计** | 九科（历史含数理 + 2006–2007 地理） | 1952–2026（不含停招期） | **3323** |
 
 > 说明：覆盖矩阵的「格」是「年份 × 科目 × 省级地区」；通用全国卷只保存一份但映射到多个省份格，因此「已覆盖格数」远大于独立试卷数。缺失格不代表该考试不存在，而是本仓库/上游尚未收录到可用的完整原卷。
 
@@ -33,8 +33,8 @@
 | 2022 | 279 | 277 | 0 | 2 | 0.72% | 118 |
 | 2023 | 279 | 277 | 0 | 2 | 0.72% | 147 |
 | 2024 | 279 | 244 | 0 | 35 | 12.54% | 148 |
-| 2025 | 279 | 248 | 0 | 31 | 11.11% | 151 |
-| 2026 | 279 | 225 | 0 | 54 | 19.35% | 131 |
+| 2025 | 279 | 254 | 0 | 25 | 8.96% | 154 |
+| 2026 | 279 | 254 | 0 | 25 | 8.96% | 157 |
 
 ## 3. 2008–2026 年：年份 × 科目（已覆盖格数 / 应覆盖格数）
 
@@ -57,20 +57,20 @@
 | 2022 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 29/31 | 31/31 | 31/31 | 277/279 |
 | 2023 | 31/31 | 31/31 | 31/31 | 31/31 | 31/31 | 30/31 | 30/31 | 31/31 | 31/31 | 277/279 |
 | 2024 | 29/31 | 31/31 | 29/31 | 31/31 | 24/31 | 23/31 | 15/31 | 31/31 | 31/31 | 244/279 |
-| 2025 | 31/31 | 31/31 | 29/31 | 31/31 | 25/31 | 22/31 | 21/31 | 29/31 | 29/31 | 248/279 |
-| 2026 | 28/31 | 31/31 | 28/31 | 29/31 | 18/31 | 20/31 | 17/31 | 27/31 | 27/31 | 225/279 |
+| 2025 | 31/31 | 31/31 | 29/31 | 31/31 | 25/31 | 23/31 | 26/31 | 29/31 | 29/31 | 254/279 |
+| 2026 | 29/31 | 31/31 | 29/31 | 29/31 | 28/31 | 27/31 | 27/31 | 27/31 | 27/31 | 254/279 |
 
 ## 4. 2008–2026 年：按科目
 
 | 科目 | 覆盖格 | 缺失/占位格 | 缺失率 | 独立试卷数 |
 | --- | ---: | ---: | ---: | ---: |
-| 语文 | 560 | 29 | 4.92% | 221 |
+| 语文 | 561 | 28 | 4.75% | 222 |
 | 数学 | 589 | 0 | 0.00% | 303 |
-| 英语 | 557 | 32 | 5.43% | 222 |
+| 英语 | 558 | 31 | 5.26% | 223 |
 | 物理 | 587 | 2 | 0.34% | 371 |
-| 化学 | 549 | 40 | 6.79% | 339 |
-| 生物 | 546 | 43 | 7.30% | 335 |
-| 政治 | 526 | 63 | 10.70% | 269 |
+| 化学 | 559 | 30 | 5.09% | 349 |
+| 生物 | 554 | 35 | 5.94% | 343 |
+| 政治 | 541 | 48 | 8.15% | 278 |
 | 历史 | 568 | 21 | 3.57% | 357 |
 | 地理 | 572 | 17 | 2.89% | 365 |
 
@@ -125,16 +125,16 @@
 | 2024 | 政治 | 16 | missing | 天津、河北、内蒙古、上海、江苏、福建、江西、广西、海南、重庆、四川、贵州、陕西、甘肃、青海、宁夏 |
 | 2025 | 英语 | 2 | missing | 天津、上海 |
 | 2025 | 化学 | 6 | missing | 天津、广西、海南、贵州、西藏、新疆 |
-| 2025 | 生物 | 9 | missing | 天津、上海、江西、广西、海南、贵州、西藏、甘肃、新疆 |
-| 2025 | 政治 | 10 | missing | 山西、上海、浙江、海南、西藏、陕西、甘肃、青海、宁夏、新疆 |
+| 2025 | 生物 | 8 | missing | 天津、上海、江西、广西、海南、贵州、西藏、新疆 |
+| 2025 | 政治 | 5 | missing | 上海、浙江、海南、西藏、新疆 |
 | 2025 | 历史 | 2 | missing | 西藏、新疆 |
 | 2025 | 地理 | 2 | missing | 西藏、新疆 |
-| 2026 | 语文 | 3 | missing | 北京、天津、上海 |
-| 2026 | 英语 | 3 | missing | 北京、天津、上海 |
+| 2026 | 语文 | 2 | missing | 北京、上海 |
+| 2026 | 英语 | 2 | missing | 北京、上海 |
 | 2026 | 物理 | 2 | placeholder | 广西、海南 |
-| 2026 | 化学 | 13 | missing/placeholder | 北京、天津、上海、安徽、江西、山东、湖北、广西、海南、重庆、西藏、甘肃、新疆 |
-| 2026 | 生物 | 11 | missing/placeholder | 北京、天津、上海、江苏、浙江、广西、海南、重庆、西藏、甘肃、新疆 |
-| 2026 | 政治 | 14 | missing/placeholder | 天津、内蒙古、辽宁、吉林、黑龙江、上海、江苏、浙江、安徽、江西、贵州、西藏、甘肃、新疆 |
+| 2026 | 化学 | 3 | missing/placeholder | 安徽、西藏、新疆 |
+| 2026 | 生物 | 4 | missing/placeholder | 上海、海南、西藏、新疆 |
+| 2026 | 政治 | 4 | missing/placeholder | 江西、贵州、西藏、新疆 |
 | 2026 | 历史 | 4 | missing/placeholder | 上海、安徽、西藏、新疆 |
 | 2026 | 地理 | 4 | missing/placeholder | 安徽、贵州、西藏、新疆 |
 
@@ -190,12 +190,13 @@
 
 ## 7. 本轮补全明细（补充试卷 + 共用卷映射）
 
-本轮共补入 **124** 套试卷，填补 2008–2026 覆盖缺口 **107 格**；另将 2008 安徽/福建 综合科（全国Ⅰ卷共用）映射到已有全国Ⅰ卷文本，填补 **10 格**（见 [`catalog/common_mappings.csv`](../catalog/common_mappings.csv)）。合计填补 **117 格**，覆盖率 93.13% → 95.34%；并补充 2006–2007 地理 4 套。逐卷清单见 [`catalog/supplements.csv`](../catalog/supplements.csv)。
+本轮共补入 **153** 套试卷，填补 2008–2026 覆盖缺口 **142 格**；另将 2008 安徽/福建 综合科（全国Ⅰ卷共用）映射到已有全国Ⅰ卷文本，填补 **10 格**（见 [`catalog/common_mappings.csv`](../catalog/common_mappings.csv)）。合计填补 **152 格**，覆盖率 93.13% → 96.00%；并补充 2006–2007 地理 4 套。逐卷清单见 [`catalog/supplements.csv`](../catalog/supplements.csv)。
 
 | 来源 | 新增套数 | 填补缺口格 | 科目分布（格） |
 | --- | ---: | ---: | --- |
 | `supplement-qingshuo` | 44 | 27 | 数学 18、物理 9 |
 | `supplement-muque-geography` | 36 | 31 | 地理 31 |
+| `supplement-gaokzx` | 29 | 35 | 政治 15、化学 10、生物 8、语文 1、英语 1 |
 | `supplement-jillax-history` | 28 | 28 | 历史 28 |
 | `supplement-deekur-physics` | 16 | 21 | 物理 21 |
 
@@ -285,6 +286,9 @@
 | 3264 | 2025 | 物理 | 全国 | 全国理综卷·物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2025/全国/全国理综卷·物理/2025_物理_全国理综卷·物理.pdf) |
 | 3243 | 2025 | 物理 | 天津 | 天津卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2025/天津/天津卷/2025_物理_天津卷.pdf) |
 | 3244 | 2025 | 物理 | 贵州 | 贵州卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2025/贵州/贵州卷/2025_物理_贵州卷.pdf) |
+| 3323 | 2025 | 生物 | 甘肃 | 甘肃卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/生物/2025/甘肃/甘肃卷/2025_生物_甘肃卷.pdf) |
+| 3322 | 2025 | 政治 | 甘肃 | 甘肃卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/政治/2025/甘肃/甘肃卷/2025_政治_甘肃卷.pdf) |
+| 3321 | 2025 | 政治 | 陕晋宁青 | 陕晋宁青卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/政治/2025/陕晋宁青/陕晋宁青卷/2025_政治_陕晋宁青卷.pdf) |
 | 3275 | 2025 | 历史 | 上海 | 上海卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2025/上海/上海卷/2025_历史_上海卷.pdf) |
 | 3274 | 2025 | 历史 | 天津 | 天津卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2025/天津/天津卷/2025_历史_天津卷.pdf) |
 | 3279 | 2025 | 历史 | 广西 | 广西卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2025/广西/广西卷/2025_历史_广西卷.pdf) |
@@ -299,14 +303,40 @@
 | 3188 | 2025 | 地理 | 海南 | 海南卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2025/海南/海南卷/2025_地理_海南卷.pdf) |
 | 3189 | 2025 | 地理 | 甘肃 | 甘肃卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2025/甘肃/甘肃卷/2025_地理_甘肃卷.pdf) |
 | 3190 | 2025 | 地理 | 福建 | 福建卷 | muque-geography | supplement;muque_verified_full | [PDF](../archive/地理/2025/福建/福建卷/2025_地理_福建卷.pdf) |
+| 3295 | 2026 | 语文 | 天津 | 天津卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/语文/2026/天津/天津卷/2026_语文_天津卷.pdf) |
 | 3246 | 2026 | 数学 | 上海 | 上海卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2026/上海/上海卷/2026_数学_上海卷.pdf) |
 | 3245 | 2026 | 数学 | 北京 | 北京卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/数学/2026/北京/北京卷/2026_数学_北京卷.pdf) |
+| 3296 | 2026 | 英语 | 天津 | 天津卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/英语/2026/天津/天津卷/2026_英语_天津卷.pdf) |
 | 3248 | 2026 | 物理 | 上海 | 上海卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2026/上海/上海卷/2026_物理_上海卷.pdf) |
 | 3265 | 2026 | 物理 | 全国 | 全国理综卷·物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2026/全国/全国理综卷·物理/2026_物理_全国理综卷·物理.pdf) |
 | 3247 | 2026 | 物理 | 北京 | 北京卷 | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2026/北京/北京卷/2026_物理_北京卷.pdf) |
 | 3249 | 2026 | 物理 | 浙江 | 浙江卷（1月） | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2026/浙江/浙江卷（1月）/2026_物理_浙江卷1月.pdf) |
 | 3250 | 2026 | 物理 | 浙江 | 浙江卷（6月） | qingshuo | supplement;qingshuo_curated | [PDF](../archive/物理/2026/浙江/浙江卷（6月）/2026_物理_浙江卷6月.pdf) |
 | 3266 | 2026 | 物理 | 重庆 | 重庆卷·物理 | deekur-physics | supplement;deekur_physics_textlayer | [PDF](../archive/物理/2026/重庆/重庆卷·物理/2026_物理_重庆卷·物理.pdf) |
+| 3299 | 2026 | 化学 | 上海 | 上海卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/上海/上海卷/2026_化学_上海卷.pdf) |
+| 3297 | 2026 | 化学 | 北京 | 北京卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/北京/北京卷/2026_化学_北京卷.pdf) |
+| 3298 | 2026 | 化学 | 天津 | 天津卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/天津/天津卷/2026_化学_天津卷.pdf) |
+| 3300 | 2026 | 化学 | 山东 | 山东卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/山东/山东卷/2026_化学_山东卷.pdf) |
+| 3303 | 2026 | 化学 | 广西 | 广西卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/广西/广西卷/2026_化学_广西卷.pdf) |
+| 3302 | 2026 | 化学 | 江西 | 江西卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/江西/江西卷/2026_化学_江西卷.pdf) |
+| 3304 | 2026 | 化学 | 海南 | 海南卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/海南/海南卷/2026_化学_海南卷.pdf) |
+| 3301 | 2026 | 化学 | 湖北 | 湖北卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/湖北/湖北卷/2026_化学_湖北卷.pdf) |
+| 3306 | 2026 | 化学 | 甘肃 | 甘肃卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/甘肃/甘肃卷/2026_化学_甘肃卷.pdf) |
+| 3305 | 2026 | 化学 | 重庆 | 重庆卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/化学/2026/重庆/重庆卷/2026_化学_重庆卷.pdf) |
+| 3307 | 2026 | 生物 | 北京 | 北京卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.pdf) |
+| 3308 | 2026 | 生物 | 天津 | 天津卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/生物/2026/天津/天津卷/2026_生物_天津卷.pdf) |
+| 3311 | 2026 | 生物 | 广西 | 广西卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/生物/2026/广西/广西卷/2026_生物_广西卷.pdf) |
+| 3309 | 2026 | 生物 | 江苏 | 江苏卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/生物/2026/江苏/江苏卷/2026_生物_江苏卷.pdf) |
+| 3310 | 2026 | 生物 | 浙江 | 浙江卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/生物/2026/浙江/浙江卷/2026_生物_浙江卷.pdf) |
+| 3313 | 2026 | 生物 | 甘肃 | 甘肃卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/生物/2026/甘肃/甘肃卷/2026_生物_甘肃卷.pdf) |
+| 3312 | 2026 | 生物 | 重庆 | 重庆卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/生物/2026/重庆/重庆卷/2026_生物_重庆卷.pdf) |
+| 3315 | 2026 | 政治 | 上海 | 上海卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/政治/2026/上海/上海卷/2026_政治_上海卷.pdf) |
+| 3314 | 2026 | 政治 | 天津 | 天津卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/政治/2026/天津/天津卷/2026_政治_天津卷.pdf) |
+| 3318 | 2026 | 政治 | 安徽 | 安徽卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/政治/2026/安徽/安徽卷/2026_政治_安徽卷.pdf) |
+| 3316 | 2026 | 政治 | 江苏 | 江苏卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/政治/2026/江苏/江苏卷/2026_政治_江苏卷.pdf) |
+| 3317 | 2026 | 政治 | 浙江 | 浙江卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.pdf) |
+| 3319 | 2026 | 政治 | 甘肃 | 甘肃卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/政治/2026/甘肃/甘肃卷/2026_政治_甘肃卷.pdf) |
+| 3320 | 2026 | 政治 | 黑吉辽蒙 | 黑吉辽蒙卷 | gaokzx | supplement;gaokzx_catalog;gaokzx_image_ocr_source | [PDF](../archive/政治/2026/黑吉辽蒙/黑吉辽蒙卷/2026_政治_黑吉辽蒙卷.pdf) |
 | 3280 | 2026 | 历史 | 北京 | 北京卷 | jillax-history | supplement;jillax_catalog;jillax_image_ocr_source | [PDF](../archive/历史/2026/北京/北京卷/2026_历史_北京卷.pdf) |
 | 3281 | 2026 | 历史 | 天津 | 天津卷 | jillax-history | supplement;jillax_catalog | [PDF](../archive/历史/2026/天津/天津卷/2026_历史_天津卷.pdf) |
 | 3283 | 2026 | 历史 | 江西 | 江西卷 | jillax-history | supplement;jillax_catalog;supplement_partial_source | [PDF](../archive/历史/2026/江西/江西卷/2026_历史_江西卷.pdf) |
@@ -330,7 +360,7 @@
 
 ## 8. 尚未纳入 / 下一步补全
 
-- **2008–2026 剩余缺失/占位格（247 格）**：按科目 语文 29、英语 32、物理 2、化学 40、生物 43、政治 63、历史 21、地理 17。优先补全 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
+- **2008–2026 剩余缺失/占位格（212 格）**：按科目 语文 28、英语 31、物理 2、化学 30、生物 35、政治 48、历史 21、地理 17。优先补全 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
 - **1952–2007 年其他科目**：语文、英语、化学、生物、政治、历史等早期全国/分省卷尚未系统纳入；地理仅补充 2006–2007 四川/重庆文综地理部分。可参考 [SOURCES.md](../SOURCES.md) 第 4 节列出的开源项目继续补全。
 - **答案与评分细则**：当前目录以完整试卷文本为主，未系统收录参考答案、评分细则和听力音频（英语听力音频未纳入本仓库）。
 - **质量复核**：详见 [QUALITY.md](QUALITY.md)；`title_year_*`、`analysis_version`、`recalled_version`、`source_uncertain` 等标记的试卷建议优先用其他公开来源替换。补充来源中的 partial/未核验与图版 OCR 试卷也建议按 `source_url` 复核。

@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17 11:59:27",
- "total_papers": 3294,
+ "generated_at": "2026-12-17 12:21:38",
+ "total_papers": 3323,
  "years": [
   1952,
   2026
  ],
- "total_pages": 24283,
+ "total_pages": 24624,
  "by_year": {
   "1952": 2,
   "1953": 2,
@@ -69,42 +69,42 @@
   "2022": 118,
   "2023": 147,
   "2024": 148,
-  "2025": 151,
-  "2026": 131
+  "2025": 154,
+  "2026": 157
  },
  "by_subject": {
-  "语文": 221,
+  "语文": 222,
   "数学": 654,
-  "英语": 222,
+  "英语": 223,
   "物理": 528,
-  "化学": 339,
-  "生物": 335,
-  "政治": 269,
+  "化学": 349,
+  "生物": 343,
+  "政治": 278,
   "历史": 357,
   "地理": 369
  },
  "by_area": {
   "全国": 1148,
-  "上海": 224,
-  "北京": 191,
-  "江苏": 175,
-  "天津": 169,
-  "浙江": 168,
+  "上海": 226,
+  "北京": 193,
+  "江苏": 177,
+  "天津": 174,
+  "浙江": 170,
   "广东": 137,
-  "山东": 127,
-  "海南": 106,
+  "山东": 128,
+  "海南": 107,
   "四川": 96,
-  "重庆": 90,
+  "重庆": 92,
   "福建": 83,
-  "安徽": 71,
+  "安徽": 72,
   "湖南": 71,
-  "湖北": 66,
+  "湖北": 67,
   "辽宁": 56,
   "河北": 38,
+  "江西": 33,
   "陕西": 33,
-  "江西": 32,
-  "广西": 28,
-  "甘肃": 22,
+  "广西": 30,
+  "甘肃": 27,
   "青海": 22,
   "贵州": 19,
   "黑龙江": 19,
@@ -117,7 +117,9 @@
   "三南": 5,
   "西藏": 5,
   "新疆": 3,
-  "华东": 1
+  "华东": 1,
+  "陕晋宁青": 1,
+  "黑吉辽蒙": 1
  },
  "by_source_group": {
   "deekur-1952-2007": 508,
@@ -125,7 +127,8 @@
   "supplement-muque-geography": 36,
   "supplement-qingshuo": 44,
   "supplement-deekur-physics": 16,
-  "supplement-jillax-history": 28
+  "supplement-jillax-history": 28,
+  "supplement-gaokzx": 29
  },
  "by_subject_year": {
   "语文": {
@@ -192,7 +195,7 @@
    "2023": 7,
    "2024": 4,
    "2025": 3,
-   "2026": 2
+   "2026": 3
   },
   "数学": {
    "1952": 1,
@@ -324,7 +327,7 @@
    "2023": 9,
    "2024": 6,
    "2025": 3,
-   "2026": 2
+   "2026": 3
   },
   "物理": {
    "1952": 1,
@@ -456,7 +459,7 @@
    "2023": 21,
    "2024": 19,
    "2025": 24,
-   "2026": 17
+   "2026": 27
   },
   "生物": {
    "1952": 0,
@@ -521,8 +524,8 @@
    "2022": 16,
    "2023": 20,
    "2024": 18,
-   "2025": 19,
-   "2026": 20
+   "2025": 20,
+   "2026": 27
   },
   "政治": {
    "1952": 0,
@@ -587,8 +590,8 @@
    "2022": 14,
    "2023": 20,
    "2024": 15,
-   "2025": 14,
-   "2026": 12
+   "2025": 16,
+   "2026": 19
   },
   "历史": {
    "1952": 0,
@@ -736,7 +739,7 @@
   "recalled_version": 14,
   "replaced_source_qingshuo": 2,
   "source_verified_clean": 2,
-  "supplement": 124,
+  "supplement": 153,
   "supplement_partial_or_unverified_source": 9,
   "muque_verified_full": 23,
   "pre2008_geo_partial_source": 4,
@@ -744,27 +747,29 @@
   "deekur_physics_textlayer": 16,
   "jillax_catalog": 28,
   "supplement_partial_source": 2,
-  "jillax_image_ocr_source": 11
+  "jillax_image_ocr_source": 11,
+  "gaokzx_catalog": 29,
+  "gaokzx_image_ocr_source": 29
  },
  "missing_hist": [],
- "upstream_missing_cells": 247,
- "upstream_coverage_cells": 5054,
+ "upstream_missing_cells": 212,
+ "upstream_coverage_cells": 5089,
  "upstream_total_cells": 5301,
  "build": {
-  "ok": 3294,
+  "ok": 3323,
   "fail": 0,
   "pending": 0,
   "pdf_mode": {
-   "text_rewrite": 3294
+   "text_rewrite": 3323
   },
   "docx_mode": {
-   "text_rewrite": 3294
+   "text_rewrite": 3323
   },
   "md_ocr": {
    "pymupdf": 319,
    "pymupdf+rapidocr": 182,
    "pymupdf-textlayer": 72,
-   "rapidocr": 276,
+   "rapidocr": 305,
    "pypdf": 2389,
    "latex-markdown": 2,
    "structured-json-latex": 4,
@@ -772,31 +777,36 @@
    "html-text": 13,
    "docx-text": 1
   },
-  "text_pdf_pages": 14785,
-  "total_pdf_chars": 20107113,
+  "text_pdf_pages": 15014,
+  "total_pdf_chars": 20395901,
   "total_pdf_images": 0,
-  "total_pdf_bytes": 627990393,
-  "total_docx_bytes": 148551901,
-  "total_md_bytes": 42727323,
-  "total_bytes": 819269617,
-  "total_pages_actual": 24283
+  "total_pdf_bytes": 635197985,
+  "total_docx_bytes": 149999109,
+  "total_md_bytes": 43392205,
+  "total_bytes": 828589299,
+  "total_pages_actual": 24624
  },
- "total_pages_manifest": 24283,
- "text_pdf_pages": 14785,
- "total_pdf_chars": 20107113,
+ "total_pages_manifest": 24624,
+ "text_pdf_pages": 15014,
+ "total_pdf_chars": 20395901,
  "total_pdf_images": 0,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4937,
  "original_missing_cells": 363,
- "supplement_papers": 124,
- "supplement_filled_cells": 107,
- "coverage_gain_pct": 2.21,
+ "supplement_papers": 153,
+ "supplement_filled_cells": 142,
+ "coverage_gain_pct": 2.87,
  "supplement_by_subject": {
   "地理": 31,
   "数学": 18,
   "物理": 30,
-  "历史": 28
+  "历史": 28,
+  "语文": 1,
+  "英语": 1,
+  "化学": 10,
+  "生物": 8,
+  "政治": 15
  },
  "supplement_by_year": {
   "2008": 10,
@@ -809,14 +819,15 @@
   "2022": 3,
   "2023": 2,
   "2024": 18,
-  "2025": 18,
-  "2026": 27
+  "2025": 24,
+  "2026": 56
  },
  "supplement_by_source": {
   "supplement-muque-geography": 36,
   "supplement-qingshuo": 44,
   "supplement-deekur-physics": 16,
-  "supplement-jillax-history": 28
+  "supplement-jillax-history": 28,
+  "supplement-gaokzx": 29
  },
  "pre2008_geo": [
   [
@@ -843,5 +854,7 @@
   "政治": 2,
   "历史": 2,
   "地理": 2
- }
+ },
+ "gaokzx_papers": 29,
+ "gaokzx_cells": 35
 }

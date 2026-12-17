@@ -316,11 +316,11 @@ def main():
              f"| `region_unknown` | 历史文件名标注「不明」（如 1958 数学一套地区不明） | {flag_count.get('region_unknown', 0)} |",
              f"| `choice_section_note` | 历史文件名含选做/文理选做说明 | {flag_count.get('choice_section_note', 0)} |", '',
              f"**本轮补充试卷标记**（共 {stats.get('supplement_papers', 0)} 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：" +
-             '；'.join(f"`{k}` {flag_count.get(k, 0)} 套" for k in ['supplement', 'qingshuo_curated', 'muque_verified_full', 'supplement_partial_or_unverified_source', 'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'supplement_partial_source', 'replaced_source_qingshuo', 'source_verified_clean', 'replaced_source_structured_math', 'source_structured_latex', 'mapped_common_paper'] if flag_count.get(k)) + '。',
+             '；'.join(f"`{k}` {flag_count.get(k, 0)} 套" for k in ['supplement', 'qingshuo_curated', 'muque_verified_full', 'supplement_partial_or_unverified_source', 'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'gaokzx_catalog', 'gaokzx_image_ocr_source', 'supplement_partial_source', 'replaced_source_qingshuo', 'source_verified_clean', 'replaced_source_structured_math', 'source_structured_latex', 'mapped_common_paper'] if flag_count.get(k)) + '。',
              '', '## 3. 需要重点复核的试卷（非水印、非补充来源类标记）', '',
              '| 序号 | 年份 | 科目 | 地区 | 卷种 | 标记 | 文件 |', '| ---: | ---: | --- | --- | --- | --- | --- |']
     SUP_FLAGS = {'supplement', 'qingshuo_curated', 'muque_verified_full', 'supplement_partial_or_unverified_source',
-                 'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'supplement_partial_source',
+                 'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'gaokzx_catalog', 'gaokzx_image_ocr_source', 'supplement_partial_source',
                  'replaced_source_qingshuo', 'source_verified_clean', 'replaced_source_structured_math', 'source_structured_latex', 'mapped_common_paper'}
     seen = set()
     for q in qr:
@@ -350,7 +350,7 @@ def main():
 | `region_paper_type_history.csv` | 各地区逐年高考模式与语数外/综合选考卷型变迁（589 行） |
 | `upstream_biabwish_manifest.csv` | 上游 2008–2026 年 2,662 套完整试卷的原始清单 |
 | `quality_report.csv` | 带自动质检标记的试卷清单 |
-| `supplements.csv` | 本轮补全的 116 套试卷清单（对应缺口格、来源、标记、三格式路径） |
+| `supplements.csv` | 本轮补全的 {stats.get('supplement_papers', 0)} 套试卷清单（对应缺口格、来源、标记、三格式路径） |
 | `stats.json` | 汇总统计（年份、科目、地区、来源、构建大小、质检计数） |
 
 字段取值说明：
@@ -437,11 +437,12 @@ def main():
 | [qingshuo/China-Gaokao-Papers-Collection](https://github.com/qingshuo/China-Gaokao-Papers-Collection) | 44 | 18 数学 + 9 物理 = 27 格 | 2008–2011 安徽/福建/湖北/重庆 数学文理 32 套；2024–2026 天津/福建/重庆/贵州物理、北京/上海/浙江数学物理等 |
 | [MuqueX/gaokao-geography](https://github.com/MuqueX/gaokao-geography) | 36 | 31 格 | 2008–2011 重庆文综地理；2022–2026 北京/天津/上海/河北/江苏/福建/江西/广西/海南/重庆/贵州/浙江/河南/湖北/云南/甘肃地理（含 2006–2007 四川/重庆 4 套历史地理） |
 | [Jillax/gaokao-history-papers](https://github.com/Jillax/gaokao-history-papers) | 28 | 28 格 | 2018–2026 上海/天津/河北/浙江/福建/江西/广西/海南/湖北/北京/贵州/重庆/甘肃历史（含网页整理版、Word 版、PDF 文本层与 11 套图版 OCR） |
+| [gaokzx.com 北京高考在线](https://www.gaokzx.com/gk/shitiku/141763.html) | {stats.get('gaokzx_papers', 0)} | {stats.get('gaokzx_cells', 0)} 格 | 2025–2026 全国各省市高考试题及答案汇总专题图版 OCR（含原页答案/评分参考）：2026 天津语文/英语、北京/天津/上海/山东/湖北/江西/广西/海南/重庆/甘肃化学、北京/天津/江苏/浙江/广西/重庆/甘肃生物、天津/上海/江苏/浙江/安徽/甘肃/黑吉辽蒙政治；2025 陕晋宁青与甘肃政治、甘肃生物 |
 | [deekur/gaokaophysics](https://github.com/deekur/gaokaophysics) | 16 | 21 格 | 2008–2011 安徽/福建/重庆/辽宁/宁夏理综物理；2025–2026 全国理综（西藏/新疆）、2026 重庆物理 |
 | 全国Ⅰ卷共用卷映射（无新文件，复用 5 套源卷） | — | 10 格 | 2008 安徽/福建 综合科（文综/理综）使用全国统一命题全国Ⅰ卷：政治、历史、地理、化学、生物各 2 格；依据教育部/省招委政策与 deekur 2008 大纲1理综适用地区，逐格记录于 [`catalog/common_mappings.csv`](catalog/common_mappings.csv) |
 | **合计** | **{stats.get('supplement_papers', 0)} 套 + 映射** | **{stats.get('supplement_filled_cells', 0) + stats.get('mapped_common_cells', 0)} 格** | 2008–2026 覆盖格 4,937 → **{cov_ok}**（{cov_ok/(cov_ok+cov_analysis+cov_missing)*100:.2f}%）；缺失/占位 363 → **{cov_missing}** |
 
-> 补充试卷全部为纯文字版（MD / DOCX / PDF），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)；共用卷映射见 [`catalog/common_mappings.csv`](catalog/common_mappings.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、1 套回忆整理（2023 上海）、11 套图版 OCR；其余为 qingshuo 整理文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
+> 补充试卷全部为纯文字版（MD / DOCX / PDF），逐卷来源、对应缺口格与质检标记见 [`catalog/supplements.csv`](catalog/supplements.csv)；共用卷映射见 [`catalog/common_mappings.csv`](catalog/common_mappings.csv)。其中 MuqueX 23 套为 `full + verified`、9 套为 partial/unverified、4 套为 2006–2007 partial；Jillax 含 2 套部分题面、1 套回忆整理（2023 上海）、11 套图版 OCR；gaokzx 共 {stats.get('gaokzx_papers', 0)} 套为 2025–2026 图版 RapidOCR 文本（含原页参考答案，其中 2 套跨省共用卷分别对应 4 个省级缺口格）；其余为 qingshuo 整理文本与 deekur 物理 PDF 文本层。部分/未完全核验来源已如实标记，请按 `source_url` 复核。
 
 ## 🧭 快速导航
 
@@ -524,7 +525,7 @@ archive/物理/1952/全国/全国卷/
 - `watermarked_source`：上游原卷/OCR 首页出现学科网、雪山学社、微信公众号等水印。
 - `source_uncertain` / `region_unknown`：历史卷来源存疑或地区不明。
 - `choice_section_note`：历史文件名含选做/文理选做说明。
-- `supplement`：本轮补充试卷（同时带有 `qingshuo_curated` / `muque_verified_full` / `supplement_partial_or_unverified_source` / `pre2008_geo_partial_source` / `jillax_catalog` / `jillax_image_ocr_source` / `deekur_physics_textlayer` 等来源/质量标记）。
+- `supplement`：本轮补充试卷（同时带有 `qingshuo_curated` / `muque_verified_full` / `supplement_partial_or_unverified_source` / `pre2008_geo_partial_source` / `jillax_catalog` / `jillax_image_ocr_source` / `gaokzx_catalog` / `gaokzx_image_ocr_source` / `deekur_physics_textlayer` 等来源/质量标记）。
 
 ## 🛠️ 复现与更新
 

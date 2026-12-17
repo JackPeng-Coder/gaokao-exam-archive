@@ -3,7 +3,7 @@
 共 9 个科目；每套试卷列出 PDF / DOCX / MD 三种格式。返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
 <a id="语文"></a>
-## 语文（221 套）
+## 语文（222 套）
 
 科目说明：[archive/语文/README.md](../archive/语文/README.md)
 
@@ -11,6 +11,7 @@
 
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/语文/2026/全国/新高考全国Ⅰ卷/2026_语文_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2026/全国/新高考全国Ⅰ卷/2026_语文_新高考全国Ⅰ卷.docx) · [MD](../archive/语文/2026/全国/新高考全国Ⅰ卷/2026_语文_新高考全国Ⅰ卷.md)
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/语文/2026/全国/新高考全国Ⅱ卷/2026_语文_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/语文/2026/全国/新高考全国Ⅱ卷/2026_语文_新高考全国Ⅱ卷.docx) · [MD](../archive/语文/2026/全国/新高考全国Ⅱ卷/2026_语文_新高考全国Ⅱ卷.md)
+- 天津 · 天津卷 — [PDF](../archive/语文/2026/天津/天津卷/2026_语文_天津卷.pdf) · [DOCX](../archive/语文/2026/天津/天津卷/2026_语文_天津卷.docx) · [MD](../archive/语文/2026/天津/天津卷/2026_语文_天津卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 
 ### 2025 年
 
@@ -1137,7 +1138,7 @@
 - 全国 · 全国卷 — [PDF](../archive/数学/1952/全国/全国卷/1952_数学_全国卷.pdf) · [DOCX](../archive/数学/1952/全国/全国卷/1952_数学_全国卷.docx) · [MD](../archive/数学/1952/全国/全国卷/1952_数学_全国卷.md)
 
 <a id="英语"></a>
-## 英语（222 套）
+## 英语（223 套）
 
 科目说明：[archive/英语/README.md](../archive/英语/README.md)
 
@@ -1145,6 +1146,7 @@
 
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/英语/2026/全国/新高考全国Ⅰ卷/2026_英语_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/英语/2026/全国/新高考全国Ⅰ卷/2026_英语_新高考全国Ⅰ卷.docx) · [MD](../archive/英语/2026/全国/新高考全国Ⅰ卷/2026_英语_新高考全国Ⅰ卷.md)
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/英语/2026/全国/新高考全国Ⅱ卷/2026_英语_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/英语/2026/全国/新高考全国Ⅱ卷/2026_英语_新高考全国Ⅱ卷.docx) · [MD](../archive/英语/2026/全国/新高考全国Ⅱ卷/2026_英语_新高考全国Ⅱ卷.md)
+- 天津 · 天津卷 — [PDF](../archive/英语/2026/天津/天津卷/2026_英语_天津卷.pdf) · [DOCX](../archive/英语/2026/天津/天津卷/2026_英语_天津卷.docx) · [MD](../archive/英语/2026/天津/天津卷/2026_英语_天津卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 
 ### 2025 年
 
@@ -2146,26 +2148,36 @@
 - 全国 · 全国卷 — [PDF](../archive/物理/1952/全国/全国卷/1952_物理_全国卷.pdf) · [DOCX](../archive/物理/1952/全国/全国卷/1952_物理_全国卷.docx) · [MD](../archive/物理/1952/全国/全国卷/1952_物理_全国卷.md)
 
 <a id="化学"></a>
-## 化学（339 套）
+## 化学（349 套）
 
 科目说明：[archive/化学/README.md](../archive/化学/README.md)
 
 ### 2026 年
 
+- 上海 · 上海卷 — [PDF](../archive/化学/2026/上海/上海卷/2026_化学_上海卷.pdf) · [DOCX](../archive/化学/2026/上海/上海卷/2026_化学_上海卷.docx) · [MD](../archive/化学/2026/上海/上海卷/2026_化学_上海卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 云南 · 云南卷 — [PDF](../archive/化学/2026/云南/云南卷/2026_化学_云南卷.pdf) · [DOCX](../archive/化学/2026/云南/云南卷/2026_化学_云南卷.docx) · [MD](../archive/化学/2026/云南/云南卷/2026_化学_云南卷.md)
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/化学/2026/内蒙古/内蒙古卷/2026_化学_内蒙古卷.pdf) · [DOCX](../archive/化学/2026/内蒙古/内蒙古卷/2026_化学_内蒙古卷.docx) · [MD](../archive/化学/2026/内蒙古/内蒙古卷/2026_化学_内蒙古卷.md)
+- 北京 · 北京卷 — [PDF](../archive/化学/2026/北京/北京卷/2026_化学_北京卷.pdf) · [DOCX](../archive/化学/2026/北京/北京卷/2026_化学_北京卷.docx) · [MD](../archive/化学/2026/北京/北京卷/2026_化学_北京卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 吉林 · 吉林卷 — [PDF](../archive/化学/2026/吉林/吉林卷/2026_化学_吉林卷.pdf) · [DOCX](../archive/化学/2026/吉林/吉林卷/2026_化学_吉林卷.docx) · [MD](../archive/化学/2026/吉林/吉林卷/2026_化学_吉林卷.md)
 - 四川 · 四川卷 — [PDF](../archive/化学/2026/四川/四川卷/2026_化学_四川卷.pdf) · [DOCX](../archive/化学/2026/四川/四川卷/2026_化学_四川卷.docx) · [MD](../archive/化学/2026/四川/四川卷/2026_化学_四川卷.md)
+- 天津 · 天津卷 — [PDF](../archive/化学/2026/天津/天津卷/2026_化学_天津卷.pdf) · [DOCX](../archive/化学/2026/天津/天津卷/2026_化学_天津卷.docx) · [MD](../archive/化学/2026/天津/天津卷/2026_化学_天津卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 宁夏 · 陕西卷 — [PDF](../archive/化学/2026/宁夏/陕西卷/2026_化学_宁夏陕西卷.pdf) · [DOCX](../archive/化学/2026/宁夏/陕西卷/2026_化学_宁夏陕西卷.docx) · [MD](../archive/化学/2026/宁夏/陕西卷/2026_化学_宁夏陕西卷.md)
+- 山东 · 山东卷 — [PDF](../archive/化学/2026/山东/山东卷/2026_化学_山东卷.pdf) · [DOCX](../archive/化学/2026/山东/山东卷/2026_化学_山东卷.docx) · [MD](../archive/化学/2026/山东/山东卷/2026_化学_山东卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 山西 · 陕西卷 — [PDF](../archive/化学/2026/山西/陕西卷/2026_化学_山西陕西卷.pdf) · [DOCX](../archive/化学/2026/山西/陕西卷/2026_化学_山西陕西卷.docx) · [MD](../archive/化学/2026/山西/陕西卷/2026_化学_山西陕西卷.md)
 - 广东 · 广东卷 — [PDF](../archive/化学/2026/广东/广东卷/2026_化学_广东卷.pdf) · [DOCX](../archive/化学/2026/广东/广东卷/2026_化学_广东卷.docx) · [MD](../archive/化学/2026/广东/广东卷/2026_化学_广东卷.md)
+- 广西 · 广西卷 — [PDF](../archive/化学/2026/广西/广西卷/2026_化学_广西卷.pdf) · [DOCX](../archive/化学/2026/广西/广西卷/2026_化学_广西卷.docx) · [MD](../archive/化学/2026/广西/广西卷/2026_化学_广西卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 江苏 · 江苏卷 — [PDF](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.pdf) · [DOCX](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.docx) · [MD](../archive/化学/2026/江苏/江苏卷/2026_化学_江苏卷.md) ⚠ `recalled_version`
+- 江西 · 江西卷 — [PDF](../archive/化学/2026/江西/江西卷/2026_化学_江西卷.pdf) · [DOCX](../archive/化学/2026/江西/江西卷/2026_化学_江西卷.docx) · [MD](../archive/化学/2026/江西/江西卷/2026_化学_江西卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 河北 · 河北卷 — [PDF](../archive/化学/2026/河北/河北卷/2026_化学_河北卷.pdf) · [DOCX](../archive/化学/2026/河北/河北卷/2026_化学_河北卷.docx) · [MD](../archive/化学/2026/河北/河北卷/2026_化学_河北卷.md)
 - 河南 · 河南卷 — [PDF](../archive/化学/2026/河南/河南卷/2026_化学_河南卷.pdf) · [DOCX](../archive/化学/2026/河南/河南卷/2026_化学_河南卷.docx) · [MD](../archive/化学/2026/河南/河南卷/2026_化学_河南卷.md)
 - 浙江 · 浙江卷 — [PDF](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.pdf) · [DOCX](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.docx) · [MD](../archive/化学/2026/浙江/浙江卷/2026_化学_浙江卷.md) ⚠ `recalled_version`
+- 海南 · 海南卷 — [PDF](../archive/化学/2026/海南/海南卷/2026_化学_海南卷.pdf) · [DOCX](../archive/化学/2026/海南/海南卷/2026_化学_海南卷.docx) · [MD](../archive/化学/2026/海南/海南卷/2026_化学_海南卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
+- 湖北 · 湖北卷 — [PDF](../archive/化学/2026/湖北/湖北卷/2026_化学_湖北卷.pdf) · [DOCX](../archive/化学/2026/湖北/湖北卷/2026_化学_湖北卷.docx) · [MD](../archive/化学/2026/湖北/湖北卷/2026_化学_湖北卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 湖南 · 湖南卷 — [PDF](../archive/化学/2026/湖南/湖南卷/2026_化学_湖南卷.pdf) · [DOCX](../archive/化学/2026/湖南/湖南卷/2026_化学_湖南卷.docx) · [MD](../archive/化学/2026/湖南/湖南卷/2026_化学_湖南卷.md)
+- 甘肃 · 甘肃卷 — [PDF](../archive/化学/2026/甘肃/甘肃卷/2026_化学_甘肃卷.pdf) · [DOCX](../archive/化学/2026/甘肃/甘肃卷/2026_化学_甘肃卷.docx) · [MD](../archive/化学/2026/甘肃/甘肃卷/2026_化学_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 贵州 · 贵州卷 — [PDF](../archive/化学/2026/贵州/贵州卷/2026_化学_贵州卷.pdf) · [DOCX](../archive/化学/2026/贵州/贵州卷/2026_化学_贵州卷.docx) · [MD](../archive/化学/2026/贵州/贵州卷/2026_化学_贵州卷.md)
 - 辽宁 · 辽宁卷 — [PDF](../archive/化学/2026/辽宁/辽宁卷/2026_化学_辽宁卷.pdf) · [DOCX](../archive/化学/2026/辽宁/辽宁卷/2026_化学_辽宁卷.docx) · [MD](../archive/化学/2026/辽宁/辽宁卷/2026_化学_辽宁卷.md)
+- 重庆 · 重庆卷 — [PDF](../archive/化学/2026/重庆/重庆卷/2026_化学_重庆卷.pdf) · [DOCX](../archive/化学/2026/重庆/重庆卷/2026_化学_重庆卷.docx) · [MD](../archive/化学/2026/重庆/重庆卷/2026_化学_重庆卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 陕西 · 陕西卷 — [PDF](../archive/化学/2026/陕西/陕西卷/2026_化学_陕西卷.pdf) · [DOCX](../archive/化学/2026/陕西/陕西卷/2026_化学_陕西卷.docx) · [MD](../archive/化学/2026/陕西/陕西卷/2026_化学_陕西卷.md)
 - 青海 · 陕西卷 — [PDF](../archive/化学/2026/青海/陕西卷/2026_化学_青海陕西卷.pdf) · [DOCX](../archive/化学/2026/青海/陕西卷/2026_化学_青海陕西卷.docx) · [MD](../archive/化学/2026/青海/陕西卷/2026_化学_青海陕西卷.md)
 - 黑龙江 · 黑龙江卷 — [PDF](../archive/化学/2026/黑龙江/黑龙江卷/2026_化学_黑龙江卷.pdf) · [DOCX](../archive/化学/2026/黑龙江/黑龙江卷/2026_化学_黑龙江卷.docx) · [MD](../archive/化学/2026/黑龙江/黑龙江卷/2026_化学_黑龙江卷.md)
@@ -2547,7 +2559,7 @@
 - 海南 · 海南理综 — [PDF](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.pdf) · [DOCX](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.docx) · [MD](../archive/化学/2008/海南/海南理综/2008_化学_海南理综.md)
 
 <a id="生物"></a>
-## 生物（335 套）
+## 生物（343 套）
 
 科目说明：[archive/生物/README.md](../archive/生物/README.md)
 
@@ -2556,20 +2568,27 @@
 - 云南 · 云南卷 — [PDF](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.pdf) · [DOCX](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.docx) · [MD](../archive/生物/2026/云南/云南卷/2026_生物_云南卷.md)
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.docx) · [MD](../archive/生物/2026/全国/新高考全国Ⅰ卷/2026_生物_新高考全国Ⅰ卷.md) ⚠ `recalled_version`
 - 内蒙古 · 内蒙古卷 — [PDF](../archive/生物/2026/内蒙古/内蒙古卷/2026_生物_内蒙古卷.pdf) · [DOCX](../archive/生物/2026/内蒙古/内蒙古卷/2026_生物_内蒙古卷.docx) · [MD](../archive/生物/2026/内蒙古/内蒙古卷/2026_生物_内蒙古卷.md)
+- 北京 · 北京卷 — [PDF](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.pdf) · [DOCX](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.docx) · [MD](../archive/生物/2026/北京/北京卷/2026_生物_北京卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 吉林 · 吉林卷 — [PDF](../archive/生物/2026/吉林/吉林卷/2026_生物_吉林卷.pdf) · [DOCX](../archive/生物/2026/吉林/吉林卷/2026_生物_吉林卷.docx) · [MD](../archive/生物/2026/吉林/吉林卷/2026_生物_吉林卷.md)
 - 四川 · 四川卷 — [PDF](../archive/生物/2026/四川/四川卷/2026_生物_四川卷.pdf) · [DOCX](../archive/生物/2026/四川/四川卷/2026_生物_四川卷.docx) · [MD](../archive/生物/2026/四川/四川卷/2026_生物_四川卷.md)
+- 天津 · 天津卷 — [PDF](../archive/生物/2026/天津/天津卷/2026_生物_天津卷.pdf) · [DOCX](../archive/生物/2026/天津/天津卷/2026_生物_天津卷.docx) · [MD](../archive/生物/2026/天津/天津卷/2026_生物_天津卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 宁夏 · 宁夏卷 — [PDF](../archive/生物/2026/宁夏/宁夏卷/2026_生物_宁夏卷.pdf) · [DOCX](../archive/生物/2026/宁夏/宁夏卷/2026_生物_宁夏卷.docx) · [MD](../archive/生物/2026/宁夏/宁夏卷/2026_生物_宁夏卷.md) ⚠ `watermarked_source`
 - 安徽 · 安徽卷 — [PDF](../archive/生物/2026/安徽/安徽卷/2026_生物_安徽卷.pdf) · [DOCX](../archive/生物/2026/安徽/安徽卷/2026_生物_安徽卷.docx) · [MD](../archive/生物/2026/安徽/安徽卷/2026_生物_安徽卷.md)
 - 山东 · 山东卷 — [PDF](../archive/生物/2026/山东/山东卷/2026_生物_山东卷.pdf) · [DOCX](../archive/生物/2026/山东/山东卷/2026_生物_山东卷.docx) · [MD](../archive/生物/2026/山东/山东卷/2026_生物_山东卷.md)
 - 山西 · 山西卷 — [PDF](../archive/生物/2026/山西/山西卷/2026_生物_山西卷.pdf) · [DOCX](../archive/生物/2026/山西/山西卷/2026_生物_山西卷.docx) · [MD](../archive/生物/2026/山西/山西卷/2026_生物_山西卷.md) ⚠ `watermarked_source`
 - 广东 · 广东卷 — [PDF](../archive/生物/2026/广东/广东卷/2026_生物_广东卷.pdf) · [DOCX](../archive/生物/2026/广东/广东卷/2026_生物_广东卷.docx) · [MD](../archive/生物/2026/广东/广东卷/2026_生物_广东卷.md)
+- 广西 · 广西卷 — [PDF](../archive/生物/2026/广西/广西卷/2026_生物_广西卷.pdf) · [DOCX](../archive/生物/2026/广西/广西卷/2026_生物_广西卷.docx) · [MD](../archive/生物/2026/广西/广西卷/2026_生物_广西卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
+- 江苏 · 江苏卷 — [PDF](../archive/生物/2026/江苏/江苏卷/2026_生物_江苏卷.pdf) · [DOCX](../archive/生物/2026/江苏/江苏卷/2026_生物_江苏卷.docx) · [MD](../archive/生物/2026/江苏/江苏卷/2026_生物_江苏卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 江西 · 江西卷 — [PDF](../archive/生物/2026/江西/江西卷/2026_生物_江西卷.pdf) · [DOCX](../archive/生物/2026/江西/江西卷/2026_生物_江西卷.docx) · [MD](../archive/生物/2026/江西/江西卷/2026_生物_江西卷.md)
 - 河北 · 河北卷 — [PDF](../archive/生物/2026/河北/河北卷/2026_生物_河北卷.pdf) · [DOCX](../archive/生物/2026/河北/河北卷/2026_生物_河北卷.docx) · [MD](../archive/生物/2026/河北/河北卷/2026_生物_河北卷.md)
 - 河南 · 河南卷 — [PDF](../archive/生物/2026/河南/河南卷/2026_生物_河南卷.pdf) · [DOCX](../archive/生物/2026/河南/河南卷/2026_生物_河南卷.docx) · [MD](../archive/生物/2026/河南/河南卷/2026_生物_河南卷.md)
+- 浙江 · 浙江卷 — [PDF](../archive/生物/2026/浙江/浙江卷/2026_生物_浙江卷.pdf) · [DOCX](../archive/生物/2026/浙江/浙江卷/2026_生物_浙江卷.docx) · [MD](../archive/生物/2026/浙江/浙江卷/2026_生物_浙江卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 湖北 · 湖北卷 — [PDF](../archive/生物/2026/湖北/湖北卷/2026_生物_湖北卷.pdf) · [DOCX](../archive/生物/2026/湖北/湖北卷/2026_生物_湖北卷.docx) · [MD](../archive/生物/2026/湖北/湖北卷/2026_生物_湖北卷.md)
 - 湖南 · 湖南卷 — [PDF](../archive/生物/2026/湖南/湖南卷/2026_生物_湖南卷.pdf) · [DOCX](../archive/生物/2026/湖南/湖南卷/2026_生物_湖南卷.docx) · [MD](../archive/生物/2026/湖南/湖南卷/2026_生物_湖南卷.md)
+- 甘肃 · 甘肃卷 — [PDF](../archive/生物/2026/甘肃/甘肃卷/2026_生物_甘肃卷.pdf) · [DOCX](../archive/生物/2026/甘肃/甘肃卷/2026_生物_甘肃卷.docx) · [MD](../archive/生物/2026/甘肃/甘肃卷/2026_生物_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 贵州 · 贵州卷 — [PDF](../archive/生物/2026/贵州/贵州卷/2026_生物_贵州卷.pdf) · [DOCX](../archive/生物/2026/贵州/贵州卷/2026_生物_贵州卷.docx) · [MD](../archive/生物/2026/贵州/贵州卷/2026_生物_贵州卷.md)
 - 辽宁 · 辽宁卷 — [PDF](../archive/生物/2026/辽宁/辽宁卷/2026_生物_辽宁卷.pdf) · [DOCX](../archive/生物/2026/辽宁/辽宁卷/2026_生物_辽宁卷.docx) · [MD](../archive/生物/2026/辽宁/辽宁卷/2026_生物_辽宁卷.md)
+- 重庆 · 重庆卷 — [PDF](../archive/生物/2026/重庆/重庆卷/2026_生物_重庆卷.pdf) · [DOCX](../archive/生物/2026/重庆/重庆卷/2026_生物_重庆卷.docx) · [MD](../archive/生物/2026/重庆/重庆卷/2026_生物_重庆卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 陕西 · 陕西卷 — [PDF](../archive/生物/2026/陕西/陕西卷/2026_生物_陕西卷.pdf) · [DOCX](../archive/生物/2026/陕西/陕西卷/2026_生物_陕西卷.docx) · [MD](../archive/生物/2026/陕西/陕西卷/2026_生物_陕西卷.md) ⚠ `watermarked_source`
 - 青海 · 青海卷 — [PDF](../archive/生物/2026/青海/青海卷/2026_生物_青海卷.pdf) · [DOCX](../archive/生物/2026/青海/青海卷/2026_生物_青海卷.docx) · [MD](../archive/生物/2026/青海/青海卷/2026_生物_青海卷.md) ⚠ `watermarked_source`
 - 黑龙江 · 黑龙江卷 — [PDF](../archive/生物/2026/黑龙江/黑龙江卷/2026_生物_黑龙江卷.pdf) · [DOCX](../archive/生物/2026/黑龙江/黑龙江卷/2026_生物_黑龙江卷.docx) · [MD](../archive/生物/2026/黑龙江/黑龙江卷/2026_生物_黑龙江卷.md)
@@ -2591,6 +2610,7 @@
 - 河南 · 河南卷 — [PDF](../archive/生物/2025/河南/河南卷/2025_生物_河南卷.pdf) · [DOCX](../archive/生物/2025/河南/河南卷/2025_生物_河南卷.docx) · [MD](../archive/生物/2025/河南/河南卷/2025_生物_河南卷.md)
 - 湖北 · 湖北卷 — [PDF](../archive/生物/2025/湖北/湖北卷/2025_生物_湖北卷.pdf) · [DOCX](../archive/生物/2025/湖北/湖北卷/2025_生物_湖北卷.docx) · [MD](../archive/生物/2025/湖北/湖北卷/2025_生物_湖北卷.md) ⚠ `watermarked_source`
 - 湖南 · 湖南卷 — [PDF](../archive/生物/2025/湖南/湖南卷/2025_生物_湖南卷.pdf) · [DOCX](../archive/生物/2025/湖南/湖南卷/2025_生物_湖南卷.docx) · [MD](../archive/生物/2025/湖南/湖南卷/2025_生物_湖南卷.md)
+- 甘肃 · 甘肃卷 — [PDF](../archive/生物/2025/甘肃/甘肃卷/2025_生物_甘肃卷.pdf) · [DOCX](../archive/生物/2025/甘肃/甘肃卷/2025_生物_甘肃卷.docx) · [MD](../archive/生物/2025/甘肃/甘肃卷/2025_生物_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 辽宁 · 内蒙古卷 — [PDF](../archive/生物/2025/辽宁/内蒙古卷/2025_生物_辽宁内蒙古卷.pdf) · [DOCX](../archive/生物/2025/辽宁/内蒙古卷/2025_生物_辽宁内蒙古卷.docx) · [MD](../archive/生物/2025/辽宁/内蒙古卷/2025_生物_辽宁内蒙古卷.md)
 - 陕西 · 山西卷 — [PDF](../archive/生物/2025/陕西/山西卷/2025_生物_陕西山西卷.pdf) · [DOCX](../archive/生物/2025/陕西/山西卷/2025_生物_陕西山西卷.docx) · [MD](../archive/生物/2025/陕西/山西卷/2025_生物_陕西山西卷.md)
 - 青海 · 山西卷 — [PDF](../archive/生物/2025/青海/山西卷/2025_生物_青海山西卷.pdf) · [DOCX](../archive/生物/2025/青海/山西卷/2025_生物_青海山西卷.docx) · [MD](../archive/生物/2025/青海/山西卷/2025_生物_青海山西卷.md)
@@ -2944,24 +2964,31 @@
 - 海南 · 海南理综 — [PDF](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.pdf) · [DOCX](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.docx) · [MD](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.md)
 
 <a id="政治"></a>
-## 政治（269 套）
+## 政治（278 套）
 
 科目说明：[archive/政治/README.md](../archive/政治/README.md)
 
 ### 2026 年
 
+- 上海 · 上海卷 — [PDF](../archive/政治/2026/上海/上海卷/2026_政治_上海卷.pdf) · [DOCX](../archive/政治/2026/上海/上海卷/2026_政治_上海卷.docx) · [MD](../archive/政治/2026/上海/上海卷/2026_政治_上海卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 云南 · 云南卷 — [PDF](../archive/政治/2026/云南/云南卷/2026_政治_云南卷.pdf) · [DOCX](../archive/政治/2026/云南/云南卷/2026_政治_云南卷.docx) · [MD](../archive/政治/2026/云南/云南卷/2026_政治_云南卷.md)
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/政治/2026/全国/新高考全国Ⅰ卷/2026_政治_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/政治/2026/全国/新高考全国Ⅰ卷/2026_政治_新高考全国Ⅰ卷.docx) · [MD](../archive/政治/2026/全国/新高考全国Ⅰ卷/2026_政治_新高考全国Ⅰ卷.md)
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/政治/2026/全国/新高考全国Ⅱ卷/2026_政治_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/政治/2026/全国/新高考全国Ⅱ卷/2026_政治_新高考全国Ⅱ卷.docx) · [MD](../archive/政治/2026/全国/新高考全国Ⅱ卷/2026_政治_新高考全国Ⅱ卷.md)
 - 北京 · 北京卷 — [PDF](../archive/政治/2026/北京/北京卷/2026_政治_北京卷.pdf) · [DOCX](../archive/政治/2026/北京/北京卷/2026_政治_北京卷.docx) · [MD](../archive/政治/2026/北京/北京卷/2026_政治_北京卷.md)
+- 天津 · 天津卷 — [PDF](../archive/政治/2026/天津/天津卷/2026_政治_天津卷.pdf) · [DOCX](../archive/政治/2026/天津/天津卷/2026_政治_天津卷.docx) · [MD](../archive/政治/2026/天津/天津卷/2026_政治_天津卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 宁夏 · 陕西卷 — [PDF](../archive/政治/2026/宁夏/陕西卷/2026_政治_宁夏陕西卷.pdf) · [DOCX](../archive/政治/2026/宁夏/陕西卷/2026_政治_宁夏陕西卷.docx) · [MD](../archive/政治/2026/宁夏/陕西卷/2026_政治_宁夏陕西卷.md)
+- 安徽 · 安徽卷 — [PDF](../archive/政治/2026/安徽/安徽卷/2026_政治_安徽卷.pdf) · [DOCX](../archive/政治/2026/安徽/安徽卷/2026_政治_安徽卷.docx) · [MD](../archive/政治/2026/安徽/安徽卷/2026_政治_安徽卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 山东 · 山东卷 — [PDF](../archive/政治/2026/山东/山东卷/2026_政治_山东卷.pdf) · [DOCX](../archive/政治/2026/山东/山东卷/2026_政治_山东卷.docx) · [MD](../archive/政治/2026/山东/山东卷/2026_政治_山东卷.md)
 - 山西 · 陕西卷 — [PDF](../archive/政治/2026/山西/陕西卷/2026_政治_山西陕西卷.pdf) · [DOCX](../archive/政治/2026/山西/陕西卷/2026_政治_山西陕西卷.docx) · [MD](../archive/政治/2026/山西/陕西卷/2026_政治_山西陕西卷.md)
+- 江苏 · 江苏卷 — [PDF](../archive/政治/2026/江苏/江苏卷/2026_政治_江苏卷.pdf) · [DOCX](../archive/政治/2026/江苏/江苏卷/2026_政治_江苏卷.docx) · [MD](../archive/政治/2026/江苏/江苏卷/2026_政治_江苏卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 河北 · 河北卷 — [PDF](../archive/政治/2026/河北/河北卷/2026_政治_河北卷.pdf) · [DOCX](../archive/政治/2026/河北/河北卷/2026_政治_河北卷.docx) · [MD](../archive/政治/2026/河北/河北卷/2026_政治_河北卷.md)
 - 河南 · 河南卷 — [PDF](../archive/政治/2026/河南/河南卷/2026_政治_河南卷.pdf) · [DOCX](../archive/政治/2026/河南/河南卷/2026_政治_河南卷.docx) · [MD](../archive/政治/2026/河南/河南卷/2026_政治_河南卷.md)
+- 浙江 · 浙江卷 — [PDF](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.pdf) · [DOCX](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.docx) · [MD](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 湖北 · 湖北卷 — [PDF](../archive/政治/2026/湖北/湖北卷/2026_政治_湖北卷.pdf) · [DOCX](../archive/政治/2026/湖北/湖北卷/2026_政治_湖北卷.docx) · [MD](../archive/政治/2026/湖北/湖北卷/2026_政治_湖北卷.md)
+- 甘肃 · 甘肃卷 — [PDF](../archive/政治/2026/甘肃/甘肃卷/2026_政治_甘肃卷.pdf) · [DOCX](../archive/政治/2026/甘肃/甘肃卷/2026_政治_甘肃卷.docx) · [MD](../archive/政治/2026/甘肃/甘肃卷/2026_政治_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 陕西 · 陕西卷 — [PDF](../archive/政治/2026/陕西/陕西卷/2026_政治_陕西卷.pdf) · [DOCX](../archive/政治/2026/陕西/陕西卷/2026_政治_陕西卷.docx) · [MD](../archive/政治/2026/陕西/陕西卷/2026_政治_陕西卷.md)
 - 青海 · 陕西卷 — [PDF](../archive/政治/2026/青海/陕西卷/2026_政治_青海陕西卷.pdf) · [DOCX](../archive/政治/2026/青海/陕西卷/2026_政治_青海陕西卷.docx) · [MD](../archive/政治/2026/青海/陕西卷/2026_政治_青海陕西卷.md)
+- 黑吉辽蒙 · 黑吉辽蒙卷 — [PDF](../archive/政治/2026/黑吉辽蒙/黑吉辽蒙卷/2026_政治_黑吉辽蒙卷.pdf) · [DOCX](../archive/政治/2026/黑吉辽蒙/黑吉辽蒙卷/2026_政治_黑吉辽蒙卷.docx) · [MD](../archive/政治/2026/黑吉辽蒙/黑吉辽蒙卷/2026_政治_黑吉辽蒙卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 
 ### 2025 年
 
@@ -2977,7 +3004,9 @@
 - 河南 · 河南卷 — [PDF](../archive/政治/2025/河南/河南卷/2025_政治_河南卷.pdf) · [DOCX](../archive/政治/2025/河南/河南卷/2025_政治_河南卷.docx) · [MD](../archive/政治/2025/河南/河南卷/2025_政治_河南卷.md)
 - 湖北 · 湖北卷 — [PDF](../archive/政治/2025/湖北/湖北卷/2025_政治_湖北卷.pdf) · [DOCX](../archive/政治/2025/湖北/湖北卷/2025_政治_湖北卷.docx) · [MD](../archive/政治/2025/湖北/湖北卷/2025_政治_湖北卷.md)
 - 湖南 · 湖南卷 — [PDF](../archive/政治/2025/湖南/湖南卷/2025_政治_湖南卷.pdf) · [DOCX](../archive/政治/2025/湖南/湖南卷/2025_政治_湖南卷.docx) · [MD](../archive/政治/2025/湖南/湖南卷/2025_政治_湖南卷.md)
+- 甘肃 · 甘肃卷 — [PDF](../archive/政治/2025/甘肃/甘肃卷/2025_政治_甘肃卷.pdf) · [DOCX](../archive/政治/2025/甘肃/甘肃卷/2025_政治_甘肃卷.docx) · [MD](../archive/政治/2025/甘肃/甘肃卷/2025_政治_甘肃卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 辽宁 · 内蒙古卷 — [PDF](../archive/政治/2025/辽宁/内蒙古卷/2025_政治_辽宁内蒙古卷.pdf) · [DOCX](../archive/政治/2025/辽宁/内蒙古卷/2025_政治_辽宁内蒙古卷.docx) · [MD](../archive/政治/2025/辽宁/内蒙古卷/2025_政治_辽宁内蒙古卷.md) ⚠ `watermarked_source`
+- 陕晋宁青 · 陕晋宁青卷 — [PDF](../archive/政治/2025/陕晋宁青/陕晋宁青卷/2025_政治_陕晋宁青卷.pdf) · [DOCX](../archive/政治/2025/陕晋宁青/陕晋宁青卷/2025_政治_陕晋宁青卷.docx) · [MD](../archive/政治/2025/陕晋宁青/陕晋宁青卷/2025_政治_陕晋宁青卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 - 黑龙江 · 内蒙古卷 — [PDF](../archive/政治/2025/黑龙江/内蒙古卷/2025_政治_黑龙江内蒙古卷.pdf) · [DOCX](../archive/政治/2025/黑龙江/内蒙古卷/2025_政治_黑龙江内蒙古卷.docx) · [MD](../archive/政治/2025/黑龙江/内蒙古卷/2025_政治_黑龙江内蒙古卷.md) ⚠ `watermarked_source`
 
 ### 2024 年
