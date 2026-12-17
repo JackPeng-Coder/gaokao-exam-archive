@@ -1,6 +1,6 @@
 # 完整目录（全部试卷）
 
-共 **3374** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
+共 **3378** 套试卷。列：序号、年份、科目、地区、卷种、页数、三格式链接、质检标记。机器可读版见 [`catalog/papers.csv`](../catalog/papers.csv)。
 
 返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
@@ -3380,3 +3380,7 @@
 | 3372 | 2024 | 政治 | 海南 | 海南卷 | 1 | [PDF](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.pdf) | [DOCX](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.docx) | [MD](../archive/政治/2024/海南/海南卷/2024_政治_海南卷.md) | supplement zujuan_catalog zujuan_text_source supplement_partial_source |
 | 3373 | 2025 | 化学 | 广西 | 广西卷 | 1 | [PDF](../archive/化学/2025/广西/广西卷/2025_化学_广西卷.pdf) | [DOCX](../archive/化学/2025/广西/广西卷/2025_化学_广西卷.docx) | [MD](../archive/化学/2025/广西/广西卷/2025_化学_广西卷.md) | supplement renrendoc_catalog renrendoc_text_source supplement_partial_source |
 | 3374 | 2024 | 化学 | 天津 | 天津卷 | 1 | [PDF](../archive/化学/2024/天津/天津卷/2024_化学_天津卷.pdf) | [DOCX](../archive/化学/2024/天津/天津卷/2024_化学_天津卷.docx) | [MD](../archive/化学/2024/天津/天津卷/2024_化学_天津卷.md) | supplement renrendoc_catalog renrendoc_text_source supplement_partial_source |
+| 3375 | 2026 | 语文 | 北京 | 北京卷 | 1 | [PDF](../archive/语文/2026/北京/北京卷/2026_语文_北京卷.pdf) | [DOCX](../archive/语文/2026/北京/北京卷/2026_语文_北京卷.docx) | [MD](../archive/语文/2026/北京/北京卷/2026_语文_北京卷.md) | supplement sohu_catalog sohu_text_source supplement_partial_source |
+| 3376 | 2026 | 语文 | 上海 | 上海卷 | 1 | [PDF](../archive/语文/2026/上海/上海卷/2026_语文_上海卷.pdf) | [DOCX](../archive/语文/2026/上海/上海卷/2026_语文_上海卷.docx) | [MD](../archive/语文/2026/上海/上海卷/2026_语文_上海卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
+| 3377 | 2026 | 物理 | 海南 | 海南卷 | 1 | [PDF](../archive/物理/2026/海南/海南卷/2026_物理_海南卷.pdf) | [DOCX](../archive/物理/2026/海南/海南卷/2026_物理_海南卷.docx) | [MD](../archive/物理/2026/海南/海南卷/2026_物理_海南卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |
+| 3378 | 2026 | 政治 | 江西 | 江西卷 | 1 | [PDF](../archive/政治/2026/江西/江西卷/2026_政治_江西卷.pdf) | [DOCX](../archive/政治/2026/江西/江西卷/2026_政治_江西卷.docx) | [MD](../archive/政治/2026/江西/江西卷/2026_政治_江西卷.md) | supplement gztcc_catalog gztcc_text_source supplement_partial_source |

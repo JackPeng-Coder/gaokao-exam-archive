@@ -3,14 +3,16 @@
 共 9 个科目；每套试卷列出 PDF / DOCX / MD 三种格式。返回 [索引首页](README.md) · [仓库首页](../README.md)。
 
 <a id="语文"></a>
-## 语文（224 套）
+## 语文（226 套）
 
 科目说明：[archive/语文/README.md](../archive/语文/README.md)
 
 ### 2026 年
 
+- 上海 · 上海卷 — [PDF](../archive/语文/2026/上海/上海卷/2026_语文_上海卷.pdf) · [DOCX](../archive/语文/2026/上海/上海卷/2026_语文_上海卷.docx) · [MD](../archive/语文/2026/上海/上海卷/2026_语文_上海卷.md) ⚠ `supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source`
 - 全国 · 新高考全国Ⅰ卷 — [PDF](../archive/语文/2026/全国/新高考全国Ⅰ卷/2026_语文_新高考全国Ⅰ卷.pdf) · [DOCX](../archive/语文/2026/全国/新高考全国Ⅰ卷/2026_语文_新高考全国Ⅰ卷.docx) · [MD](../archive/语文/2026/全国/新高考全国Ⅰ卷/2026_语文_新高考全国Ⅰ卷.md)
 - 全国 · 新高考全国Ⅱ卷 — [PDF](../archive/语文/2026/全国/新高考全国Ⅱ卷/2026_语文_新高考全国Ⅱ卷.pdf) · [DOCX](../archive/语文/2026/全国/新高考全国Ⅱ卷/2026_语文_新高考全国Ⅱ卷.docx) · [MD](../archive/语文/2026/全国/新高考全国Ⅱ卷/2026_语文_新高考全国Ⅱ卷.md)
+- 北京 · 北京卷 — [PDF](../archive/语文/2026/北京/北京卷/2026_语文_北京卷.pdf) · [DOCX](../archive/语文/2026/北京/北京卷/2026_语文_北京卷.docx) · [MD](../archive/语文/2026/北京/北京卷/2026_语文_北京卷.md) ⚠ `supplement;sohu_catalog;sohu_text_source;supplement_partial_source`
 - 天津 · 天津卷 — [PDF](../archive/语文/2026/天津/天津卷/2026_语文_天津卷.pdf) · [DOCX](../archive/语文/2026/天津/天津卷/2026_语文_天津卷.docx) · [MD](../archive/语文/2026/天津/天津卷/2026_语文_天津卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
 
 ### 2025 年
@@ -1429,7 +1431,7 @@
 - 陕西 · 陕西卷 — [PDF](../archive/英语/2008/陕西/陕西卷/2008_英语_陕西卷.pdf) · [DOCX](../archive/英语/2008/陕西/陕西卷/2008_英语_陕西卷.docx) · [MD](../archive/英语/2008/陕西/陕西卷/2008_英语_陕西卷.md)
 
 <a id="物理"></a>
-## 物理（528 套）
+## 物理（529 套）
 
 科目说明：[archive/物理/README.md](../archive/物理/README.md)
 
@@ -1451,6 +1453,7 @@
 - 河南 · 河南卷 — [PDF](../archive/物理/2026/河南/河南卷/2026_物理_河南卷.pdf) · [DOCX](../archive/物理/2026/河南/河南卷/2026_物理_河南卷.docx) · [MD](../archive/物理/2026/河南/河南卷/2026_物理_河南卷.md)
 - 浙江 · 浙江卷（1月） — [PDF](../archive/物理/2026/浙江/浙江卷（1月）/2026_物理_浙江卷1月.pdf) · [DOCX](../archive/物理/2026/浙江/浙江卷（1月）/2026_物理_浙江卷1月.docx) · [MD](../archive/物理/2026/浙江/浙江卷（1月）/2026_物理_浙江卷1月.md) ⚠ `supplement;qingshuo_curated`
 - 浙江 · 浙江卷（6月） — [PDF](../archive/物理/2026/浙江/浙江卷（6月）/2026_物理_浙江卷6月.pdf) · [DOCX](../archive/物理/2026/浙江/浙江卷（6月）/2026_物理_浙江卷6月.docx) · [MD](../archive/物理/2026/浙江/浙江卷（6月）/2026_物理_浙江卷6月.md) ⚠ `supplement;qingshuo_curated`
+- 海南 · 海南卷 — [PDF](../archive/物理/2026/海南/海南卷/2026_物理_海南卷.pdf) · [DOCX](../archive/物理/2026/海南/海南卷/2026_物理_海南卷.docx) · [MD](../archive/物理/2026/海南/海南卷/2026_物理_海南卷.md) ⚠ `supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source`
 - 湖北 · 湖北卷 — [PDF](../archive/物理/2026/湖北/湖北卷/2026_物理_湖北卷.pdf) · [DOCX](../archive/物理/2026/湖北/湖北卷/2026_物理_湖北卷.docx) · [MD](../archive/物理/2026/湖北/湖北卷/2026_物理_湖北卷.md)
 - 湖南 · 湖南卷 — [PDF](../archive/物理/2026/湖南/湖南卷/2026_物理_湖南卷.pdf) · [DOCX](../archive/物理/2026/湖南/湖南卷/2026_物理_湖南卷.docx) · [MD](../archive/物理/2026/湖南/湖南卷/2026_物理_湖南卷.md)
 - 贵州 · 贵州卷 — [PDF](../archive/物理/2026/贵州/贵州卷/2026_物理_贵州卷.pdf) · [DOCX](../archive/物理/2026/贵州/贵州卷/2026_物理_贵州卷.docx) · [MD](../archive/物理/2026/贵州/贵州卷/2026_物理_贵州卷.md)
@@ -2997,7 +3000,7 @@
 - 海南 · 海南理综 — [PDF](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.pdf) · [DOCX](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.docx) · [MD](../archive/生物/2008/海南/海南理综/2008_生物_海南理综.md)
 
 <a id="政治"></a>
-## 政治（294 套）
+## 政治（295 套）
 
 科目说明：[archive/政治/README.md](../archive/政治/README.md)
 
@@ -3014,6 +3017,7 @@
 - 山东 · 山东卷 — [PDF](../archive/政治/2026/山东/山东卷/2026_政治_山东卷.pdf) · [DOCX](../archive/政治/2026/山东/山东卷/2026_政治_山东卷.docx) · [MD](../archive/政治/2026/山东/山东卷/2026_政治_山东卷.md)
 - 山西 · 陕西卷 — [PDF](../archive/政治/2026/山西/陕西卷/2026_政治_山西陕西卷.pdf) · [DOCX](../archive/政治/2026/山西/陕西卷/2026_政治_山西陕西卷.docx) · [MD](../archive/政治/2026/山西/陕西卷/2026_政治_山西陕西卷.md)
 - 江苏 · 江苏卷 — [PDF](../archive/政治/2026/江苏/江苏卷/2026_政治_江苏卷.pdf) · [DOCX](../archive/政治/2026/江苏/江苏卷/2026_政治_江苏卷.docx) · [MD](../archive/政治/2026/江苏/江苏卷/2026_政治_江苏卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
+- 江西 · 江西卷 — [PDF](../archive/政治/2026/江西/江西卷/2026_政治_江西卷.pdf) · [DOCX](../archive/政治/2026/江西/江西卷/2026_政治_江西卷.docx) · [MD](../archive/政治/2026/江西/江西卷/2026_政治_江西卷.md) ⚠ `supplement;gztcc_catalog;gztcc_text_source;supplement_partial_source`
 - 河北 · 河北卷 — [PDF](../archive/政治/2026/河北/河北卷/2026_政治_河北卷.pdf) · [DOCX](../archive/政治/2026/河北/河北卷/2026_政治_河北卷.docx) · [MD](../archive/政治/2026/河北/河北卷/2026_政治_河北卷.md)
 - 河南 · 河南卷 — [PDF](../archive/政治/2026/河南/河南卷/2026_政治_河南卷.pdf) · [DOCX](../archive/政治/2026/河南/河南卷/2026_政治_河南卷.docx) · [MD](../archive/政治/2026/河南/河南卷/2026_政治_河南卷.md)
 - 浙江 · 浙江卷 — [PDF](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.pdf) · [DOCX](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.docx) · [MD](../archive/政治/2026/浙江/浙江卷/2026_政治_浙江卷.md) ⚠ `supplement;gaokzx_catalog;gaokzx_image_ocr_source`
