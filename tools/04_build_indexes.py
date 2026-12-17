@@ -316,12 +316,12 @@ def main():
              f"| `region_unknown` | 历史文件名标注「不明」（如 1958 数学一套地区不明） | {flag_count.get('region_unknown', 0)} |",
              f"| `choice_section_note` | 历史文件名含选做/文理选做说明 | {flag_count.get('choice_section_note', 0)} |", '',
              f"**本轮补充试卷标记**（共 {stats.get('supplement_papers', 0)} 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：" +
-             '；'.join(f"`{k}` {flag_count.get(k, 0)} 套" for k in ['supplement', 'qingshuo_curated', 'muque_verified_full', 'supplement_partial_or_unverified_source', 'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'supplement_partial_source', 'replaced_source_qingshuo', 'source_verified_clean'] if flag_count.get(k)) + '。',
+             '；'.join(f"`{k}` {flag_count.get(k, 0)} 套" for k in ['supplement', 'qingshuo_curated', 'muque_verified_full', 'supplement_partial_or_unverified_source', 'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'supplement_partial_source', 'replaced_source_qingshuo', 'source_verified_clean', 'replaced_source_structured_math', 'source_structured_latex'] if flag_count.get(k)) + '。',
              '', '## 3. 需要重点复核的试卷（非水印、非补充来源类标记）', '',
              '| 序号 | 年份 | 科目 | 地区 | 卷种 | 标记 | 文件 |', '| ---: | ---: | --- | --- | --- | --- | --- |']
     SUP_FLAGS = {'supplement', 'qingshuo_curated', 'muque_verified_full', 'supplement_partial_or_unverified_source',
                  'pre2008_geo_partial_source', 'deekur_physics_textlayer', 'jillax_catalog', 'jillax_image_ocr_source', 'supplement_partial_source',
-                 'replaced_source_qingshuo', 'source_verified_clean'}
+                 'replaced_source_qingshuo', 'source_verified_clean', 'replaced_source_structured_math', 'source_structured_latex'}
     seen = set()
     for q in qr:
         fl = [f for f in q['flags'].split(';') if f and f != 'watermarked_source' and f not in SUP_FLAGS]
@@ -510,7 +510,7 @@ archive/物理/1952/全国/全国卷/
 - **答案/评分细则/听力**：当前以完整试卷文本为主，未系统收录答案、评分细则与英语听力音频（MuqueX 地理补充与 deekur 物理文本层中自带的部分答案/解析随文保留）。
 - **纯文字版不含插图**：为满足「全部文字版而非图片」的要求，PDF/DOCX/MD 均不嵌入原卷扫描页、几何图、地图、实验图或化学结构式；这类信息需通过 `source_url` 查看上游原卷。
 - **质量标记**：自动检测发现 {flag_count.get('analysis_version', 0)} 套疑似解析版（`analysis_version`）、{flag_count.get('recalled_version', 0)} 套回忆版/回忆整理（`recalled_version`）、{flag_count.get('title_year_mismatch', 0)} 套标题年份与目录年份不一致（`title_year_mismatch`），以及水印来源 {flag_count.get('watermarked_source', 0)} 套；全部列入 [`catalog/quality_report.csv`](catalog/quality_report.csv)，详见 [`docs/QUALITY.md`](docs/QUALITY.md)。这些标记是复核提示，不代表已替换或已核验。补充试卷的来源与 partial/未核验/图版 OCR 等标记见 [`catalog/supplements.csv`](catalog/supplements.csv)。
-- **已替换修复**：本轮将 2 套原标记为回忆版的试卷（**2024 上海数学**、**2025 福建物理**）替换为 qingshuo 收录的完整文本，标记为 `replaced_source_qingshuo;source_verified_clean`，`recalled_version` 由 16 套降至 14 套；其余 16 套解析版/7 套年份不一致等仍待逐卷校订（见 `docs/QUALITY.md`）。
+- **已替换修复**：本轮将 2 套原标记为回忆版的试卷（**2024 上海数学**、**2025 福建物理**）替换为 qingshuo 收录的完整文本（`recalled_version` 16 → 14）；并将 **6 套原标记为解析版的数学卷**（2008 四川、2009 湖南、2010 四川、2011 天津、2011 浙江、2012 广东）替换为 LightYourJourney/gaokao-math-latex 与 mattochxueii/henan-gaokao-database 的 LaTeX/结构化文理试题+答案（`analysis_version` 16 → 10，公式为 LaTeX 文本源）；其余 10 套解析版/7 套年份不一致/14 套回忆版仍待逐卷校订（见 `docs/QUALITY.md`）。
 - **为什么不能声称「百分之百有史以来全部」？** 1966–1976 年高考停招无卷；部分早期地方卷、副题/预选卷、2024–2026 部分选考卷在公开网络中没有可靠完整原卷；1977 年前部分科目原件散佚。本仓库以**可追溯、可复现、尽可能全**为原则，明确列出覆盖矩阵与缺口，并持续补全。
 
 ## 🔍 质检标记速查

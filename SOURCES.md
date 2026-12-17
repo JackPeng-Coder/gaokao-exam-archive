@@ -55,5 +55,6 @@
 
 - 2008–2026 覆盖矩阵共 5,301 格：原始上游覆盖 4,937 格；本轮补充 103 格后 **已覆盖 5,040 格（95.08%）**，剩余 **261 个「年份 × 科目 × 地区」格**为缺失/占位（见 `catalog/missing_or_partial.csv` 与 `docs/COVERAGE.md`），集中在 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
 - 1952–2007 年已纳入数学、物理及 2006–2007 地理（四川/重庆文综地理部分）；语文、英语、化学、生物、政治、历史等早期科目尚未系统纳入，公开开源整理中这些早期科目的完整原卷高度分散，后续可借助 SOURCES 第 4 节项目继续补齐。
+- **已替换修复**：2 套原回忆版（2024 上海数学、2025 福建物理）改用 qingshuo 完整文本；6 套原解析版数学卷（2008 四川、2009 湖南、2010 四川、2011 天津、2011 浙江、2012 广东）改用 [LightYourJourney/gaokao-math-latex](https://github.com/LightYourJourney/gaokao-math-latex) 与 [mattochxueii/henan-gaokao-database](https://github.com/mattochxueii/henan-gaokao-database)（源自 DxAThing LaTeX 语料）的文理试题+答案 LaTeX 文本。`analysis_version` 16 → 10、`recalled_version` 16 → 14、`watermarked_source` 419 → 418。
 - 上游 OCR/文件存在少量已知问题，已在 `catalog/quality_report.csv` 中标记：`title_year_*`（首页标题年份与目录年份不一致）、`analysis_version`（疑似解析版而非空白原卷）、`recalled_version`（回忆版）、`source_uncertain`（来源存疑，如 1958 安徽数学）、`region_unknown`（1958 数学一套地区不明）等。标记不等于定论，欢迎提交 Issue 指正。
 - **纯文字版固有限制**：公式、上下标、几何图/地图/实验图/结构式缺失或错漏；DOCX 与 PDF 使用统一的文本重排版式，不复刻原卷分栏、字号与插图位置。

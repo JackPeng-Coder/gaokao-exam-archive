@@ -17,14 +17,14 @@
 | 标记 | 含义 | 涉及试卷数 |
 | --- | --- | ---: |
 | `watermarked_source` | 上游扫描原卷/OCR 首页出现学科网、雪山学社、微信公众号等第三方水印；本仓库文本版已尽力清理 OCR 水印行，原卷水印请核对 source_url | 418 |
-| `analysis_version` | 首页含「参考答案与试题解析 / 答案与解析」等，疑似解析版而非空白原卷 | 16 |
+| `analysis_version` | 首页含「参考答案与试题解析 / 答案与解析」等，疑似解析版而非空白原卷 | 10 |
 | `recalled_version` | 首页标题/说明含「回忆（版）」，为考生回忆整理而非官方原卷 | 14 |
 | `title_year_mismatch` | 首页标题明确写出的年份与目录年份不一致（如 2019 年目录下文件实为 2016 年卷） | 7 |
 | `source_uncertain` | 历史文件名标注「来源网络，不确定真实性」（如 1958 安徽数学） | 1 |
 | `region_unknown` | 历史文件名标注「不明」（如 1958 数学一套地区不明） | 1 |
 | `choice_section_note` | 历史文件名含选做/文理选做说明 | 1 |
 
-**本轮补充试卷标记**（共 120 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 120 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 24 套；`jillax_image_ocr_source` 8 套；`supplement_partial_source` 2 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套。
+**本轮补充试卷标记**（共 120 套，逐卷见 [`catalog/supplements.csv`](../catalog/supplements.csv)）：`supplement` 120 套；`qingshuo_curated` 44 套；`muque_verified_full` 23 套；`supplement_partial_or_unverified_source` 9 套；`pre2008_geo_partial_source` 4 套；`deekur_physics_textlayer` 16 套；`jillax_catalog` 24 套；`jillax_image_ocr_source` 8 套；`supplement_partial_source` 2 套；`replaced_source_qingshuo` 2 套；`source_verified_clean` 2 套；`replaced_source_structured_math` 6 套；`source_structured_latex` 6 套。
 
 ## 3. 需要重点复核的试卷（非水印、非补充来源类标记）
 
@@ -34,18 +34,12 @@
 | 19 | 1958 | 数学 | 安徽 | 安徽卷 | source_uncertain | [PDF](../archive/数学/1958/安徽/安徽卷/1958_数学_安徽卷.pdf) |
 | 128 | 1978 | 数学 | 全国 | 全国卷 | choice_section_note | [PDF](../archive/数学/1978/全国/全国卷/1978_数学_全国卷.pdf) |
 | 516 | 2008 | 语文 | 山东 | 山东卷 | analysis_version | [PDF](../archive/语文/2008/山东/山东卷/2008_语文_山东卷.pdf) |
-| 537 | 2008 | 数学 | 四川 | 四川卷 | analysis_version | [PDF](../archive/数学/2008/四川/四川卷/2008_数学_四川卷.pdf) |
-| 737 | 2009 | 数学 | 湖南 | 湖南卷 | analysis_version | [PDF](../archive/数学/2009/湖南/湖南卷/2009_数学_湖南卷.pdf) |
 | 900 | 2010 | 语文 | 四川 | 四川卷 | analysis_version | [PDF](../archive/语文/2010/四川/四川卷/2010_语文_四川卷.pdf) |
-| 920 | 2010 | 数学 | 四川 | 四川卷 | analysis_version | [PDF](../archive/数学/2010/四川/四川卷/2010_数学_四川卷.pdf) |
 | 993 | 2010 | 化学 | 山东 | 山东理综 | analysis_version | [PDF](../archive/化学/2010/山东/山东理综/2010_化学_山东理综.pdf) |
 | 1063 | 2010 | 历史 | 天津 | 天津文综 | analysis_version | [PDF](../archive/历史/2010/天津/天津文综/2010_历史_天津文综.pdf) |
 | 1065 | 2010 | 历史 | 广东 | 广东文综 | analysis_version | [PDF](../archive/历史/2010/广东/广东文综/2010_历史_广东文综.pdf) |
-| 1131 | 2011 | 数学 | 天津 | 天津卷 | analysis_version | [PDF](../archive/数学/2011/天津/天津卷/2011_数学_天津卷.pdf) |
-| 1137 | 2011 | 数学 | 浙江 | 浙江卷 | analysis_version | [PDF](../archive/数学/2011/浙江/浙江卷/2011_数学_浙江卷.pdf) |
 | 1192 | 2011 | 物理 | 浙江 | 浙江理综 | title_year_2010 | [PDF](../archive/物理/2011/浙江/浙江理综/2011_物理_浙江理综.pdf) |
 | 1214 | 2011 | 化学 | 山东 | 山东理综 | analysis_version | [PDF](../archive/化学/2011/山东/山东理综/2011_化学_山东理综.pdf) |
-| 1371 | 2012 | 数学 | 广东 | 广东卷 | analysis_version | [PDF](../archive/数学/2012/广东/广东卷/2012_数学_广东卷.pdf) |
 | 1750 | 2014 | 语文 | 广西 | 广西卷 | analysis_version | [PDF](../archive/语文/2014/广西/广西卷/2014_语文_广西卷.pdf) |
 | 2070 | 2016 | 生物 | 四川 | 四川理综 | analysis_version | [PDF](../archive/生物/2016/四川/四川理综/2016_生物_四川理综.pdf) |
 | 2266 | 2019 | 语文 | 江西 | 浙江卷 | title_year_2016; analysis_version | [PDF](../archive/语文/2019/江西/浙江卷/2019_语文_江西浙江卷.pdf) |
