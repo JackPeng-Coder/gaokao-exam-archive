@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 17:01:06",
+ "generated_at": "2026-12-18 17:13:35",
  "total_papers": 3391,
  "years": [
   1952,
@@ -808,17 +808,17 @@
    "renrendoc-preview-text": 28
   },
   "text_pdf_pages": 39872,
-  "total_pdf_chars": 23964969,
+  "total_pdf_chars": 23964939,
   "total_pdf_images": 18533,
-  "total_pdf_bytes": 2160715265,
-  "total_docx_bytes": 1239876950,
+  "total_pdf_bytes": 2162007899,
+  "total_docx_bytes": 1239873507,
   "total_md_bytes": 48768279,
-  "total_bytes": 3449360494,
+  "total_bytes": 3450649685,
   "total_pages_actual": 25095
  },
  "total_pages_manifest": 25159,
  "text_pdf_pages": 39872,
- "total_pdf_chars": 23964969,
+ "total_pdf_chars": 23964939,
  "total_pdf_images": 18533,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
@@ -996,7 +996,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41488,
+  "link_check_post_audit": 41490,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1006,7 +1006,7 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23964969,
+ "verified_pdf_chars": 23964939,
  "audit_round2": {
   "date": "2026-12-18",
   "cleaned_records": 363,
@@ -1568,11 +1568,43 @@
    "md_bytes": 48768279
   },
   "report": "catalog/open_font_migration_r22.csv",
-  "status": "rebuilt and verified with check_one, 0 errors; PDF embedded NotoSerifSC-Regular / NotoSansSC-Bold / ZCOOLXiaoWei-Regular subsets; DOCX font names Noto Serif SC / Noto Sans SC / ZCOOL XiaoWei; remaining 3296 records (with page images) still embed legacy SimSun/SimHei/STKaiti and await batch migration",
-  "legacy_font_records": 3296,
-  "links_checked": 41488,
-  "links_broken": 0
+  "status": "rebuilt and verified with check_one, 0 errors; PDF embedded NotoSerifSC-Regular / NotoSansSC-Bold / ZCOOLXiaoWei-Regular subsets; DOCX font names Noto Serif SC / Noto Sans SC / ZCOOL XiaoWei; remaining 3296 records (with page images) still legacy SimSun/SimHei/STKaiti and await batch migration"
  },
- "open_font_records": 95,
- "legacy_font_records": 3296
+ "open_font_records": 195,
+ "legacy_font_records": 3196,
+ "audit_round23": {
+  "date": "2026-12-18",
+  "records": 100,
+  "batch": "100 image-bearing records with smallest PDF+DOCX size (seq 13..3133)",
+  "scope": "batch 2: 100 image-bearing records with smallest PDF+DOCX size (seq 13..3133) rebuilt with open-source fonts",
+  "fonts": {
+   "NotoSerifSC-Regular.ttf": 14854752,
+   "NotoSansSC-Bold.ttf": 10585536,
+   "ZCOOLXiaoWei-Regular.ttf": 6313808
+  },
+  "pdf_pages_changed": 2,
+  "pdf_pages_delta": 0,
+  "pdf_bytes_delta": 1292634,
+  "docx_bytes_delta": -3443,
+  "md_records_changed": 0,
+  "md_bytes_delta": 0,
+  "open_font_records_total": 195,
+  "legacy_font_records_remaining": 3196,
+  "totals": {
+   "pdf_pages": 39872,
+   "pdf_chars": 23964939,
+   "pdf_images": 18533,
+   "docx_chars": 18526385,
+   "docx_images": 18533,
+   "md_chars": 18620243,
+   "md_image_refs": 18533,
+   "pdf_bytes": 2162007899,
+   "docx_bytes": 1239873507,
+   "md_bytes": 48768279
+  },
+  "report": "catalog/open_font_migration_r23.csv",
+  "status": "rebuilt and verified with check_one, 0 errors; batch 2 of 100 image-bearing records migrated to OFL fonts; cumulative open-font records 195 (95 no-image + 100 batch 2), remaining 3196 image-bearing records still legacy SimSun/SimHei/STKaiti",
+  "links_checked": 41490,
+  "links_broken": 0
+ }
 }
