@@ -14,6 +14,7 @@
 | 3 | `03_finalize_catalog.py` | 合并构建状态（`text_built`、`text_pdf_pages`、`pdf_chars`、`pdf_images`、`body_chars`、体积、MD 来源）到 `catalog/papers.csv`、`catalog/stats.json`、`catalog/quality_report.csv`。 |
 | 4 | `04_build_indexes.py` | 生成根 `README.md`、各科 `archive/<科目>/README.md`、`indexes/*.md`、`docs/COVERAGE.md`、`docs/QUALITY.md`、`catalog/README.md`。 |
 | 5 | `05_verify.py` | 逐卷校验：PDF 可打开/可渲染/可选文本；DOCX 合法 OOXML/正文文本/PAGE 页脚；MD 元数据/页码/正文及 `assets/` 图片引用存在；有 MD 图片引用的记录须在 PDF/DOCX 中含对应内嵌图片；索引链接可达。计算 SHA-256 写入 `catalog/artifact_checksums.csv`（含 `md_image_refs`），输出 `catalog/verification_report.json` 与 `docs/VERIFICATION.md`。 |
+| 6 | `06_audit_corpus.py` | 只读独立语料审查：按规范化正文指纹统计重复/共用卷副本，核对 MD YAML 与 `catalog/papers.csv` 元数据、分页标记、图片引用、残留 OCR 水印与解析/回忆版启发式标记，输出 JSON 摘要（`--output catalog/audit_corpus_report.json`）。 |
 
 ## 典型重建命令
 
@@ -26,9 +27,10 @@ python tools/02_build_text_formats.py --workers 8
 python tools/03_finalize_catalog.py
 python tools/04_build_indexes.py
 python tools/05_verify.py
+python tools/06_audit_corpus.py --output catalog/audit_corpus_report.json
 ```
 
-> 说明：`01_build_catalog.py` 依赖 `work_deekur_pre2008.json`（由 `00_fetch_upstream.py` 生成）；`02_ocr_hist_scans.py` 在全新环境会处理全部约 189 套文本层过少的历史卷（39 套扫描页较少 + 约 150 套纯扫描），本仓库最终状态中所有 508 套历史卷均已具备文本。
+> 说明：`01_build_catalog.py` 依赖 `work_deekur_pre2008.json`（由 `00_fetch_upstream.py` 生成）；`02_ocr_hist_scans.py` 在全新环境会处理全部约 189 套文本层过少的历史卷（39 套扫描页较少 + 约 150 套纯扫描），本仓库最终状态中所有 508 套历史卷均已具备文本。`01_build_catalog.py` 仅生成上游基础目录；最终 3,391 条目录中的 223 条补充/替换卷、2,477 套页面影像、`text_fingerprint`/`same_text_as` 字段及 2026-12-18 质检补标由独立补全/审查流程加入（见 `docs/AUDIT.md`），这些后处理脚本未全部保留在仓库中，逐卷记录以 `catalog/supplements.csv`、`catalog/shared_text_groups.csv` 与 `catalog/papers.csv` 为准。
 
 ## 文本 blocks 与三种格式
 

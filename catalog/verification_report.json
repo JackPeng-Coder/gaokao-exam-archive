@@ -12,7 +12,7 @@
  "totals": {
   "pdf_bytes": 1667722243,
   "docx_bytes": 880808240,
-  "md_bytes": 47931584,
+  "md_bytes": 47943548,
   "pdf_pages": 35082,
   "pdf_chars": 23393468,
   "pdf_images": 13483,
@@ -46,5 +46,17 @@
   "docx-text": 1,
   "renrendoc-preview-text": 28
  },
- "elapsed_sec": 44.7
+ "elapsed_sec": 44.7,
+ "post_audit": {
+  "date": "2026-12-18",
+  "links_checked": 41388,
+  "links_broken": 0,
+  "md_frontmatter_updated": 382,
+  "md_sha256_verified": 3391,
+  "md_sha256_mismatch": 0,
+  "binary_sample_checked": 41,
+  "binary_sample_mismatch": 0,
+  "pdf_docx_modified": 0,
+  "note": "基线产物级校验仍有效；仅 382 个 MD 的 YAML quality_flags 更新并同步 artifact_checksums.csv，PDF/DOCX 未改动。详见 docs/AUDIT.md。"
+ }
 }

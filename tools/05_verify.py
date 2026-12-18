@@ -132,7 +132,7 @@ def check_links():
     files = [os.path.join(ROOT, 'README.md'), os.path.join(ROOT, 'SOURCES.md'), os.path.join(ROOT, 'NOTICE.md'),
              os.path.join(ROOT, 'catalog', 'README.md'), os.path.join(ROOT, 'indexes', 'README.md'),
              os.path.join(ROOT, 'docs', 'COVERAGE.md'), os.path.join(ROOT, 'docs', 'QUALITY.md'),
-             os.path.join(ROOT, 'docs', 'VERIFICATION.md')]
+             os.path.join(ROOT, 'docs', 'VERIFICATION.md'), os.path.join(ROOT, 'docs', 'AUDIT.md')]
     files += [os.path.join(dp, f) for dp, dn, fn in os.walk(os.path.join(ROOT, 'archive')) for f in fn if f == 'README.md']
     files += [os.path.join(dp, f) for dp, dn, fn in os.walk(os.path.join(ROOT, 'indexes')) for f in fn if f.endswith('.md')]
     link_re = re.compile(r'\]\(([^)\s]+)\)')
