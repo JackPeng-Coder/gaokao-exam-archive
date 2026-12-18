@@ -10,17 +10,17 @@
  "links_broken": 0,
  "broken_links": [],
  "totals": {
-  "pdf_bytes": 1824589394,
-  "docx_bytes": 993350657,
-  "md_bytes": 48281725,
-  "pdf_pages": 36535,
-  "pdf_chars": 23596860,
-  "pdf_images": 15126,
-  "docx_chars": 18446923,
-  "docx_images": 15126,
+  "pdf_bytes": 1835245248,
+  "docx_bytes": 1001338431,
+  "md_bytes": 48307942,
+  "pdf_pages": 36667,
+  "pdf_chars": 23613750,
+  "pdf_images": 15265,
+  "docx_chars": 18452957,
+  "docx_images": 15265,
   "docx_tables": 19,
-  "md_chars": 18349081,
-  "md_image_refs": 15126
+  "md_chars": 18362123,
+  "md_image_refs": 15265
  },
  "md_residual_watermark_lines": 0,
  "pdf_image_papers": 2477,
@@ -203,5 +203,20 @@
   "links_checked": 41433,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r9.csv"
+ },
+ "post_round10": {
+  "date": "2026-12-18",
+  "records": 27,
+  "page_images_added": 139,
+  "asset_bytes_added": 8228774,
+  "source_pdf_bytes": 62281330,
+  "image_papers": 2956,
+  "page_image_pages": 15265,
+  "page_image_asset_bytes": 920224180,
+  "check_one_errors": 0,
+  "links_checked": 41433,
+  "links_broken": 0,
+  "report": "catalog/deekur_math_page_image_additions_r10.csv",
+  "note": "all 351 1952-2007 math records now have source-PDF page images; fetched via git blobs API"
  }
 }
