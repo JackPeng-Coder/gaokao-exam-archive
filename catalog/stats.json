@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 14:10:56",
+ "generated_at": "2026-12-18 14:27:31",
  "total_papers": 3391,
  "years": [
   1952,
@@ -807,19 +807,19 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 37013,
-  "total_pdf_chars": 23656609,
-  "total_pdf_images": 15642,
-  "total_pdf_bytes": 1865291003,
-  "total_docx_bytes": 1024016210,
-  "total_md_bytes": 48373246,
-  "total_bytes": 2937680459,
+  "text_pdf_pages": 37105,
+  "total_pdf_chars": 23667293,
+  "total_pdf_images": 15732,
+  "total_pdf_bytes": 1873746936,
+  "total_docx_bytes": 1030273245,
+  "total_md_bytes": 48385465,
+  "total_bytes": 2952405646,
   "total_pages_actual": 25092
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 37013,
- "total_pdf_chars": 23656609,
- "total_pdf_images": 15642,
+ "text_pdf_pages": 37105,
+ "total_pdf_chars": 23667293,
+ "total_pdf_images": 15732,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
@@ -907,11 +907,11 @@
  "sohu_cells": 1,
  "zxxk_papers": 2,
  "zxxk_cells": 2,
- "image_papers": 3016,
- "page_image_pages": 15642,
- "page_image_asset_files": 15642,
- "page_image_asset_bytes": 943445947,
- "pdf_embedded_images": 15642,
+ "image_papers": 3028,
+ "page_image_pages": 15732,
+ "page_image_asset_files": 15732,
+ "page_image_asset_bytes": 950146596,
+ "pdf_embedded_images": 15732,
  "distinct_texts": 2735,
  "duplicate_text_entries": 656,
  "shared_text_groups": 120,
@@ -996,7 +996,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41453,
+  "link_check_post_audit": 41458,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1006,7 +1006,7 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23656609,
+ "verified_pdf_chars": 23667293,
  "audit_round2": {
   "date": "2026-12-18",
   "cleaned_records": 363,
@@ -1335,5 +1335,31 @@
   "links_checked": 41453,
   "links_broken": 0,
   "source_pdf_bytes": 58319286
+ },
+ "audit_round15": {
+  "date": "2026-12-18",
+  "records": 12,
+  "page_images_added": 90,
+  "asset_bytes_added": 6700649,
+  "image_papers": 3028,
+  "page_image_pages": 15732,
+  "page_image_asset_bytes": 950146596,
+  "totals": {
+   "pdf_pages": 37105,
+   "pdf_chars": 23667293,
+   "pdf_images": 15732,
+   "docx_chars": 18469503,
+   "docx_images": 15732,
+   "md_chars": 18403360,
+   "md_image_refs": 15732,
+   "pdf_bytes": 1873746936,
+   "docx_bytes": 1030273245,
+   "md_bytes": 48385465
+  },
+  "report": "catalog/muque_geo_page_image_additions_r15.csv",
+  "status": "rebuilt and verified with check_one, 0 errors; source text/original pages preserved; MuqueX/gaokao-geography source PDF page images: 12 geography records",
+  "links_checked": 41458,
+  "links_broken": 0,
+  "source_pdf_bytes": 28381897
  }
 }
