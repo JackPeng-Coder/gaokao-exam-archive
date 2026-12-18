@@ -10,16 +10,17 @@
  "links_broken": 0,
  "broken_links": [],
  "totals": {
-  "pdf_bytes": 1667722243,
-  "docx_bytes": 880808240,
-  "md_bytes": 47943548,
-  "pdf_pages": 35082,
-  "pdf_chars": 23393468,
+  "pdf_bytes": 1667597097,
+  "docx_bytes": 880793571,
+  "md_bytes": 47902342,
+  "pdf_pages": 35081,
+  "pdf_chars": 23376771,
   "pdf_images": 13483,
-  "docx_chars": 18370802,
+  "docx_chars": 18354483,
   "docx_images": 13483,
   "docx_tables": 19,
-  "md_chars": 18189306
+  "md_chars": 18175578,
+  "md_image_refs": 13483
  },
  "md_residual_watermark_lines": 0,
  "pdf_image_papers": 2477,
@@ -49,7 +50,7 @@
  "elapsed_sec": 44.7,
  "post_audit": {
   "date": "2026-12-18",
-  "links_checked": 41388,
+  "links_checked": 41401,
   "links_broken": 0,
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
@@ -58,5 +59,32 @@
   "binary_sample_mismatch": 0,
   "pdf_docx_modified": 0,
   "note": "基线产物级校验仍有效；仅 382 个 MD 的 YAML quality_flags 更新并同步 artifact_checksums.csv，PDF/DOCX 未改动。详见 docs/AUDIT.md。"
+ },
+ "post_cleanup": {
+  "date": "2026-12-18",
+  "cleaned_records": 363,
+  "rebuilt_md_docx_pdf": 1089,
+  "removed_chars": 16443,
+  "ocr_watermark_residue_before": 363,
+  "ocr_watermark_residue_after": 0,
+  "artifact_errors": 0,
+  "md_sha256_verified": 3391,
+  "md_sha256_mismatch": 0,
+  "links_checked": 41401,
+  "links_broken": 0,
+  "totals": {
+   "pdf_pages": 35081,
+   "pdf_chars": 23376771,
+   "pdf_images": 13483,
+   "docx_chars": 18354483,
+   "docx_images": 13483,
+   "md_chars": 18175578,
+   "md_image_refs": 13483,
+   "pdf_bytes": 1667597097,
+   "docx_bytes": 880793571,
+   "md_bytes": 47902342,
+   "docx_tables": 19
+  },
+  "sample_note": "363 rebuilt artifacts rechecked with check_one; 3,391 MD hashes verified; 3,028 unchanged PDF/DOCX remain covered by prior full verify and unchanged SHA-256 manifest."
  }
 }

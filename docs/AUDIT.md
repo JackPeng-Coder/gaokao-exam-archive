@@ -17,11 +17,12 @@
 | 页码标记 | 3,391/3,391 条均有 `### 第 1 页` 且页号从 1 连续递增；0 异常 |
 | MD 图片引用 | 13,483 条引用，与目录 `pdf_images` 逐条一致，0 不符 |
 | 既有产物级校验（基线 `05_verify.py`） | 3,391/3,391 PDF/DOCX/MD 通过；产物错误 0；索引链接 41,342 条、失效 0（基线快照） |
-| 审查后相对链接复核 | **41,388 条链接、失效 0 条**（基于审查更新后的目录/文档树与新增文件；覆盖 README、索引、各科 README 与 docs） |
+| 审查后相对链接复核 | **41,401 条链接、失效 0 条**（基于审查更新后的目录/文档树、新增审查/清理文件；覆盖 README、索引、各科 README 与 docs） |
 | 审查补标 | `analysis_version` 8 → **25**；`recalled_version` 7 → **10**；新增 `ocr_watermark_residue` **363** |
-| 审查期间内容改动 | **未改动任何试卷正文或 PDF/DOCX 二进制**；仅更新 382 个 MD 的 YAML `quality_flags` 行及对应哈希/体积（正文、图片引用、PDF/DOCX 均不变） |
+| 审查期间内容改动（第一轮） | **未改动任何试卷正文或 PDF/DOCX 二进制**；仅更新 382 个 MD 的 YAML `quality_flags` 行及对应哈希/体积（正文、图片引用、PDF/DOCX 均不变） |
+| 第二轮水印清理重建（2026-12-18） | 清理 **363 条**正文水印并重建 **1,089 个** MD/DOCX/PDF；`ocr_watermark_residue` 363 → **0**；重建产物用 `05_verify.check_one` 逐条复核 **0 错误**；全量 3,391 个 MD 哈希复核 **0 不符**（见第 9 节与 [`catalog/watermark_cleanup_report.csv`](../catalog/watermark_cleanup_report.csv)） |
 
-**总体判断**：作为「文本可检索 + 原卷页面影像对照」的归档库，目录、三格式产物、哈希与索引整体自洽，覆盖口径与已知缺口披露较充分；但不应声称「100% 收录所有高考卷」或「3,391 份内容互异的独立试卷」。当前主要残余问题为：① 2008–2011 年 109 格及 2026 年等 11 格缺口；② 363 条正文残留 OCR 水印片段（页面影像上的水印亦无法靠文本清洗去除）；③ 914 条目录记录无原卷页面影像（多为补充卷），且 OCR 公式/图表错漏；④ 25 条为解析版或含答案/解析、10 条为回忆整理版，不能当作空白原卷使用。
+**总体判断**：作为「文本可检索 + 原卷页面影像对照」的归档库，目录、三格式产物、哈希与索引整体自洽，覆盖口径与已知缺口披露较充分；但不应声称「100% 收录所有高考卷」或「3,391 份内容互异的独立试卷」。第二轮清理后，当前主要残余问题为：① 2008–2011 年 109 格及 2018–2023/2026 年 11 格缺口；② 来源页面影像上的水印仍无法靠文本清洗去除（409 条 `watermarked_source`）；③ 914 条目录记录无原卷页面影像（多为补充卷），且 OCR 公式/图表错漏，纯文本重排不等于“完美文字版”；④ 25 条为解析版或含答案/解析、10 条为回忆整理版，不能当作空白原卷使用。
 
 ## 2. 审查方法与证据
 
@@ -84,12 +85,14 @@
 - 公众号印记：`众号：雪山学社`、`公众号·晚风2025`、`公众号·海豹智慧`、`公众号·启智物理`、`公众号·智慧物理学习`、`公众号·派哥历史`、`公众号：语文教与学`、`微信公众号 浙教视野`、`微信搜《高三答案公众号》获取全科` 等；
 - 站点/版权印记：`高考资源网`、`21世纪教育网`、`全品高考网`、`菁优网`、`小红书号:…`、`源头学子 http://www.wxckt.cn`、`榆林教学网`、`高考直通车试题免费下载`、2009 上海政治卷的 `www.zhenti.com / www.ckones.com` 前缀等。
 
-**处理决定**：仅在目录/质检报告/`supplements.csv` 补标 `ocr_watermark_residue`，并同步 382 个 MD 的 YAML `quality_flags` 行（正文未动）；**未批量清理正文并重建 363 套 PDF/DOCX**。原因是这些片段已固化在三格式中，彻底清理需重新下载/渲染并推送约 300+ MB 的 354 套带图卷产物，且页面影像上的水印仍无法通过文本清洗去除；在无法重新执行全量 `05_verify.py`（需全部 3.4 GB 二进制在本地）的情况下，贸然重建会削弱现有校验证据链。建议后续以「MD 清理 → 重新生成 PDF/DOCX → 更新 SHA-256 → 全量复验」的独立变更完成。
+**第一轮处理**：补标 `ocr_watermark_residue` 并同步 382 个 MD 的 YAML `quality_flags` 行（当时正文未动）。
+
+**第二轮处理（已完成）**：同日对全部 363 条清理正文并重建 MD/DOCX/PDF（见第 9 节）；`ocr_watermark_residue` 已清零，逐卷记录见 [`catalog/watermark_cleanup_report.csv`](../catalog/watermark_cleanup_report.csv)。页面影像上的水印仍无法通过文本清洗去除，故 `watermarked_source` 409 条保留。
 
 ### 4.4 其他标记
 
 - `title_year_mismatch`：0（审查未发现标题年份与目录年份不一致）。
-- `watermarked_source`：409 条（来源页面/OCR 首页水印；与 `ocr_watermark_residue` 重叠 145 条）。
+- `watermarked_source`：409 条（来源页面/OCR 首页水印；第一轮曾与 `ocr_watermark_residue` 重叠 145 条，第二轮已清除后者的 363 条标记，409 条本身保留）。
 - `source_uncertain` 1 条（`19`，1958 数学安徽）、`region_unknown` 1 条（`14`，1958 数学全国）、`choice_section_note` 1 条（`128`，1978 数学全国）：与基线一致，属历史来源说明。
 - 未发现 YAML 中的 year/subject/area/paper_type/source_url 与 `papers.csv` 不一致（审查开始时 0 条；补标并同步 MD 后仍为 0 条）。
 
@@ -123,13 +126,26 @@
 3. 新增 `catalog/shared_text_groups.csv`（120 组）、`catalog/audit_sample_checks.csv`（41 条抽样证据）、`catalog/audit_corpus_report.json`（语料审查机器结果）。
 4. 更新 `catalog/quality_report.csv`、`catalog/supplements.csv`、`catalog/stats.json`、`catalog/README.md`、`docs/QUALITY.md`、`docs/COVERAGE.md`、`docs/AUDIT.md`、`README.md`、`SOURCES.md`、`indexes/README.md`。
 5. 新增 `tools/06_audit_corpus.py`（只读独立审查脚本），`README.md` 补充口径说明与审查入口。
-6. 未改动任何试卷正文、图片资源或 PDF/DOCX 二进制；基线 `docs/VERIFICATION.md` 的 3×3,391 产物校验结论仍适用，MD 哈希以更新后的 `catalog/artifact_checksums.csv` 为准。审查更新后的相对链接复核为 41,388 条、失效 0 条（`catalog/verification_report.json` 的 `post_audit` 字段）。
+6. 未改动任何试卷正文、图片资源或 PDF/DOCX 二进制；基线 `docs/VERIFICATION.md` 的 3×3,391 产物校验结论仍适用，MD 哈希以更新后的 `catalog/artifact_checksums.csv` 为准。审查更新后的相对链接复核为 41,401 条、失效 0 条（`catalog/verification_report.json` 的 `post_audit` 字段）。
 7. 代码/文档同步：`tools/README.md` 增补 06 审查步骤与后处理说明；`catalog/verification_report.json` 增补 `post_audit` 字段；`tools/06_audit_corpus.py` 为只读审查脚本，可复现 2,735 / 656 / 120 与 363 条水印残留等统计。
 
 ## 8. 残余风险与后续建议
 
-- **高优先级**：清理 363 条正文水印残留并重建对应 MD/DOCX/PDF（建议按年份小批推送，以免单次提交过大）；优先处理 90+ 条 `雪山学社` 与 219 条学科网来源标注。
-- **高优先级**：为补充卷/替换卷补齐原卷页面影像；特别是 2024–2026 年高考直通车、学科网组卷网、人人文库来源的缺图卷，当前文本中化学式/结构式/地图缺失最明显。
+- **已完成（第二轮）**：363 条正文水印残留已于 2026-12-18 第二轮全部清理并重建 MD/DOCX/PDF，`ocr_watermark_residue` 清零；详见第 9 节。
+- **高优先级（剩余）**：为补充卷/替换卷补齐原卷页面影像；特别是 2024–2026 年高考直通车、学科网组卷网、人人文库来源的缺图卷，当前文本中化学式/结构式/地图缺失最明显。
 - **中优先级**：用 DxAThing/Gaokao-Math-Problems-Compilation（LaTeX/TikZ）校对数学公式与插图，用 YLXDXX/gaokao-physics-archive 校对物理；为 1952–2007 年数学/物理补充矢量图或原卷影像。
-- **中优先级**：逐步以可靠来源替换 25 条解析/含解析卷与 10 条回忆版（若获取到空白原卷）；至少为 2008–2011 年 109 格缺口和 2018–2023 上海政治建立逐格跟踪。
+- **中优先级**：逐步以可靠来源替换 25 条解析/含解析卷与 10 条回忆版（若获取到空白原卷）；至少为 2008–2011 年 109 格缺口和 2018–2023 上海政治建立逐格跟踪。不得以简单 OCR 或 AI 生成内容充当缺失原卷文本；如无可靠文本来源，须逐题人工核订编写。
 - **口径**：对外引用时请同时写明「3,391 条目录记录 / 2,735 份不同文本 / 覆盖矩阵 5,181/5,301 格（97.74%）」，避免将目录记录数误解为互异试卷数或将覆盖率误解为全库完整率。
+
+## 9. 第二轮水印清理与三格式重建（2026-12-18）
+
+为落实“清除正文 OCR 水印残留并重建三格式”的后续要求，在第一轮审查与补标之后执行第二轮变更：
+
+1. **范围**：第一轮标记 `ocr_watermark_residue` 的全部 **363 条**记录（145 条同时 `watermarked_source`、218 条仅水印残留；354 条附页面影像、9 条纯文本；覆盖 2,384 个原卷页面影像引用 / 363 套原卷页数合计 2,932 页）。
+2. **正文清理**：以提交 `1d6334b` 的原始 MD 为输入，按保守正则清除 `[来源:学科网…]`、`[来源:Zxxk.Com]`、`雪山学社`、`公众号·晚风2025/海豹智慧/启智物理/智慧物理学习/派哥历史`、`公众号：语文教与学`、`微信公众号 浙教视野`、`微信搜《高三答案公众号》获取全科`、`首发微信公众号《高三答案》`、`高考资源网`、`21世纪教育网`、`全品高考网`、`菁优网`、`小红书号`、`源头学子`、`榆林教学网`、`www.zhenti.com/ckones.com` 等水印片段；正则仅匹配水平空白，**不跨行、不吞并段落换行**。共清理正文约 **16,443 字符**。
+3. **重建产物**：使用 `tools/02_build_text_formats.py`（`textdoc.py`）对 363 条记录重新生成 MD、DOCX、PDF，共 **1,089 个文件**；原卷页面影像仍内嵌/链接，图片引用 13,483 条与 PDF/DOCX 内嵌图片数 13,483 张完全一致。
+4. **标记更新**：从这 363 条记录的 `quality_flags` 中移除 `ocr_watermark_residue`（211 条因此不再有质检标记，其余保留 `watermarked_source`、`analysis_version`、`recalled_version` 或补充来源标记）；同步 `papers.csv`、`quality_report.csv`（仅保留有标记记录）、`supplements.csv`、MD 前置 YAML、`artifact_checksums.csv`、`stats.json`。
+5. **逐卷复验**：用 `tools/05_verify.py` 的 `check_one` 对 363 套重建后的 PDF/DOCX/MD 逐条检查：PDF 可打开/可渲染/可选文本，DOCX 合法 OOXML/正文/页脚，MD 元数据/页码/图片引用/图片存在，**0 错误**；并核对 3,391 个 MD 的 SHA-256 与更新后的 `artifact_checksums.csv`，**3,391/3,391 一致**。`tools/06_audit_corpus.py` 复核结果：`checks {}`（水印残留 0、元数据不符 0、页码异常 0、图片引用不符 0）。
+6. **更新后总量**（`catalog/artifact_checksums.csv` 合计）：文本 PDF 35,081 页 / 23,376,771 字符 / 13,483 张内嵌影像；DOCX 18,354,483 字符 / 13,483 张图片；MD 18,175,578 字符；PDF 1,667,597,097 字节 ≈ 1667.6 MB；DOCX 880,793,571 字节 ≈ 880.8 MB；MD 47,902,342 字节 ≈ 47.9 MB；合计约 2.60 GB（2,596,293,010 字节）。
+7. **可追溯性**：清理前后 MD/PDF/DOCX 的 SHA-256、清理字符数、旧/新 `quality_flags` 逐卷记录于 [`catalog/watermark_cleanup_report.csv`](../catalog/watermark_cleanup_report.csv)；残留检测可用 `tools/06_audit_corpus.py` 复核，三格式重建使用 `tools/02_build_text_formats.py`（`textdoc.py`）。PDF/DOCX 仍为文本重排版（宋体/黑体/楷体子集嵌入），原卷页面影像置于对应页末，不等同于逐页影印或“完美原卷复刻”。
+8. **未改变**：目录条目数（3,391）、不同文本数（2,735）、覆盖矩阵（5,181/5,301）均不变；`watermarked_source` 409 条、`analysis_version` 25 条、`recalled_version` 10 条保持不变。

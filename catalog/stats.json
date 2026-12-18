@@ -738,7 +738,6 @@
   "source_uncertain": 1,
   "choice_section_note": 1,
   "watermarked_source": 409,
-  "ocr_watermark_residue": 363,
   "analysis_version": 25,
   "replaced_source_structured_math": 6,
   "source_structured_latex": 6,
@@ -805,18 +804,18 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 35082,
-  "total_pdf_chars": 23428550,
+  "text_pdf_pages": 35081,
+  "total_pdf_chars": 23376771,
   "total_pdf_images": 13483,
-  "total_pdf_bytes": 1667722243,
-  "total_docx_bytes": 880808240,
-  "total_md_bytes": 47943548,
-  "total_bytes": 2596474031,
+  "total_pdf_bytes": 1667597097,
+  "total_docx_bytes": 880793571,
+  "total_md_bytes": 47902342,
+  "total_bytes": 2596293010,
   "total_pages_actual": 25159
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 35082,
- "total_pdf_chars": 23428550,
+ "text_pdf_pages": 35081,
+ "total_pdf_chars": 23376771,
  "total_pdf_images": 13483,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
@@ -994,7 +993,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41388,
+  "link_check_post_audit": 41401,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1004,5 +1003,28 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23393468
+ "verified_pdf_chars": 23376771,
+ "audit_round2": {
+  "date": "2026-12-18",
+  "cleaned_records": 363,
+  "rebuilt_md_docx_pdf": 363,
+  "watermark_residue_remaining": 0,
+  "totals": {
+   "pdf_pages": 35081,
+   "pdf_chars": 23376771,
+   "pdf_images": 13483,
+   "docx_chars": 18354483,
+   "docx_images": 13483,
+   "md_chars": 18175578,
+   "md_image_refs": 13483,
+   "pdf_bytes": 1667597097,
+   "docx_bytes": 880793571,
+   "md_bytes": 47902342
+  },
+  "removed_chars": 16443,
+  "pdf_pages": 35081,
+  "md_bytes": 47902342,
+  "pdf_bytes": 1667597097,
+  "docx_bytes": 880793571
+ }
 }

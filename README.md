@@ -4,7 +4,7 @@
 >
 > 按「科目 → 年份 → 地区 → 卷种」统一分类；三种格式同源排版，正文为可检索、可编辑文字；2008–2026 年部分基础卷在对应页末附原卷页面影像（`assets/`，PDF/DOCX 内嵌、MD 相对链接），用于对照插图、公式与版式。PDF 嵌入宋体/黑体/楷体，DOCX 可直接编辑，MD 为纯文本源。
 >
-> **口径提示（2026-12-18 独立审查）**：目录共 **3,391 条**归档记录，对应 **2,735 份不同文本**的试卷；另有 **656 条**与同卷文本完全相同的跨省/共用卷副本（原样保留以对应各省目录与覆盖矩阵）。全部 3,391 个 MD 的 SHA-256 与上游清单一致，抽样 41 套 PDF/DOCX/MD 均通过校验；详见 [`docs/AUDIT.md`](docs/AUDIT.md) 与 [`catalog/shared_text_groups.csv`](catalog/shared_text_groups.csv)。
+> **口径提示（2026-12-18 独立审查）**：目录共 **3,391 条**归档记录，对应 **2,735 份不同文本**的试卷；另有 **656 条**与同卷文本完全相同的跨省/共用卷副本（原样保留以对应各省目录与覆盖矩阵）。全部 3,391 个 MD 的 SHA-256 与清单一致，抽样 41 套 PDF/DOCX/MD 均通过校验；同日第二轮已清理 **363 条**正文残留 OCR 水印并重建其 MD/DOCX/PDF（`ocr_watermark_residue` 当前为 **0**），详见 [`docs/AUDIT.md`](docs/AUDIT.md)、[`catalog/watermark_cleanup_report.csv`](catalog/watermark_cleanup_report.csv) 与 [`catalog/shared_text_groups.csv`](catalog/shared_text_groups.csv)。
 
 [![Papers](https://img.shields.io/badge/Papers-3391-blue)](#-数据总览)
 [![Formats](https://img.shields.io/badge/Formats-PDF%20%7C%20DOCX%20%7C%20MD-green)](#-三种格式)
@@ -27,9 +27,9 @@
 | 2008–2026：目录记录 | **2879 条**（九科：语文、数学、英语、物理、化学、生物、政治、历史、地理；其中 **2223 份不同文本** + 656 条共用卷副本） |
 | 1952–2007：历史试卷 | **512 条**（均文本互异；数学 351、物理 157、地理 4） |
 | 本轮补录（原缺口格 + 2006–2007 地理） | **223 套**，填补 **226** 个 2008–2026 覆盖缺口格；另以全国Ⅰ卷共用卷映射填补 **20** 格 |
-| 质检标记（可重叠） | 解析版/含答案与解析 **25** 条 · 回忆/回忆整理 **10** 条 · 文本残留水印 **363** 条 · 来源页面/OCR 水印 **409** 条（详见 [`docs/QUALITY.md`](docs/QUALITY.md)） |
+| 质检标记（可重叠） | 解析版/含答案与解析 **25** 条 · 回忆/回忆整理 **10** 条 · 正文残留 OCR 水印 **0** 条（第二轮已清理 363 条并重建） · 来源页面/OCR 水印 **409** 条（详见 [`docs/QUALITY.md`](docs/QUALITY.md)） |
 | 仓库内文件体积（PDF + DOCX + MD） | 约 2.60 GB |
-| 最后重建 / 独立审查 | 2026-12-17 / **2026-12-18**（[`docs/AUDIT.md`](docs/AUDIT.md)） |
+| 最后重建 / 独立审查 / 水印清理重建 | 2026-12-17 / **2026-12-18**（[`docs/AUDIT.md`](docs/AUDIT.md)）/ **2026-12-18 第二轮** |
 
 ### 各科入口
 
@@ -116,7 +116,7 @@
 | 覆盖范围、缺失格与下一步补全 | [`docs/COVERAGE.md`](docs/COVERAGE.md) |
 | 格式保真度、质检标记与已知问题 | [`docs/QUALITY.md`](docs/QUALITY.md) |
 | 产物校验报告（逐卷检查、SHA-256、索引链接） | [`docs/VERIFICATION.md`](docs/VERIFICATION.md) |
-| 全面独立审查报告（重复文本、残留水印、质检标记复核） | [`docs/AUDIT.md`](docs/AUDIT.md) · [`catalog/shared_text_groups.csv`](catalog/shared_text_groups.csv) |
+| 全面独立审查报告（重复文本、残留水印、质检标记复核） | [`docs/AUDIT.md`](docs/AUDIT.md) · [`catalog/shared_text_groups.csv`](catalog/shared_text_groups.csv) · [`catalog/watermark_cleanup_report.csv`](catalog/watermark_cleanup_report.csv) |
 | 数据来源、转换规则与致谢 | [`SOURCES.md`](SOURCES.md) |
 | 版权与使用声明 | [`NOTICE.md`](NOTICE.md) |
 
@@ -181,8 +181,8 @@ archive/物理/1952/全国/全国卷/
 - **1952–2007**：收录数学 351 套、物理 157 套，以及本轮补充的 **2006–2007 四川/重庆文科综合地理部分 4 套**；其余科目早期试卷在公开开源整理中高度分散，尚未纳入本版本，欢迎按 `SOURCES.md` 第 4 节线索贡献。
 - **答案/评分细则/听力**：当前以完整试卷文本为主，未系统收录答案、评分细则与英语听力音频（MuqueX 地理补充与 deekur 物理文本层中自带的部分答案/解析随文保留）。
 - **原卷页面影像覆盖范围**：目前 2008–2026 年 2477 套 biabwish 基础卷（13483 页）在对应页末附原卷页面灰度影像，用于还原插图、地图、实验装置图、化学结构式与版式；补充卷、被替换文本卷与映射复用卷仍为纯文字重排，这些信息需通过 `source_url` 查看上游原卷。后续将推进补充卷影像与插图裁剪/原位呈现。
-- **质量标记**：自动检测＋2026-12-18 独立复核后，共标记解析版/含答案与解析 **25 条**（`analysis_version`）、回忆/回忆整理 **10 条**（`recalled_version`）、文本中残留 OCR 水印 **363 条**（`ocr_watermark_residue`）、来源页面/OCR 水印 **409 条**（`watermarked_source`）、标题年份与目录年份不一致 **0 条**；全部列入 [`catalog/quality_report.csv`](catalog/quality_report.csv)，详见 [`docs/QUALITY.md`](docs/QUALITY.md) 与 [`docs/AUDIT.md`](docs/AUDIT.md)。这些标记是复核提示，不代表已替换或已核验。补充试卷的来源与 partial/未核验/图版 OCR 等标记见 [`catalog/supplements.csv`](catalog/supplements.csv)。
-- **已替换修复**：已将 2 套原标记为回忆版的试卷（**2024 上海数学**、**2025 福建物理**）替换为 qingshuo 收录的完整文本；将 **8 套原标记为回忆版/误标的试卷**替换为学科网单卷分析试题卡片文本（2025 北京化学、2025 浙江化学、2026 江苏化学、2026 浙江化学、2026 福建生物/新高考全国Ⅰ卷、2026 云南历史/新高考全国Ⅱ卷、2026 福建历史、2026 广西地理/新高考全国Ⅱ卷）；将 **3 套原年份误标的 2021 语文卷**（2021 全国乙卷、2021 新高考全国Ⅱ卷、2021 浙江卷）替换为高考直通车正确年份文本；将 **2020 上海语文**（原文件实为 2019 上海春季语文）替换为教习网预览文本；将 **2011 浙江物理**（原文件实为 2010 浙江理综物理）、**2023 上海历史**、**2023 上海物理**替换为含完整试题的来源文本；将 **2024 上海化学、2024 上海地理、2025 上海化学** 3 套水印 OCR 回忆版替换为高考直通车较清晰的回忆版文本（保留 `recalled_version`，清除 `watermarked_source`）；将 **2019 江西语文、2020 安徽语文** 两个误配本地文件格改为复用新课标全国Ⅰ卷文本；将 **6 套原解析版数学卷**替换为 LaTeX/结构化试题文本。2026-12-18 审查又为 17 条含答案/解析的来源补加 `analysis_version`、为 3 条回忆版补加 `recalled_version`、为 363 条文本水印残留补加 `ocr_watermark_residue`；当前仍需重点复核的解析/含解析卷 25 条、回忆版 10 条（含 2026 上海生物、贵州政治、贵州地理等不完整回忆版），历史遗留问题见 `docs/QUALITY.md`。
+- **质量标记**：自动检测＋2026-12-18 独立复核后，共标记解析版/含答案与解析 **25 条**（`analysis_version`）、回忆/回忆整理 **10 条**（`recalled_version`）、来源页面/OCR 水印 **409 条**（`watermarked_source`）、标题年份与目录年份不一致 **0 条**；原补标的 **363 条** `ocr_watermark_residue` 已于同日第二轮全部清理正文水印并重建三格式，当前残留 **0 条**。全部记录见 [`catalog/quality_report.csv`](catalog/quality_report.csv)、清理明细 [`catalog/watermark_cleanup_report.csv`](catalog/watermark_cleanup_report.csv)，说明见 [`docs/QUALITY.md`](docs/QUALITY.md) 与 [`docs/AUDIT.md`](docs/AUDIT.md)。这些标记是复核提示，不代表已替换或已核验。补充试卷的来源与 partial/未核验/图版 OCR 等标记见 [`catalog/supplements.csv`](catalog/supplements.csv)。
+- **已替换修复**：已将 2 套原标记为回忆版的试卷（**2024 上海数学**、**2025 福建物理**）替换为 qingshuo 收录的完整文本；将 **8 套原标记为回忆版/误标的试卷**替换为学科网单卷分析试题卡片文本（2025 北京化学、2025 浙江化学、2026 江苏化学、2026 浙江化学、2026 福建生物/新高考全国Ⅰ卷、2026 云南历史/新高考全国Ⅱ卷、2026 福建历史、2026 广西地理/新高考全国Ⅱ卷）；将 **3 套原年份误标的 2021 语文卷**（2021 全国乙卷、2021 新高考全国Ⅱ卷、2021 浙江卷）替换为高考直通车正确年份文本；将 **2020 上海语文**（原文件实为 2019 上海春季语文）替换为教习网预览文本；将 **2011 浙江物理**（原文件实为 2010 浙江理综物理）、**2023 上海历史**、**2023 上海物理**替换为含完整试题的来源文本；将 **2024 上海化学、2024 上海地理、2025 上海化学** 3 套水印 OCR 回忆版替换为高考直通车较清晰的回忆版文本（保留 `recalled_version`，清除 `watermarked_source`）；将 **2019 江西语文、2020 安徽语文** 两个误配本地文件格改为复用新课标全国Ⅰ卷文本；将 **6 套原解析版数学卷**替换为 LaTeX/结构化试题文本。2026-12-18 审查又为 17 条含答案/解析的来源补加 `analysis_version`、为 3 条回忆版补加 `recalled_version`、为 363 条文本水印残留补加 `ocr_watermark_residue`；同日第二轮已清理该 363 条正文水印并重建 MD/DOCX/PDF、`ocr_watermark_residue` 清零。当前仍需重点复核的解析/含解析卷 25 条、回忆版 10 条（含 2026 上海生物、贵州政治、贵州地理等不完整回忆版），历史遗留问题见 `docs/QUALITY.md`。
 - **为什么不能声称「百分之百有史以来全部」？** 1966–1976 年高考停招无卷；部分早期地方卷、副题/预选卷、2024–2026 部分选考卷在公开网络中没有可靠完整原卷；1977 年前部分科目原件散佚。本仓库以**可追溯、可复现、尽可能全**为原则，明确列出覆盖矩阵与缺口，并持续补全。
 
 ## 🔍 质检标记速查
@@ -193,7 +193,7 @@ archive/物理/1952/全国/全国卷/
 - `analysis_version`：含「参考答案与试题解析 / 答案与解析 / 解析版」等答案与解析，为解析版或含答案卷而非空白原卷（共 25 条，含本轮复核补标的 17 条补充/替换来源）。
 - `recalled_version`：标题/说明含「回忆（版）」或基于考生回忆整理，非完整官方原卷（共 10 条；本轮复核补标 2023 上海地理、2026 上海地理、2026 上海数学）。
 - `watermarked_source`：上游原卷/OCR 首页出现学科网、雪山学社、微信公众号等水印（共 409 条）。
-- `ocr_watermark_residue`：正文文本中仍残留 `[来源:学科网…]`、`雪山学社`、公众号名等 OCR 水印片段（共 363 条；可清理但会同时出现在已渲染的 PDF/DOCX 文本层，本轮只如实标记、未批量重建，详见 `docs/AUDIT.md`）。
+- `ocr_watermark_residue`：正文文本中仍残留 `[来源:学科网…]`、`雪山学社`、公众号名等 OCR 水印片段；2026-12-18 第二轮已对原 363 条全部清理并重建 MD/DOCX/PDF，当前 **0 条**（清理前后 SHA-256 见 `catalog/watermark_cleanup_report.csv`）。
 - `source_uncertain` / `region_unknown`：历史卷来源存疑或地区不明。
 - `choice_section_note`：历史文件名含选做/文理选做说明。
 - `supplement`：本轮补充试卷（同时带有 `qingshuo_curated` / `muque_verified_full` / `supplement_partial_or_unverified_source` / `pre2008_geo_partial_source` / `jillax_catalog` / `jillax_image_ocr_source` / `gaokzx_catalog` / `gaokzx_image_ocr_source` / `renrendoc_catalog` / `renrendoc_text_source` / `scsqw_catalog` / `scsqw_text_source` / `gztcc_catalog` / `gztcc_text_source` / `gztcc_image_ocr_source` / `zujuan_catalog` / `zujuan_text_source` / `sohu_catalog` / `sohu_text_source` / `zxxk_catalog` / `zxxk_text_source` / `deekur_physics_textlayer` 等来源/质量标记）。
