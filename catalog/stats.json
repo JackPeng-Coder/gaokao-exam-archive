@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 13:56:39",
+ "generated_at": "2026-12-18 14:10:56",
  "total_papers": 3391,
  "years": [
   1952,
@@ -807,19 +807,19 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 36804,
-  "total_pdf_chars": 23629604,
-  "total_pdf_images": 15406,
-  "total_pdf_bytes": 1848724925,
-  "total_docx_bytes": 1011775155,
-  "total_md_bytes": 48331236,
-  "total_bytes": 2908831316,
+  "text_pdf_pages": 37013,
+  "total_pdf_chars": 23656609,
+  "total_pdf_images": 15642,
+  "total_pdf_bytes": 1865291003,
+  "total_docx_bytes": 1024016210,
+  "total_md_bytes": 48373246,
+  "total_bytes": 2937680459,
   "total_pages_actual": 25092
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 36804,
- "total_pdf_chars": 23629604,
- "total_pdf_images": 15406,
+ "text_pdf_pages": 37013,
+ "total_pdf_chars": 23656609,
+ "total_pdf_images": 15642,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
@@ -907,11 +907,11 @@
  "sohu_cells": 1,
  "zxxk_papers": 2,
  "zxxk_cells": 2,
- "image_papers": 2976,
- "page_image_pages": 15406,
- "page_image_asset_files": 15406,
- "page_image_asset_bytes": 930690069,
- "pdf_embedded_images": 15406,
+ "image_papers": 3016,
+ "page_image_pages": 15642,
+ "page_image_asset_files": 15642,
+ "page_image_asset_bytes": 943445947,
+ "pdf_embedded_images": 15642,
  "distinct_texts": 2735,
  "duplicate_text_entries": 656,
  "shared_text_groups": 120,
@@ -996,7 +996,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41448,
+  "link_check_post_audit": 41453,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1006,7 +1006,7 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23629604,
+ "verified_pdf_chars": 23656609,
  "audit_round2": {
   "date": "2026-12-18",
   "cleaned_records": 363,
@@ -1309,5 +1309,31 @@
   "links_checked": 41448,
   "links_broken": 0,
   "source_pdf_bytes": 5462197
+ },
+ "audit_round14": {
+  "date": "2026-12-18",
+  "records": 40,
+  "page_images_added": 236,
+  "asset_bytes_added": 12755878,
+  "image_papers": 3016,
+  "page_image_pages": 15642,
+  "page_image_asset_bytes": 943445947,
+  "totals": {
+   "pdf_pages": 37013,
+   "pdf_chars": 23656609,
+   "pdf_images": 15642,
+   "docx_chars": 18466742,
+   "docx_images": 15642,
+   "md_chars": 18395739,
+   "md_image_refs": 15642,
+   "pdf_bytes": 1865291003,
+   "docx_bytes": 1024016210,
+   "md_bytes": 48373246
+  },
+  "report": "catalog/deekur_physics_page_image_additions_r14.csv",
+  "status": "rebuilt and verified with check_one, 0 errors; source text/original pages preserved; deekur/gaokaophysics source PDF page images: remaining 40 historical physics records (1977 provincial + 9 variants + 2009 national)",
+  "links_checked": 41453,
+  "links_broken": 0,
+  "source_pdf_bytes": 58319286
  }
 }
