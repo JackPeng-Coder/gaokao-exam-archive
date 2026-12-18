@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 14:59:17",
+ "generated_at": "2026-12-18 15:27:24",
  "total_papers": 3391,
  "years": [
   1952,
@@ -807,19 +807,19 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 38952,
-  "total_pdf_chars": 23879197,
-  "total_pdf_images": 17609,
-  "total_pdf_bytes": 2052347443,
-  "total_docx_bytes": 1161778767,
-  "total_md_bytes": 48644949,
-  "total_bytes": 3262771159,
+  "text_pdf_pages": 39096,
+  "total_pdf_chars": 23896932,
+  "total_pdf_images": 17753,
+  "total_pdf_bytes": 2075415637,
+  "total_docx_bytes": 1179217447,
+  "total_md_bytes": 48667281,
+  "total_bytes": 3303300365,
   "total_pages_actual": 25092
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 38952,
- "total_pdf_chars": 23879197,
- "total_pdf_images": 17609,
+ "text_pdf_pages": 39096,
+ "total_pdf_chars": 23896932,
+ "total_pdf_images": 17753,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
@@ -907,11 +907,11 @@
  "sohu_cells": 1,
  "zxxk_papers": 2,
  "zxxk_cells": 2,
- "image_papers": 3221,
- "page_image_pages": 17609,
- "page_image_asset_files": 17609,
- "page_image_asset_bytes": 1092075880,
- "pdf_embedded_images": 17609,
+ "image_papers": 3234,
+ "page_image_pages": 17753,
+ "page_image_asset_files": 17753,
+ "page_image_asset_bytes": 1110470134,
+ "pdf_embedded_images": 17753,
  "distinct_texts": 2735,
  "duplicate_text_entries": 656,
  "shared_text_groups": 120,
@@ -996,7 +996,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41463,
+  "link_check_post_audit": 41468,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1006,7 +1006,7 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23879197,
+ "verified_pdf_chars": 23896932,
  "audit_round2": {
   "date": "2026-12-18",
   "cleaned_records": 363,
@@ -1391,5 +1391,35 @@
   "links_checked": 41463,
   "links_broken": 0,
   "source_pdf_bytes": 61764760
+ },
+ "audit_round17": {
+  "date": "2026-12-18",
+  "records": 13,
+  "page_images_added": 144,
+  "asset_bytes_added": 18394254,
+  "image_papers": 3234,
+  "page_image_pages": 17753,
+  "page_image_asset_bytes": 1110470134,
+  "totals": {
+   "pdf_pages": 39096,
+   "pdf_chars": 23896932,
+   "pdf_images": 17753,
+   "docx_chars": 18516058,
+   "docx_images": 17753,
+   "md_chars": 18572844,
+   "md_image_refs": 17753,
+   "pdf_bytes": 2075415637,
+   "docx_bytes": 1179217447,
+   "md_bytes": 48667281
+  },
+  "report": "catalog/r17_page_image_additions.csv",
+  "source_breakdown": {
+   "Jillax/gaokao-history-papers": 13
+  },
+  "status": "rebuilt and verified with check_one, 0 errors; source text/original pages preserved; 12 Jillax history source PDFs + 1 Jillax history public image-version HTML (9 embedded full-page PNGs transcoded to grayscale JPEG)",
+  "links_checked": 41468,
+  "links_broken": 0,
+  "source_pdf_bytes": 47168945,
+  "source_bytes": 55419486
  }
 }
