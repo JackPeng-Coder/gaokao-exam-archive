@@ -13,6 +13,7 @@
 | `deekur_math_page_image_additions_r9.csv` | 2026-12-18 第九轮 deekur/gaokaomath 历史数学源 PDF 页面影像补入明细（60 条记录、122 页、约 12.4 MB；543–726 KB 档，git 稀疏检出） |
 | `deekur_math_page_image_additions_r10.csv` | 2026-12-18 第十轮 deekur/gaokaomath 历史数学源 PDF 页面影像补入明细（27 条记录、139 页、约 8.2 MB；726 KB–4.00 MB 档，Git Blobs API；历史数学 331/351，剩余 20 套） |
 | `deekur_math_page_image_additions_r11.csv` | 2026-12-18 第十一轮 deekur/gaokaomath 历史数学源 PDF 页面影像补入明细（13 条记录、97 页、约 6.5 MB；大档，Git Blobs API；历史数学 344/351，剩余 7 套） |
+| `deekur_math_page_image_additions_r12.csv` | 2026-12-18 第十二轮 deekur/gaokaomath 历史数学源 PDF 页面影像补入明细（6 条记录、37 页、约 3.7 MB；4.75–7.29 MB 档，Git Blobs API；历史数学 350/351，剩 seq 94 一套） |
 | `coverage_matrix.csv` | 上游 biabwish 2008–2026 年「年份 × 科目 × 地区」覆盖矩阵（5,301 行，含状态/范围/卷型/建议路径） |
 | `missing_or_partial.csv` | 剩余缺失/占位格清单（120 行：missing 116、placeholder 4；原始上游 364 行，本轮补全后剩余） |
 | `summary_by_year_subject.csv` | 上游按年份×科目汇总的应覆盖/已覆盖/缺失格数 |
@@ -21,7 +22,7 @@
 | `common_mappings.csv` | 共用全国卷文本映射到省级缺口格的记录（20 格） |
 | `quality_report.csv` | 带质检标记的目录记录清单（含 2026-12-18 复核补标） |
 | `supplements.csv` | 本轮补全的 223 条补充试卷记录（对应缺口格、来源、标记、三格式路径） |
-| `artifact_checksums.csv` | 3,391 条记录的 PDF/DOCX/MD 页数、字符数、体积与 SHA-256（2026-12-18 第二轮水印清理、第三至十一轮物理/数学补图与替换后逐条重建校验并更新） |
+| `artifact_checksums.csv` | 3,391 条记录的 PDF/DOCX/MD 页数、字符数、体积与 SHA-256（2026-12-18 第二轮水印清理、第三至十二轮物理/数学补图与替换后逐条重建校验并更新） |
 | `verification_report.json` | `tools/05_verify.py` 的机器可读校验结果 |
 | `stats.json` | 汇总统计（年份、科目、地区、来源、构建大小、质检计数、去重口径与审查摘要） |
 
@@ -31,10 +32,10 @@
 - `text_fingerprint`：去掉空白、标点、图片链接与 Markdown 标记后的规范化正文 SHA-1 前 12 位；`same_text_as`：若与另一条记录正文完全相同，填写该组中序号最小记录的 `seq`，否则为空。3,391 条记录去重后为 **2,735** 份不同文本（656 条共用卷副本，120 组）。
 - `pdf_mode`：`text_rewrite`（由文本 blocks 排版生成的可检索文本 PDF，当前全部记录；部分记录页末内嵌原卷页面影像）。
 - `docx_mode`：`text_rewrite`（由同一文本源生成的可编辑 DOCX，当前全部记录；部分记录页末内嵌原卷页面影像）。
-- `text_pdf_pages` / `pdf_chars` / `pdf_images`：构建时的文本 PDF 排版页数、可提取字符数、内嵌原卷页面影像数（无页面影像的记录为 0）；`artifact_checksums.csv` 为复核时重新打开 PDF 统计的结果，`pdf_chars` 合计 23,624,464 字符（第十一轮历史数学源 PDF 页面影像补全后；`pdf_images` 合计 15,362 张）。
+- `text_pdf_pages` / `pdf_chars` / `pdf_images`：构建时的文本 PDF 排版页数、可提取字符数、内嵌原卷页面影像数（无页面影像的记录为 0）；`artifact_checksums.csv` 为复核时重新打开 PDF 统计的结果，`pdf_chars` 合计 23,628,830 字符（第十二轮历史数学源 PDF 页面影像补全后；`pdf_images` 合计 15,399 张）。
 - `md_ocr`：文本来源。`pypdf` / `rapidocr`（2008–2026 上游 OCR）、`pymupdf`（历史卷文本层）、`pymupdf+rapidocr`（含 1977 等历史纯扫描卷 OCR）、`pymupdf-textlayer`，以及补充来源的 `html-text` / `structured-yaml` / `renrendoc-preview-text` / `latex-markdown` / `structured-json-latex` / `docx-text`。
 - `built` / `text_built`：三格式是否已生成并通过产物级校验。
 
-> 2026-12-18 第一轮独立审查校验了全部 3,391 个 MD 的 SHA-256（0 不符），并抽样 41 套 PDF/DOCX/MD（0 不符）；第二轮清理 363 条正文水印并重建其 1,089 个文件，用 `05_verify.check_one` 逐条复核 0 错误，全部 MD 哈希复核 3,391/3,391 一致；第三轮将 2023 上海物理替换为 YLXDXX 学生版并新增 6 页页面影像；第四轮为 29 条物理记录新增 188 页 YLXDXX/web.crsnet.cn 学生版页面影像；第五轮为 118 条 1952–2007 历史物理记录新增 681 页学生版重排版对照影像（均用 `05_verify.check_one` 逐条复核 0 错误；含影像记录 2,625 条 / 14,358 页 / 约 850.0 MB，无影像记录 766 条）。第六轮为 73 条 1952–2007 历史数学记录新增 321 页 deekur/gaokaomath 源 PDF 页面影像（约 19.3 MB，`check_one` 逐条复核 0 错误；含影像记录 2,698 条 / 14,679 页 / 约 869.3 MB，无影像记录 693 条）。第七轮再为 51 条历史数学记录新增 98 页源 PDF 页面影像（约 8.6 MB，`check_one` 逐条复核 0 错误；含影像记录 2,749 条 / 14,777 页 / 约 877.9 MB，无影像记录 642 条）。第八轮再为 120 条历史数学记录新增 227 页源 PDF 页面影像（约 21.8 MB，`check_one` 逐条复核 0 错误；含影像记录 2,869 条 / 15,004 页 / 约 899.6 MB，无影像记录 522 条）。第九轮再为 60 条历史数学记录新增 122 页源 PDF 页面影像（约 12.4 MB，`check_one` 逐条复核 0 错误；含影像记录 2,929 条 / 15,126 页 / 约 912.0 MB，无影像记录 462 条）。第十一轮再为 13 条历史数学记录新增 97 页源 PDF 页面影像（约 6.5 MB，`check_one` 逐条复核 0 错误；含影像记录 2,969 条 / 15,362 页 / 约 926.7 MB，无影像记录 422 条；历史数学 344/351，剩余 7 套）。报告见 [`docs/AUDIT.md`](../docs/AUDIT.md) 及 `catalog/deekur_math_page_image_additions*.csv`（含 `_r7`…`_r11`）。
+> 2026-12-18 第一轮独立审查校验了全部 3,391 个 MD 的 SHA-256（0 不符），并抽样 41 套 PDF/DOCX/MD（0 不符）；第二轮清理 363 条正文水印并重建其 1,089 个文件，用 `05_verify.check_one` 逐条复核 0 错误，全部 MD 哈希复核 3,391/3,391 一致；第三轮将 2023 上海物理替换为 YLXDXX 学生版并新增 6 页页面影像；第四轮为 29 条物理记录新增 188 页 YLXDXX/web.crsnet.cn 学生版页面影像；第五轮为 118 条 1952–2007 历史物理记录新增 681 页学生版重排版对照影像（均用 `05_verify.check_one` 逐条复核 0 错误；含影像记录 2,625 条 / 14,358 页 / 约 850.0 MB，无影像记录 766 条）。第六轮为 73 条 1952–2007 历史数学记录新增 321 页 deekur/gaokaomath 源 PDF 页面影像（约 19.3 MB，`check_one` 逐条复核 0 错误；含影像记录 2,698 条 / 14,679 页 / 约 869.3 MB，无影像记录 693 条）。第七轮再为 51 条历史数学记录新增 98 页源 PDF 页面影像（约 8.6 MB，`check_one` 逐条复核 0 错误；含影像记录 2,749 条 / 14,777 页 / 约 877.9 MB，无影像记录 642 条）。第八轮再为 120 条历史数学记录新增 227 页源 PDF 页面影像（约 21.8 MB，`check_one` 逐条复核 0 错误；含影像记录 2,869 条 / 15,004 页 / 约 899.6 MB，无影像记录 522 条）。第九轮再为 60 条历史数学记录新增 122 页源 PDF 页面影像（约 12.4 MB，`check_one` 逐条复核 0 错误；含影像记录 2,929 条 / 15,126 页 / 约 912.0 MB，无影像记录 462 条）。第十二轮再为 6 条历史数学记录新增 37 页源 PDF 页面影像（约 3.7 MB，`check_one` 逐条复核 0 错误；含影像记录 2,975 条 / 15,399 页 / 约 930.3 MB，无影像记录 416 条；历史数学 350/351，仅余 seq 94 一套）。报告见 [`docs/AUDIT.md`](../docs/AUDIT.md) 及 `catalog/deekur_math_page_image_additions*.csv`（含 `_r7`…`_r12`）。
 
 许可与来源：见 [`SOURCES.md`](../SOURCES.md) 与 [`NOTICE.md`](../NOTICE.md)。

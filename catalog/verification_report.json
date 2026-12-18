@@ -6,21 +6,21 @@
  "md_ok": 3391,
  "artifact_errors": 0,
  "error_details": [],
- "links_checked": 41438,
+ "links_checked": 41443,
  "links_broken": 0,
  "broken_links": [],
  "totals": {
-  "pdf_bytes": 1843599572,
-  "docx_bytes": 1007794433,
-  "md_bytes": 48323586,
-  "pdf_pages": 36761,
-  "pdf_chars": 23624464,
-  "pdf_images": 15362,
-  "docx_chars": 18455907,
-  "docx_images": 15362,
+  "pdf_bytes": 1848274857,
+  "docx_bytes": 1011429459,
+  "md_bytes": 48330132,
+  "pdf_pages": 36797,
+  "pdf_chars": 23628830,
+  "pdf_images": 15399,
+  "docx_chars": 18457257,
+  "docx_images": 15399,
   "docx_tables": 19,
-  "md_chars": 18370091,
-  "md_image_refs": 15362
+  "md_chars": 18373371,
+  "md_image_refs": 15399
  },
  "md_residual_watermark_lines": 0,
  "pdf_image_papers": 2477,
@@ -50,7 +50,7 @@
  "elapsed_sec": 44.7,
  "post_audit": {
   "date": "2026-12-18",
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0,
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
@@ -70,7 +70,7 @@
   "artifact_errors": 0,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0,
   "totals": {
    "pdf_pages": 35081,
@@ -111,7 +111,7 @@
    "md_bytes": 47888434,
    "docx_tables": 19
   },
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0
  },
  "post_round4": {
@@ -139,7 +139,7 @@
   "page_image_pages": 14358,
   "page_image_asset_bytes": 849951245,
   "check_one_errors": 0,
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0,
   "report": "catalog/crs_history_page_image_additions.csv",
   "note": "1952-2007 history physics student-edition re-typeset reference images appended at end of MD; original OCR text and original_pages kept"
@@ -157,7 +157,7 @@
   "page_image_pages": 14679,
   "page_image_asset_bytes": 869283011,
   "check_one_errors": 0,
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions.csv",
   "note": "73/84 selected deekur/gaokaomath source PDFs <=500KB rendered at 100 dpi JPEG q60; original text and pages kept"
@@ -172,7 +172,7 @@
   "page_image_pages": 14777,
   "page_image_asset_bytes": 877874913,
   "check_one_errors": 0,
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r7.csv"
  },
@@ -186,7 +186,7 @@
   "page_image_pages": 15004,
   "page_image_asset_bytes": 899640158,
   "check_one_errors": 0,
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r8.csv"
  },
@@ -200,7 +200,7 @@
   "page_image_pages": 15126,
   "page_image_asset_bytes": 911995406,
   "check_one_errors": 0,
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r9.csv"
  },
@@ -214,7 +214,7 @@
   "page_image_pages": 15265,
   "page_image_asset_bytes": 920224180,
   "check_one_errors": 0,
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r10.csv",
   "note": "27 of remaining 47 large math source PDFs fetched via Git Blobs API; 20 PDFs (~94.8 MB) remain for subsequent batches"
@@ -229,11 +229,28 @@
   "page_image_pages": 15362,
   "page_image_asset_bytes": 926694383,
   "check_one_errors": 0,
-  "links_checked": 41438,
+  "links_checked": 41443,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r11.csv",
   "note": "13 of remaining 20 large math source PDFs fetched via Git Blobs API in this round; 7 largest PDFs (~40.3 MB, up to 7.29 MB) remain for next batch",
   "remaining_after": 7,
   "remaining_bytes": 40264876
+ },
+ "post_round12": {
+  "date": "2026-12-18",
+  "records": 6,
+  "page_images_added": 37,
+  "asset_bytes_added": 3651456,
+  "source_pdf_bytes": 34802679,
+  "image_papers": 2975,
+  "page_image_pages": 15399,
+  "page_image_asset_bytes": 930345839,
+  "check_one_errors": 0,
+  "links_checked": 41443,
+  "links_broken": 0,
+  "report": "catalog/deekur_math_page_image_additions_r12.csv",
+  "note": "6 of final 7 largest math source PDFs fetched via Git Blobs API; seq 94 (1977 Shaanxi, 5.46 MB) still pending",
+  "remaining_after": 1,
+  "remaining_bytes": 5462197
  }
 }

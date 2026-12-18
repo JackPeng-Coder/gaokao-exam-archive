@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 13:28:16",
+ "generated_at": "2026-12-18 13:48:52",
  "total_papers": 3391,
  "years": [
   1952,
@@ -807,19 +807,19 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 36761,
-  "total_pdf_chars": 23624464,
-  "total_pdf_images": 15362,
-  "total_pdf_bytes": 1843599572,
-  "total_docx_bytes": 1007794433,
-  "total_md_bytes": 48323586,
-  "total_bytes": 2899717591,
+  "text_pdf_pages": 36797,
+  "total_pdf_chars": 23628830,
+  "total_pdf_images": 15399,
+  "total_pdf_bytes": 1848274857,
+  "total_docx_bytes": 1011429459,
+  "total_md_bytes": 48330132,
+  "total_bytes": 2908034448,
   "total_pages_actual": 25092
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 36761,
- "total_pdf_chars": 23624464,
- "total_pdf_images": 15362,
+ "text_pdf_pages": 36797,
+ "total_pdf_chars": 23628830,
+ "total_pdf_images": 15399,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
@@ -907,11 +907,11 @@
  "sohu_cells": 1,
  "zxxk_papers": 2,
  "zxxk_cells": 2,
- "image_papers": 2969,
- "page_image_pages": 15362,
- "page_image_asset_files": 15362,
- "page_image_asset_bytes": 926694383,
- "pdf_embedded_images": 15362,
+ "image_papers": 2975,
+ "page_image_pages": 15399,
+ "page_image_asset_files": 15399,
+ "page_image_asset_bytes": 930345839,
+ "pdf_embedded_images": 15399,
  "distinct_texts": 2735,
  "duplicate_text_entries": 656,
  "shared_text_groups": 120,
@@ -996,7 +996,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41438,
+  "link_check_post_audit": 41443,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1006,7 +1006,7 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23624464,
+ "verified_pdf_chars": 23628830,
  "audit_round2": {
   "date": "2026-12-18",
   "cleaned_records": 363,
@@ -1255,5 +1255,33 @@
   "source_pdf_bytes": 54559234,
   "remaining_after": 7,
   "remaining_bytes": 40264876
+ },
+ "audit_round12": {
+  "date": "2026-12-18",
+  "records": 6,
+  "page_images_added": 37,
+  "asset_bytes_added": 3651456,
+  "image_papers": 2975,
+  "page_image_pages": 15399,
+  "page_image_asset_bytes": 930345839,
+  "totals": {
+   "pdf_pages": 36797,
+   "pdf_chars": 23628830,
+   "pdf_images": 15399,
+   "docx_chars": 18457257,
+   "docx_images": 15399,
+   "md_chars": 18373371,
+   "md_image_refs": 15399,
+   "pdf_bytes": 1848274857,
+   "docx_bytes": 1011429459,
+   "md_bytes": 48330132
+  },
+  "report": "catalog/deekur_math_page_image_additions_r12.csv",
+  "status": "rebuilt and verified with check_one, 0 errors; source text/original pages preserved; 6 of final 7 largest math PDFs fetched via Git Blobs API; seq 94 pending",
+  "links_checked": 41443,
+  "links_broken": 0,
+  "source_pdf_bytes": 34802679,
+  "remaining_after": 1,
+  "remaining_bytes": 5462197
  }
 }
