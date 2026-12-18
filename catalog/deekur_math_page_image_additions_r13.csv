@@ -1,0 +1,2 @@
+﻿seq,year,area,paper_type,slug,source_url,repo_path,page_images,orig_pages,asset_bytes,pdf_pages,md_sha256,pdf_sha256,docx_sha256,status
+94,1977,陕西,陕西卷,1977_数学_陕西卷,https://github.com/deekur/gaokaomath/blob/main/普通高考/1977/1977陕西.pdf,普通高考/1977/1977陕西.pdf,7,7,344230,9,84ea367bd38a55802635779f36d9b4f1348e93eb14b5257608cb047a52c63891,6511ec41c453785b8031049dfd3775031af29f164e50eec44f76df43097d3579,dda64d0e76e8145cb69f8df96a31e2f790b1198295a97c1df3114b8c8ec0bae3,verified

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 13:48:52",
+ "generated_at": "2026-12-18 13:56:39",
  "total_papers": 3391,
  "years": [
   1952,
@@ -807,19 +807,19 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 36797,
-  "total_pdf_chars": 23628830,
-  "total_pdf_images": 15399,
-  "total_pdf_bytes": 1848274857,
-  "total_docx_bytes": 1011429459,
-  "total_md_bytes": 48330132,
-  "total_bytes": 2908034448,
+  "text_pdf_pages": 36804,
+  "total_pdf_chars": 23629604,
+  "total_pdf_images": 15406,
+  "total_pdf_bytes": 1848724925,
+  "total_docx_bytes": 1011775155,
+  "total_md_bytes": 48331236,
+  "total_bytes": 2908831316,
   "total_pages_actual": 25092
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 36797,
- "total_pdf_chars": 23628830,
- "total_pdf_images": 15399,
+ "text_pdf_pages": 36804,
+ "total_pdf_chars": 23629604,
+ "total_pdf_images": 15406,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
@@ -907,11 +907,11 @@
  "sohu_cells": 1,
  "zxxk_papers": 2,
  "zxxk_cells": 2,
- "image_papers": 2975,
- "page_image_pages": 15399,
- "page_image_asset_files": 15399,
- "page_image_asset_bytes": 930345839,
- "pdf_embedded_images": 15399,
+ "image_papers": 2976,
+ "page_image_pages": 15406,
+ "page_image_asset_files": 15406,
+ "page_image_asset_bytes": 930690069,
+ "pdf_embedded_images": 15406,
  "distinct_texts": 2735,
  "duplicate_text_entries": 656,
  "shared_text_groups": 120,
@@ -996,7 +996,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41443,
+  "link_check_post_audit": 41448,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1006,7 +1006,7 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23628830,
+ "verified_pdf_chars": 23629604,
  "audit_round2": {
   "date": "2026-12-18",
   "cleaned_records": 363,
@@ -1283,5 +1283,31 @@
   "source_pdf_bytes": 34802679,
   "remaining_after": 1,
   "remaining_bytes": 5462197
+ },
+ "audit_round13": {
+  "date": "2026-12-18",
+  "records": 1,
+  "page_images_added": 7,
+  "asset_bytes_added": 344230,
+  "image_papers": 2976,
+  "page_image_pages": 15406,
+  "page_image_asset_bytes": 930690069,
+  "totals": {
+   "pdf_pages": 36804,
+   "pdf_chars": 23629604,
+   "pdf_images": 15406,
+   "docx_chars": 18457480,
+   "docx_images": 15406,
+   "md_chars": 18373938,
+   "md_image_refs": 15406,
+   "pdf_bytes": 1848724925,
+   "docx_bytes": 1011775155,
+   "md_bytes": 48331236
+  },
+  "report": "catalog/deekur_math_page_image_additions_r13.csv",
+  "status": "rebuilt and verified with check_one, 0 errors; source text/original pages preserved; deekur/gaokaomath source PDF page images batch 8 HTTP Range chunked download of final seq 94 (1977 Shaanxi, 5.46MB); completes 351/351 historical math",
+  "links_checked": 41448,
+  "links_broken": 0,
+  "source_pdf_bytes": 34802679
  }
 }
