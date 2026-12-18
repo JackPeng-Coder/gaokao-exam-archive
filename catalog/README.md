@@ -6,6 +6,7 @@
 | `shared_text_groups.csv` | 正文规范化后完全相同的试卷分组（120 组、776 条记录、656 条重复副本）：`text_fingerprint,group_size,representative_seq,member_seqs,year,subject,member_entries,note` |
 | `watermark_cleanup_report.csv` | 2026-12-18 第二轮正文水印清理与重建明细（363 条，含清除字符数、旧/新标记、清理前后 MD/PDF/DOCX 的 SHA-256） |
 | `crs_page_image_additions.csv` | 2026-12-18 第四轮 web.crsnet.cn / YLXDXX 学生版物理页面影像补入明细（29 条记录、188 页，含来源 URL、页数、体积与新 SHA-256） |
+| `crs_history_page_image_additions.csv` | 2026-12-18 第五轮 web.crsnet.cn / YLXDXX 学生版历史物理重排版对照影像补入明细（118 条记录、681 页、约 46.8 MB，含来源 URL、原卷/学生版页数、体积与新 SHA-256） |
 | `coverage_matrix.csv` | 上游 biabwish 2008–2026 年「年份 × 科目 × 地区」覆盖矩阵（5,301 行，含状态/范围/卷型/建议路径） |
 | `missing_or_partial.csv` | 剩余缺失/占位格清单（120 行：missing 116、placeholder 4；原始上游 364 行，本轮补全后剩余） |
 | `summary_by_year_subject.csv` | 上游按年份×科目汇总的应覆盖/已覆盖/缺失格数 |
@@ -14,7 +15,7 @@
 | `common_mappings.csv` | 共用全国卷文本映射到省级缺口格的记录（20 格） |
 | `quality_report.csv` | 带质检标记的目录记录清单（含 2026-12-18 复核补标） |
 | `supplements.csv` | 本轮补全的 223 条补充试卷记录（对应缺口格、来源、标记、三格式路径） |
-| `artifact_checksums.csv` | 3,391 条记录的 PDF/DOCX/MD 页数、字符数、体积与 SHA-256（2026-12-18 第二轮水印清理后对 363 套重建产物逐条重新校验并更新） |
+| `artifact_checksums.csv` | 3,391 条记录的 PDF/DOCX/MD 页数、字符数、体积与 SHA-256（2026-12-18 第二轮水印清理、第三至五轮物理补图/替换后逐条重建校验并更新） |
 | `verification_report.json` | `tools/05_verify.py` 的机器可读校验结果 |
 | `stats.json` | 汇总统计（年份、科目、地区、来源、构建大小、质检计数、去重口径与审查摘要） |
 
@@ -24,10 +25,10 @@
 - `text_fingerprint`：去掉空白、标点、图片链接与 Markdown 标记后的规范化正文 SHA-1 前 12 位；`same_text_as`：若与另一条记录正文完全相同，填写该组中序号最小记录的 `seq`，否则为空。3,391 条记录去重后为 **2,735** 份不同文本（656 条共用卷副本，120 组）。
 - `pdf_mode`：`text_rewrite`（由文本 blocks 排版生成的可检索文本 PDF，当前全部记录；部分记录页末内嵌原卷页面影像）。
 - `docx_mode`：`text_rewrite`（由同一文本源生成的可编辑 DOCX，当前全部记录；部分记录页末内嵌原卷页面影像）。
-- `text_pdf_pages` / `pdf_chars` / `pdf_images`：构建时的文本 PDF 排版页数、可提取字符数、内嵌原卷页面影像数（无页面影像的记录为 0）；`artifact_checksums.csv` 为复核时重新打开 PDF 统计的结果，`pdf_chars` 合计 23,391,716 字符（第四轮物理页面影像补全后）。
+- `text_pdf_pages` / `pdf_chars` / `pdf_images`：构建时的文本 PDF 排版页数、可提取字符数、内嵌原卷页面影像数（无页面影像的记录为 0）；`artifact_checksums.csv` 为复核时重新打开 PDF 统计的结果，`pdf_chars` 合计 23,476,593 字符（第五轮历史物理重排对照影像补全后；`pdf_images` 合计 14,358 张）。
 - `md_ocr`：文本来源。`pypdf` / `rapidocr`（2008–2026 上游 OCR）、`pymupdf`（历史卷文本层）、`pymupdf+rapidocr`（含 1977 等历史纯扫描卷 OCR）、`pymupdf-textlayer`，以及补充来源的 `html-text` / `structured-yaml` / `renrendoc-preview-text` / `latex-markdown` / `structured-json-latex` / `docx-text`。
 - `built` / `text_built`：三格式是否已生成并通过产物级校验。
 
-> 2026-12-18 第一轮独立审查校验了全部 3,391 个 MD 的 SHA-256（0 不符），并抽样 41 套 PDF/DOCX/MD（0 不符）；第二轮清理 363 条正文水印并重建其 1,089 个文件，用 `05_verify.check_one` 逐条复核 0 错误，全部 MD 哈希复核 3,391/3,391 一致；第三轮将 2023 上海物理替换为 YLXDXX 学生版并新增 6 页页面影像；第四轮为 29 条物理记录新增 188 页 YLXDXX/web.crsnet.cn 学生版页面影像（均用 `05_verify.check_one` 逐条复核 0 错误）。报告见 [`docs/AUDIT.md`](../docs/AUDIT.md)。
+> 2026-12-18 第一轮独立审查校验了全部 3,391 个 MD 的 SHA-256（0 不符），并抽样 41 套 PDF/DOCX/MD（0 不符）；第二轮清理 363 条正文水印并重建其 1,089 个文件，用 `05_verify.check_one` 逐条复核 0 错误，全部 MD 哈希复核 3,391/3,391 一致；第三轮将 2023 上海物理替换为 YLXDXX 学生版并新增 6 页页面影像；第四轮为 29 条物理记录新增 188 页 YLXDXX/web.crsnet.cn 学生版页面影像；第五轮为 118 条 1952–2007 历史物理记录新增 681 页学生版重排版对照影像（均用 `05_verify.check_one` 逐条复核 0 错误；含影像记录 2,625 条 / 14,358 页 / 约 850.0 MB，无影像记录 766 条）。报告见 [`docs/AUDIT.md`](../docs/AUDIT.md) 与 [`catalog/crs_history_page_image_additions.csv`](crs_history_page_image_additions.csv)。
 
 许可与来源：见 [`SOURCES.md`](../SOURCES.md) 与 [`NOTICE.md`](../NOTICE.md)。
