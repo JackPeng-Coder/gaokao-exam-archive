@@ -1221,9 +1221,11 @@
    "md_bytes": 48307942
   },
   "report": "catalog/deekur_math_page_image_additions_r10.csv",
-  "status": "rebuilt and verified with check_one, 0 errors; source text/original pages preserved; deekur/gaokaomath source PDF page images batch 5 via sparse partial clone (remaining 47 math PDFs 726KB-7.29MB)",
+  "status": "rebuilt and verified with check_one, 0 errors; source text/original pages preserved; 27 of remaining 47 large deekur/gaokaomath PDFs fetched via Git Blobs API",
   "links_checked": 41433,
   "links_broken": 0,
-  "source_pdf_bytes": 62281330
+  "source_pdf_bytes": 62281330,
+  "remaining_after": 20,
+  "remaining_bytes": 94824110
  }
 }
