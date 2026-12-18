@@ -6,21 +6,21 @@
  "md_ok": 3391,
  "artifact_errors": 0,
  "error_details": [],
- "links_checked": 41478,
+ "links_checked": 41483,
  "links_broken": 0,
  "broken_links": [],
  "totals": {
-  "pdf_bytes": 2155574808,
-  "docx_bytes": 1238711212,
-  "md_bytes": 48768578,
-  "pdf_pages": 39865,
-  "pdf_chars": 23965452,
-  "pdf_images": 18522,
-  "docx_chars": 18526192,
-  "docx_images": 18522,
+  "pdf_bytes": 2157387005,
+  "docx_bytes": 1240065973,
+  "md_bytes": 48770580,
+  "pdf_pages": 39880,
+  "pdf_chars": 23966775,
+  "pdf_images": 18536,
+  "docx_chars": 18526427,
+  "docx_images": 18536,
   "docx_tables": 19,
-  "md_chars": 18620355,
-  "md_image_refs": 18522
+  "md_chars": 18621303,
+  "md_image_refs": 18536
  },
  "md_residual_watermark_lines": 0,
  "pdf_image_papers": 2477,
@@ -50,7 +50,7 @@
  "elapsed_sec": 44.7,
  "post_audit": {
   "date": "2026-12-18",
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
@@ -70,7 +70,7 @@
   "artifact_errors": 0,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "totals": {
    "pdf_pages": 35081,
@@ -111,7 +111,7 @@
    "md_bytes": 47888434,
    "docx_tables": 19
   },
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0
  },
  "post_round4": {
@@ -139,7 +139,7 @@
   "page_image_pages": 14358,
   "page_image_asset_bytes": 849951245,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/crs_history_page_image_additions.csv",
   "note": "1952-2007 history physics student-edition re-typeset reference images appended at end of MD; original OCR text and original_pages kept"
@@ -157,7 +157,7 @@
   "page_image_pages": 14679,
   "page_image_asset_bytes": 869283011,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions.csv",
   "note": "73/84 selected deekur/gaokaomath source PDFs <=500KB rendered at 100 dpi JPEG q60; original text and pages kept"
@@ -172,7 +172,7 @@
   "page_image_pages": 14777,
   "page_image_asset_bytes": 877874913,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r7.csv"
  },
@@ -186,7 +186,7 @@
   "page_image_pages": 15004,
   "page_image_asset_bytes": 899640158,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r8.csv"
  },
@@ -200,7 +200,7 @@
   "page_image_pages": 15126,
   "page_image_asset_bytes": 911995406,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r9.csv"
  },
@@ -214,7 +214,7 @@
   "page_image_pages": 15265,
   "page_image_asset_bytes": 920224180,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r10.csv",
   "note": "27 of remaining 47 large math source PDFs fetched via Git Blobs API; 20 PDFs (~94.8 MB) remain for subsequent batches"
@@ -229,7 +229,7 @@
   "page_image_pages": 15362,
   "page_image_asset_bytes": 926694383,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r11.csv",
   "note": "13 of remaining 20 large math source PDFs fetched via Git Blobs API in this round; 7 largest PDFs (~40.3 MB, up to 7.29 MB) remain for next batch",
@@ -246,7 +246,7 @@
   "page_image_pages": 15399,
   "page_image_asset_bytes": 930345839,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r12.csv",
   "note": "6 of final 7 largest math source PDFs fetched via Git Blobs API; seq 94 (1977 Shaanxi, 5.46 MB) still pending",
@@ -263,7 +263,7 @@
   "page_image_pages": 15406,
   "page_image_asset_bytes": 930690069,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r13.csv",
   "note": "final seq 94 fetched via HTTP Range chunks; all 351 1952-2007 math records now have source-PDF page images"
@@ -278,7 +278,7 @@
   "page_image_pages": 15642,
   "page_image_asset_bytes": 943445947,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/deekur_physics_page_image_additions_r14.csv",
   "note": "remaining 40 historical physics source PDFs fetched via Git Blobs API; all 40 no-image physics records now have source-PDF page images"
@@ -293,7 +293,7 @@
   "page_image_pages": 15732,
   "page_image_asset_bytes": 950146596,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/muque_geo_page_image_additions_r15.csv",
   "note": "12 geography source PDFs from MuqueX/gaokao-geography fetched via Git Blobs API and rendered to page images"
@@ -308,7 +308,7 @@
   "page_image_pages": 17609,
   "page_image_asset_bytes": 1092075880,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/r16_page_image_additions.csv",
   "note": "158 biabwish no-image source PDFs + 35 qingshuo math source PDFs fetched and rendered to page images"
@@ -324,7 +324,7 @@
   "page_image_pages": 17753,
   "page_image_asset_bytes": 1110470134,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/r17_page_image_additions.csv",
   "note": "12 Jillax history source PDFs + 1 Jillax public image-version HTML with 9 embedded full-page PNGs fetched and rendered to page images"
@@ -339,7 +339,7 @@
   "page_image_pages": 18305,
   "page_image_asset_bytes": 1156339172,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/r18_page_image_additions.csv",
   "note": "45 gaokzx.com article page-image sets (552 pages) extracted from article HTML and resized/transcoded to grayscale JPEG"
@@ -355,9 +355,31 @@
   "page_image_pages": 18522,
   "page_image_asset_bytes": 1174095666,
   "check_one_errors": 0,
-  "links_checked": 41478,
+  "links_checked": 41483,
   "links_broken": 0,
   "report": "catalog/r19_page_image_additions.csv",
   "note": "16 gaokaozhitongche.com HTML records with article-embedded full-page/answer images (217 images) extracted, resized/transcoded to grayscale JPEG; source images watermarked and 16 records newly flagged watermarked_source (409 -> 425)"
+ },
+ "post_round20": {
+  "date": "2026-12-18",
+  "records": 1,
+  "page_images_added": 14,
+  "asset_bytes_added": 1429599,
+  "source_html_bytes": 150054,
+  "pages_corrected": {
+   "seq": "3337",
+   "from": 15,
+   "to": 14
+  },
+  "original_pages_total": 25091,
+  "watermarked_source_records": 425,
+  "image_papers": 3296,
+  "page_image_pages": 18536,
+  "page_image_asset_bytes": 1175525265,
+  "check_one_errors": 0,
+  "links_checked": 41483,
+  "links_broken": 0,
+  "report": "catalog/r20_page_image_additions.csv",
+  "note": "seq 3337 (2024 Jiangxi Politics) pages corrected 15 -> 14 based on printed footer 14/14 and 14 article page images; 14 images downloaded/resized/transcoded to grayscale JPEG and appended; original pages total 25,092 -> 25,091"
  }
 }

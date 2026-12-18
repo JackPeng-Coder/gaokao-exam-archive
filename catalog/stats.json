@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18 15:52:43",
+ "generated_at": "2026-12-18 16:16:31",
  "total_papers": 3391,
  "years": [
   1952,
   2026
  ],
- "total_pages": 25092,
+ "total_pages": 25091,
  "by_year": {
   "1952": 2,
   "1953": 2,
@@ -807,19 +807,19 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 39865,
-  "total_pdf_chars": 23965452,
-  "total_pdf_images": 18522,
-  "total_pdf_bytes": 2155574808,
-  "total_docx_bytes": 1238711212,
-  "total_md_bytes": 48768578,
-  "total_bytes": 3443054598,
-  "total_pages_actual": 25092
+  "text_pdf_pages": 39880,
+  "total_pdf_chars": 23966775,
+  "total_pdf_images": 18536,
+  "total_pdf_bytes": 2157387005,
+  "total_docx_bytes": 1240065973,
+  "total_md_bytes": 48770580,
+  "total_bytes": 3446223558,
+  "total_pages_actual": 25091
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 39865,
- "total_pdf_chars": 23965452,
- "total_pdf_images": 18522,
+ "text_pdf_pages": 39880,
+ "total_pdf_chars": 23966775,
+ "total_pdf_images": 18536,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
@@ -907,11 +907,11 @@
  "sohu_cells": 1,
  "zxxk_papers": 2,
  "zxxk_cells": 2,
- "image_papers": 3295,
- "page_image_pages": 18522,
- "page_image_asset_files": 18522,
- "page_image_asset_bytes": 1174095666,
- "pdf_embedded_images": 18522,
+ "image_papers": 3296,
+ "page_image_pages": 18536,
+ "page_image_asset_files": 18536,
+ "page_image_asset_bytes": 1175525265,
+ "pdf_embedded_images": 18536,
  "distinct_texts": 2735,
  "duplicate_text_entries": 656,
  "shared_text_groups": 120,
@@ -996,7 +996,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41478,
+  "link_check_post_audit": 41483,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1006,7 +1006,7 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23965452,
+ "verified_pdf_chars": 23966775,
  "audit_round2": {
   "date": "2026-12-18",
   "cleaned_records": 363,
@@ -1479,5 +1479,34 @@
   "links_checked": 41478,
   "links_broken": 0,
   "source_html_bytes": 1786343
+ },
+ "audit_round20": {
+  "date": "2026-12-18",
+  "records": 1,
+  "page_images_added": 14,
+  "asset_bytes_added": 1429599,
+  "image_papers": 3296,
+  "page_image_pages": 18536,
+  "page_image_asset_bytes": 1175525265,
+  "totals": {
+   "pdf_pages": 39880,
+   "pdf_chars": 23966775,
+   "pdf_images": 18536,
+   "docx_chars": 18526427,
+   "docx_images": 18536,
+   "md_chars": 18621303,
+   "md_image_refs": 18536,
+   "pdf_bytes": 2157387005,
+   "docx_bytes": 1240065973,
+   "md_bytes": 48770580
+  },
+  "report": "catalog/r20_page_image_additions.csv",
+  "source_breakdown": {
+   "gaokzx.com": 1
+  },
+  "status": "rebuilt and verified with check_one, 0 errors; seq 3337 (2024 Jiangxi Politics) pages corrected 15 -> 14 after verifying printed footer 14/14 and 14 article page images; 14 page images rendered from gaokzx.com article and appended; original text preserved",
+  "links_checked": 41483,
+  "links_broken": 0,
+  "source_html_bytes": 150054
  }
 }
