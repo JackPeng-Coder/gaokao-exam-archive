@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 14:27:31",
+ "generated_at": "2026-12-18 14:59:17",
  "total_papers": 3391,
  "years": [
   1952,
@@ -807,19 +807,19 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 37105,
-  "total_pdf_chars": 23667293,
-  "total_pdf_images": 15732,
-  "total_pdf_bytes": 1873746936,
-  "total_docx_bytes": 1030273245,
-  "total_md_bytes": 48385465,
-  "total_bytes": 2952405646,
+  "text_pdf_pages": 38952,
+  "total_pdf_chars": 23879197,
+  "total_pdf_images": 17609,
+  "total_pdf_bytes": 2052347443,
+  "total_docx_bytes": 1161778767,
+  "total_md_bytes": 48644949,
+  "total_bytes": 3262771159,
   "total_pages_actual": 25092
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 37105,
- "total_pdf_chars": 23667293,
- "total_pdf_images": 15732,
+ "text_pdf_pages": 38952,
+ "total_pdf_chars": 23879197,
+ "total_pdf_images": 17609,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
@@ -907,11 +907,11 @@
  "sohu_cells": 1,
  "zxxk_papers": 2,
  "zxxk_cells": 2,
- "image_papers": 3028,
- "page_image_pages": 15732,
- "page_image_asset_files": 15732,
- "page_image_asset_bytes": 950146596,
- "pdf_embedded_images": 15732,
+ "image_papers": 3221,
+ "page_image_pages": 17609,
+ "page_image_asset_files": 17609,
+ "page_image_asset_bytes": 1092075880,
+ "pdf_embedded_images": 17609,
  "distinct_texts": 2735,
  "duplicate_text_entries": 656,
  "shared_text_groups": 120,
@@ -996,7 +996,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41458,
+  "link_check_post_audit": 41463,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1006,7 +1006,7 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23667293,
+ "verified_pdf_chars": 23879197,
  "audit_round2": {
   "date": "2026-12-18",
   "cleaned_records": 363,
@@ -1361,5 +1361,35 @@
   "links_checked": 41458,
   "links_broken": 0,
   "source_pdf_bytes": 28381897
+ },
+ "audit_round16": {
+  "date": "2026-12-18",
+  "records": 193,
+  "page_images_added": 1877,
+  "asset_bytes_added": 141929284,
+  "image_papers": 3221,
+  "page_image_pages": 17609,
+  "page_image_asset_bytes": 1092075880,
+  "totals": {
+   "pdf_pages": 38952,
+   "pdf_chars": 23879197,
+   "pdf_images": 17609,
+   "docx_chars": 18511387,
+   "docx_images": 17609,
+   "md_chars": 18559028,
+   "md_image_refs": 17609,
+   "pdf_bytes": 2052347443,
+   "docx_bytes": 1161778767,
+   "md_bytes": 48644949
+  },
+  "report": "catalog/r16_page_image_additions.csv",
+  "source_breakdown": {
+   "biabwish/gaokao-papers-index": 158,
+   "qingshuo/China-Gaokao-Papers-Collection": 35
+  },
+  "status": "rebuilt and verified with check_one, 0 errors; source text/original pages preserved; biabwish 158 original PDFs + qingshuo 35 math source PDFs rendered to page images",
+  "links_checked": 41463,
+  "links_broken": 0,
+  "source_pdf_bytes": 61764760
  }
 }

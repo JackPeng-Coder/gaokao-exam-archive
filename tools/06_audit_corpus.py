@@ -30,6 +30,8 @@ def has_residue(body):
 
 
 def norm_fingerprint(body):
+    # appended page-image appendix notes (round15+) are metadata, not exam text
+    body = re.sub(r'^> 附：.*轮补入.*$', '', body, flags=re.M)
     t = re.sub(r'!\[[^\]]*\]\([^)]+\)', '', body)
     t = re.sub(r'^#{1,6} .*$', '', t, flags=re.M)
     canon = re.sub(r'[\s#*>\-|`_\[\]()]', '', t)
