@@ -6,21 +6,21 @@
  "md_ok": 3391,
  "artifact_errors": 0,
  "error_details": [],
- "links_checked": 41421,
+ "links_checked": 41427,
  "links_broken": 0,
  "broken_links": [],
  "totals": {
-  "pdf_bytes": 1780716712,
-  "docx_bytes": 962458889,
-  "md_bytes": 48154633,
-  "pdf_pages": 36342,
-  "pdf_chars": 23537299,
-  "pdf_images": 14777,
-  "docx_chars": 18406089,
-  "docx_images": 14777,
+  "pdf_bytes": 1808825342,
+  "docx_bytes": 982167796,
+  "md_bytes": 48239256,
+  "pdf_pages": 36464,
+  "pdf_chars": 23576640,
+  "pdf_images": 15004,
+  "docx_chars": 18433439,
+  "docx_images": 15004,
   "docx_tables": 19,
-  "md_chars": 18290707,
-  "md_image_refs": 14777
+  "md_chars": 18329486,
+  "md_image_refs": 15004
  },
  "md_residual_watermark_lines": 0,
  "pdf_image_papers": 2477,
@@ -50,7 +50,7 @@
  "elapsed_sec": 44.7,
  "post_audit": {
   "date": "2026-12-18",
-  "links_checked": 41421,
+  "links_checked": 41427,
   "links_broken": 0,
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
@@ -70,7 +70,7 @@
   "artifact_errors": 0,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "links_checked": 41421,
+  "links_checked": 41427,
   "links_broken": 0,
   "totals": {
    "pdf_pages": 35081,
@@ -111,7 +111,7 @@
    "md_bytes": 47888434,
    "docx_tables": 19
   },
-  "links_checked": 41421,
+  "links_checked": 41427,
   "links_broken": 0
  },
  "post_round4": {
@@ -139,7 +139,7 @@
   "page_image_pages": 14358,
   "page_image_asset_bytes": 849951245,
   "check_one_errors": 0,
-  "links_checked": 41421,
+  "links_checked": 41427,
   "links_broken": 0,
   "report": "catalog/crs_history_page_image_additions.csv",
   "note": "1952-2007 history physics student-edition re-typeset reference images appended at end of MD; original OCR text and original_pages kept"
@@ -157,7 +157,7 @@
   "page_image_pages": 14679,
   "page_image_asset_bytes": 869283011,
   "check_one_errors": 0,
-  "links_checked": 41421,
+  "links_checked": 41427,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions.csv",
   "note": "73/84 selected deekur/gaokaomath source PDFs <=500KB rendered at 100 dpi JPEG q60; original text and pages kept"
@@ -172,8 +172,22 @@
   "page_image_pages": 14777,
   "page_image_asset_bytes": 877874913,
   "check_one_errors": 0,
-  "links_checked": 41421,
+  "links_checked": 41427,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r7.csv"
+ },
+ "post_round8": {
+  "date": "2026-12-18",
+  "records": 120,
+  "page_images_added": 227,
+  "asset_bytes_added": 21765245,
+  "source_pdf_bytes": 64725286,
+  "image_papers": 2869,
+  "page_image_pages": 15004,
+  "page_image_asset_bytes": 899640158,
+  "check_one_errors": 0,
+  "links_checked": 41427,
+  "links_broken": 0,
+  "report": "catalog/deekur_math_page_image_additions_r8.csv"
  }
 }
