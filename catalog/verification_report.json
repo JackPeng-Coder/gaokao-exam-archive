@@ -445,6 +445,6 @@
   "links_checked": 41488,
   "links_broken": 0,
   "report": "catalog/open_font_migration_r22.csv",
-  "note": "all 95 no-page-image records rebuilt with bundled OFL fonts: PDF embeds NotoSerifSC-Regular/NotoSansSC-Bold/ZCOOLXiaoWei-Regular subsets, DOCX uses Noto Serif SC/Noto Sans SC/ZCOOL XiaoWei font names; remaining 3,201 records with page images still legacy SimSun/SimHei/STKaiti subsets and await batch migration"
+  "note": "all 95 no-page-image records rebuilt with bundled OFL fonts: PDF embeds NotoSerifSC-Regular/NotoSansSC-Bold/ZCOOLXiaoWei-Regular subsets, DOCX uses Noto Serif SC/Noto Sans SC/ZCOOL XiaoWei font names; remaining 3,296 records with page images still legacy SimSun/SimHei/STKaiti subsets and await batch migration"
  }
 }
