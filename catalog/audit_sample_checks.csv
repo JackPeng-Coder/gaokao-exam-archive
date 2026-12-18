@@ -1,7 +1,7 @@
 ﻿seq,year,subject,slug,pdf_pages,pdf_chars,pdf_images,docx_images,pdf_sha256_match,docx_sha256_match,md_sha256_match,errors
-1,1952,数学,1952_数学_全国卷,2,1769,0,0,true,true,true,
-14,1958,数学,1958_数学_全国卷,1,413,0,0,true,true,true,
-60,1977,数学,1977_数学_广西卷·文科_2,1,1850,0,0,true,true,true,
+1,1952,数学,1952_数学_全国卷,5,2235,3,3,true,true,true,
+14,1958,数学,1958_数学_全国卷,2,730,1,1,true,true,true,
+60,1977,数学,1977_数学_广西卷·文科_2,5,2410,4,4,true,true,true,
 140,1982,数学,1982_数学_全国卷·理科,1,1229,0,0,true,true,true,
 510,2008,语文,2008_语文_全国Ⅰ卷,20,8668,10,10,true,true,true,
 617,2008,生物,2008_生物_山西理综,7,2930,3,3,true,true,true,
