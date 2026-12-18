@@ -232,6 +232,8 @@
   "links_checked": 41438,
   "links_broken": 0,
   "report": "catalog/deekur_math_page_image_additions_r11.csv",
-  "note": "remaining 20 large math source PDFs fetched via Git Blobs API; all 351 1952-2007 math records now complete"
+  "note": "13 of remaining 20 large math source PDFs fetched via Git Blobs API in this round; 7 largest PDFs (~40.3 MB, up to 7.29 MB) remain for next batch",
+  "remaining_after": 7,
+  "remaining_bytes": 40264876
  }
 }
