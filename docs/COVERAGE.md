@@ -421,5 +421,5 @@
 - **2008–2026 剩余缺失/占位格（120 格）**：按科目 语文 24、英语 25、化学 14、生物 14、政治 18、历史 15、地理 10。优先补全 2008–2011 年早期地方卷（辽宁/安徽/福建/江西/湖北/重庆/宁夏等）及 2024–2026 年政治/化学/生物/英语/语文等选考科目。
 - **1952–2007 年其他科目**：语文、英语、化学、生物、政治、历史等早期全国/分省卷尚未系统纳入；地理仅补充 2006–2007 四川/重庆文综地理部分。可参考 [SOURCES.md](../SOURCES.md) 第 4 节列出的开源项目继续补全。
 - **答案与评分细则**：当前目录以完整试卷文本为主，未系统收录参考答案、评分细则和听力音频（英语听力音频未纳入本仓库）。
-- **质量复核**：详见 [QUALITY.md](QUALITY.md) 与独立审查报告 [AUDIT.md](AUDIT.md)；`analysis_version`（25 条，含答案/解析）、`recalled_version`（10 条，回忆整理）、`source_uncertain` 等标记的试卷建议优先用其他公开来源替换。`ocr_watermark_residue`（原 363 条正文水印残留）已于 2026-12-18 第二轮清理并重建 MD/DOCX/PDF，当前 0 条，明细见 [`catalog/watermark_cleanup_report.csv`](../catalog/watermark_cleanup_report.csv)。补充来源中的 partial/未核验与图版 OCR 试卷也建议按 `source_url` 复核。
+- **质量复核**：详见 [QUALITY.md](QUALITY.md) 与独立审查报告 [AUDIT.md](AUDIT.md)；`analysis_version`（24 条，含答案/解析；2023 上海物理已于第三轮替换为 YLXDXX 学生版）、`recalled_version`（10 条，回忆整理）、`source_uncertain` 等标记的试卷建议优先用其他公开来源替换。`ocr_watermark_residue`（原 363 条正文水印残留）已于 2026-12-18 第二轮清理并重建 MD/DOCX/PDF，当前 0 条，明细见 [`catalog/watermark_cleanup_report.csv`](../catalog/watermark_cleanup_report.csv)。补充来源中的 partial/未核验与图版 OCR 试卷也建议按 `source_url` 复核。
 - **重复副本与口径**：656 条共用卷副本（120 组）不是额外试卷；引用数量时请区分「目录记录数 3391」与「不同文本数 2735」，详见 [`catalog/shared_text_groups.csv`](../catalog/shared_text_groups.csv)。

@@ -10,17 +10,17 @@
  "links_broken": 0,
  "broken_links": [],
  "totals": {
-  "pdf_bytes": 1667597097,
-  "docx_bytes": 880793571,
-  "md_bytes": 47902342,
-  "pdf_pages": 35081,
-  "pdf_chars": 23376771,
-  "pdf_images": 13483,
-  "docx_chars": 18354483,
-  "docx_images": 13483,
+  "pdf_bytes": 1668028550,
+  "docx_bytes": 881132672,
+  "md_bytes": 47888434,
+  "pdf_pages": 35084,
+  "pdf_chars": 23370381,
+  "pdf_images": 13489,
+  "docx_chars": 18348580,
+  "docx_images": 13489,
   "docx_tables": 19,
-  "md_chars": 18175578,
-  "md_image_refs": 13483
+  "md_chars": 18170288,
+  "md_image_refs": 13489
  },
  "md_residual_watermark_lines": 0,
  "pdf_image_papers": 2477,
@@ -50,7 +50,7 @@
  "elapsed_sec": 44.7,
  "post_audit": {
   "date": "2026-12-18",
-  "links_checked": 41401,
+  "links_checked": 41400,
   "links_broken": 0,
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
@@ -70,7 +70,7 @@
   "artifact_errors": 0,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "links_checked": 41401,
+  "links_checked": 41400,
   "links_broken": 0,
   "totals": {
    "pdf_pages": 35081,
@@ -86,5 +86,32 @@
    "docx_tables": 19
   },
   "sample_note": "363 rebuilt artifacts rechecked with check_one; 3,391 MD hashes verified; 3,028 unchanged PDF/DOCX remain covered by prior full verify and unchanged SHA-256 manifest."
+ },
+ "post_replacement": {
+  "date": "2026-12-18",
+  "seq": "2682",
+  "year": 2023,
+  "subject": "物理",
+  "area": "上海",
+  "new_source": "YLXDXX/gaokao-physics-archive LaTeX 学生版 + web.crsnet.cn 学生版 PDF 页面影像",
+  "new_page_images": 6,
+  "analysis_version_before": 25,
+  "analysis_version_after": 24,
+  "check_one_errors": 0,
+  "totals": {
+   "pdf_pages": 35084,
+   "pdf_chars": 23370381,
+   "pdf_images": 13489,
+   "docx_chars": 18348580,
+   "docx_images": 13489,
+   "md_chars": 18170288,
+   "md_image_refs": 13489,
+   "pdf_bytes": 1668028550,
+   "docx_bytes": 881132672,
+   "md_bytes": 47888434,
+   "docx_tables": 19
+  },
+  "links_checked": 41400,
+  "links_broken": 0
  }
 }

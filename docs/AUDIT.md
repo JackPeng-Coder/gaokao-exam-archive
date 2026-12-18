@@ -17,12 +17,12 @@
 | 页码标记 | 3,391/3,391 条均有 `### 第 1 页` 且页号从 1 连续递增；0 异常 |
 | MD 图片引用 | 13,483 条引用，与目录 `pdf_images` 逐条一致，0 不符 |
 | 既有产物级校验（基线 `05_verify.py`） | 3,391/3,391 PDF/DOCX/MD 通过；产物错误 0；索引链接 41,342 条、失效 0（基线快照） |
-| 审查后相对链接复核 | **41,401 条链接、失效 0 条**（基于审查更新后的目录/文档树、新增审查/清理文件；覆盖 README、索引、各科 README 与 docs） |
+| 审查后相对链接复核 | **41,400 条链接、失效 0 条**（基于审查更新后的目录/文档树、新增审查/清理文件；覆盖 README、索引、各科 README 与 docs） |
 | 审查补标 | `analysis_version` 8 → **25**；`recalled_version` 7 → **10**；新增 `ocr_watermark_residue` **363** |
 | 审查期间内容改动（第一轮） | **未改动任何试卷正文或 PDF/DOCX 二进制**；仅更新 382 个 MD 的 YAML `quality_flags` 行及对应哈希/体积（正文、图片引用、PDF/DOCX 均不变） |
 | 第二轮水印清理重建（2026-12-18） | 清理 **363 条**正文水印并重建 **1,089 个** MD/DOCX/PDF；`ocr_watermark_residue` 363 → **0**；重建产物用 `05_verify.check_one` 逐条复核 **0 错误**；全量 3,391 个 MD 哈希复核 **0 不符**（见第 9 节与 [`catalog/watermark_cleanup_report.csv`](../catalog/watermark_cleanup_report.csv)） |
 
-**总体判断**：作为「文本可检索 + 原卷页面影像对照」的归档库，目录、三格式产物、哈希与索引整体自洽，覆盖口径与已知缺口披露较充分；但不应声称「100% 收录所有高考卷」或「3,391 份内容互异的独立试卷」。第二轮清理后，当前主要残余问题为：① 2008–2011 年 109 格及 2018–2023/2026 年 11 格缺口；② 来源页面影像上的水印仍无法靠文本清洗去除（409 条 `watermarked_source`）；③ 914 条目录记录无原卷页面影像（多为补充卷），且 OCR 公式/图表错漏，纯文本重排不等于“完美文字版”；④ 25 条为解析版或含答案/解析、10 条为回忆整理版，不能当作空白原卷使用。
+**总体判断**：作为「文本可检索 + 原卷页面影像对照」的归档库，目录、三格式产物、哈希与索引整体自洽，覆盖口径与已知缺口披露较充分；但不应声称「100% 收录所有高考卷」或「3,391 份内容互异的独立试卷」。第二轮清理后，当前主要残余问题为：① 2008–2011 年 109 格及 2018–2023/2026 年 11 格缺口；② 来源页面影像上的水印仍无法靠文本清洗去除（409 条 `watermarked_source`）；③ 914 条目录记录无原卷页面影像（多为补充卷），且 OCR 公式/图表错漏，纯文本重排不等于“完美文字版”；④ **24 条**为解析版或含答案/解析（2023 上海物理已于第三轮替换为空白学生版，见第 10 节）、10 条为回忆整理版，不能当作空白原卷使用。
 
 ## 2. 审查方法与证据
 
@@ -65,7 +65,9 @@
 
 ## 4. 质检标记复核与修订
 
-### 4.1 解析版/含解析（`analysis_version`：8 → 25）
+### 4.1 解析版/含解析（`analysis_version`：8 → 25；第三轮替换后当前 24）
+
+> 2026-12-18 第三轮已将 `2682`（2023 物理上海）由高考直通车解析版替换为 YLXDXX LaTeX 学生版空白卷（无参考答案），`analysis_version` 当前为 **24 条**；详见第 10 节。
 
 原 `analysis_version` 仅 8 条，独立审查在正文前 800 字发现另有 **17 条**明确含「答案与解析 / 解析版 / 详细解析 / 参考答案与解析」，其中既有上游原卷，也有 2024–2026 年补充/替换来源（学科网单卷分析、人人文库预览、高考直通车网页文本）。已全部补标 `analysis_version`：
 
@@ -126,7 +128,7 @@
 3. 新增 `catalog/shared_text_groups.csv`（120 组）、`catalog/audit_sample_checks.csv`（41 条抽样证据）、`catalog/audit_corpus_report.json`（语料审查机器结果）。
 4. 更新 `catalog/quality_report.csv`、`catalog/supplements.csv`、`catalog/stats.json`、`catalog/README.md`、`docs/QUALITY.md`、`docs/COVERAGE.md`、`docs/AUDIT.md`、`README.md`、`SOURCES.md`、`indexes/README.md`。
 5. 新增 `tools/06_audit_corpus.py`（只读独立审查脚本），`README.md` 补充口径说明与审查入口。
-6. 未改动任何试卷正文、图片资源或 PDF/DOCX 二进制；基线 `docs/VERIFICATION.md` 的 3×3,391 产物校验结论仍适用，MD 哈希以更新后的 `catalog/artifact_checksums.csv` 为准。审查更新后的相对链接复核为 41,401 条、失效 0 条（`catalog/verification_report.json` 的 `post_audit` 字段）。
+6. 未改动任何试卷正文、图片资源或 PDF/DOCX 二进制；基线 `docs/VERIFICATION.md` 的 3×3,391 产物校验结论仍适用，MD 哈希以更新后的 `catalog/artifact_checksums.csv` 为准。审查更新后的相对链接复核为 41,400 条、失效 0 条（`catalog/verification_report.json` 的 `post_audit` 字段）。
 7. 代码/文档同步：`tools/README.md` 增补 06 审查步骤与后处理说明；`catalog/verification_report.json` 增补 `post_audit` 字段；`tools/06_audit_corpus.py` 为只读审查脚本，可复现 2,735 / 656 / 120 与 363 条水印残留等统计。
 
 ## 8. 残余风险与后续建议
@@ -134,7 +136,7 @@
 - **已完成（第二轮）**：363 条正文水印残留已于 2026-12-18 第二轮全部清理并重建 MD/DOCX/PDF，`ocr_watermark_residue` 清零；详见第 9 节。
 - **高优先级（剩余）**：为补充卷/替换卷补齐原卷页面影像；特别是 2024–2026 年高考直通车、学科网组卷网、人人文库来源的缺图卷，当前文本中化学式/结构式/地图缺失最明显。
 - **中优先级**：用 DxAThing/Gaokao-Math-Problems-Compilation（LaTeX/TikZ）校对数学公式与插图，用 YLXDXX/gaokao-physics-archive 校对物理；为 1952–2007 年数学/物理补充矢量图或原卷影像。
-- **中优先级**：逐步以可靠来源替换 25 条解析/含解析卷与 10 条回忆版（若获取到空白原卷）；至少为 2008–2011 年 109 格缺口和 2018–2023 上海政治建立逐格跟踪。不得以简单 OCR 或 AI 生成内容充当缺失原卷文本；如无可靠文本来源，须逐题人工核订编写。
+- **中优先级**：逐步以可靠来源替换 24 条解析/含解析卷与 10 条回忆版（若获取到空白原卷）；至少为 2008–2011 年 109 格缺口和 2018–2023 上海政治建立逐格跟踪。不得以简单 OCR 或 AI 生成内容充当缺失原卷文本；如无可靠文本来源，须逐题人工核订编写。
 - **口径**：对外引用时请同时写明「3,391 条目录记录 / 2,735 份不同文本 / 覆盖矩阵 5,181/5,301 格（97.74%）」，避免将目录记录数误解为互异试卷数或将覆盖率误解为全库完整率。
 
 ## 9. 第二轮水印清理与三格式重建（2026-12-18）
@@ -148,4 +150,14 @@
 5. **逐卷复验**：用 `tools/05_verify.py` 的 `check_one` 对 363 套重建后的 PDF/DOCX/MD 逐条检查：PDF 可打开/可渲染/可选文本，DOCX 合法 OOXML/正文/页脚，MD 元数据/页码/图片引用/图片存在，**0 错误**；并核对 3,391 个 MD 的 SHA-256 与更新后的 `artifact_checksums.csv`，**3,391/3,391 一致**。`tools/06_audit_corpus.py` 复核结果：`checks {}`（水印残留 0、元数据不符 0、页码异常 0、图片引用不符 0）。
 6. **更新后总量**（`catalog/artifact_checksums.csv` 合计）：文本 PDF 35,081 页 / 23,376,771 字符 / 13,483 张内嵌影像；DOCX 18,354,483 字符 / 13,483 张图片；MD 18,175,578 字符；PDF 1,667,597,097 字节 ≈ 1667.6 MB；DOCX 880,793,571 字节 ≈ 880.8 MB；MD 47,902,342 字节 ≈ 47.9 MB；合计约 2.60 GB（2,596,293,010 字节）。
 7. **可追溯性**：清理前后 MD/PDF/DOCX 的 SHA-256、清理字符数、旧/新 `quality_flags` 逐卷记录于 [`catalog/watermark_cleanup_report.csv`](../catalog/watermark_cleanup_report.csv)；残留检测可用 `tools/06_audit_corpus.py` 复核，三格式重建使用 `tools/02_build_text_formats.py`（`textdoc.py`）。PDF/DOCX 仍为文本重排版（宋体/黑体/楷体子集嵌入），原卷页面影像置于对应页末，不等同于逐页影印或“完美原卷复刻”。
-8. **未改变**：目录条目数（3,391）、不同文本数（2,735）、覆盖矩阵（5,181/5,301）均不变；`watermarked_source` 409 条、`analysis_version` 25 条、`recalled_version` 10 条保持不变。
+8. **未改变**：目录条目数（3,391）、不同文本数（2,735）、覆盖矩阵（5,181/5,301）均不变；`watermarked_source` 409 条、`recalled_version` 10 条保持不变（`analysis_version` 第三轮后为 24 条）。
+
+## 10. 第三轮：2023 上海物理替换与页面影像补全（2026-12-18）
+
+1. **对象**：`seq 2682`（`2023_物理_上海卷`）原为高考直通车网页解析版，标记 `replaced_source_gztcc;gztcc_text_source;supplement_partial_source;analysis_version`，仅 1 页文本、无插图、无页面影像。
+2. **新来源**：[YLXDXX/gaokao-physics-archive](https://github.com/YLXDXX/gaokao-physics-archive) 的 `试卷/2023/上海/上海.tex`（LaTeX 统一排版、学生版空白卷、含矢量插图/公式），以及其配套只读阅览站 [web.crsnet.cn 2023 上海学生版 PDF](https://web.crsnet.cn/papers/2023/%E4%B8%8A%E6%B5%B7/download/student)（6 页，直接下载公开可访问，无登录要求）。
+3. **正文与图片**：正文取自学生版 PDF 的 LaTeX 排版文本层（`latex-student-pdf-text`，**非 OCR**），人工整理为 20 题可读文本（去除图内轴标/页眉页码，保留题干、选项、填空与解答设问）；6 页 PDF 以 100 dpi 灰度 JPEG（品质 60，827×1170）渲染为 `archive/物理/2023/上海/上海卷/assets/2023_物理_上海卷_p01..p06.jpg`（约 0.37 MB），置于对应页末，原卷插图、矢量公式与版式可直接对照。为避免嵌入字体缺字，文本中的上下标/同位素改为 ASCII 记法（如 `L1`、`10^-34`、`238U`）。
+4. **标记与元数据**：`quality_flags` 改为 `replaced_source_ylx;ylx_physics_latex`，移除 `analysis_version`；`analysis_version` 25 → **24**；`source_repo=YLXDXX/gaokao-physics-archive`、`source_path=试卷/2023/上海/上海.tex`、`md_ocr=latex-student-pdf-text`；页数 1 → 6（总原卷页数 25,159 → **25,164**）；重建 MD/DOCX/PDF 并更新 `catalog/artifact_checksums.csv`、`papers.csv`、`quality_report.csv`、`stats.json`。
+5. **复验**：用 `05_verify.check_one` 复核 `seq 2682`：PDF 11 页（6 页正文 + 6 张内嵌页面影像，重排 11 页）、4,488 可提取字符、6 张内嵌影像；MD 3,047 字符 / 6 条图片引用；DOCX 3,006 字符 / 6 张图片；0 错误。图片引用（13,489 条）与 PDF/DOCX 内嵌图片数（13,489 张）重新一致。
+6. **更新后总量**：文本 PDF 35,084 页 / 23,370,381 字符 / 13,489 张影像；DOCX 18,348,580 字符；MD 18,170,288 字符；含原卷页面影像记录 2,478 条（biabwish 2,477 + YLXDXX 1），页面影像 13,489 页 / 约 789.7 MB；PDF 约 1668.0 MB、DOCX 约 881.1 MB、MD 约 47.9 MB。
+7. **为什么只做 1 条**：YLXDXX 目前仅覆盖物理，且 2023 上海物理是库中唯一物理 `analysis_version` 记录；其余缺口/解析/回忆卷暂无同等可直接下载的权威空白版，未用 OCR 或模拟内容填充。该来源可作为后续物理卷替换/补图的优先候选（web.crsnet.cn 覆盖 1952–2026 物理学生版/教师版）。

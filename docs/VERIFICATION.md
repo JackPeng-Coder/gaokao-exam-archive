@@ -2,7 +2,7 @@
 
 校验时间：2026-12-17 17:20:45；校验脚本：`tools/05_verify.py`。
 
-> **2026-12-18 独立审查与第二轮水印清理更新**：第一轮基线校验结论（3×3,391 个产物通过）适用于未变化记录；同日第二轮清理 363 条正文水印并重建其 MD/DOCX/PDF（1,089 个文件），用 `05_verify.check_one` 对 363 套重建产物逐条复核 0 错误，全部 3,391 个 MD 哈希复核一致，`catalog/artifact_checksums.csv` 与下表总量/样例已同步为第二轮结果。独立复核与清理明细详见 [`AUDIT.md`](AUDIT.md)、[`catalog/watermark_cleanup_report.csv`](../catalog/watermark_cleanup_report.csv)。
+> **2026-12-18 独立审查、第二轮水印清理与第三轮物理替换更新**：第一轮基线校验结论（3×3,391 个产物通过）适用于未变化记录；同日第二轮清理 363 条正文水印并重建其 MD/DOCX/PDF（1,089 个文件），用 `05_verify.check_one` 对 363 套重建产物逐条复核 0 错误，全部 3,391 个 MD 哈希复核一致。第三轮将 `seq 2682`（2023 上海物理）替换为 YLXDXX LaTeX 学生版并新增 6 页页面影像：PDF 11 页 / 4,488 字符 / 6 张内嵌影像，MD 3,047 字符 / 6 条图片引用，DOCX 3,006 字符 / 6 张图片，`check_one` 0 错误。`catalog/artifact_checksums.csv` 与下表总量/样例已同步为第三轮结果；链接与清理明细详见 [`AUDIT.md`](AUDIT.md)、[`catalog/watermark_cleanup_report.csv`](../catalog/watermark_cleanup_report.csv)。
 
 ## 1. 校验结果汇总
 
@@ -13,15 +13,15 @@
 | DOCX 为合法 OOXML、含正文文本、含页码页脚 | 3391/3391 |
 | MD 含 YAML 元数据（`text_version: true`/`layout`/`source_url`）、`### 第 1 页` 标记与正文 | 3391/3391 |
 | 产物级错误总数 | 0 |
-| 索引/README 相对链接检查（审查后复核） | 41401 条，失效 0 条（基线 41,342 条） |
-| PDF 总页数（文本重排后） | 35,081 页 |
-| PDF 可提取字符总数 | 23,376,771 字符 |
-| 含原卷页面影像的试卷数（PDF / DOCX / MD） | 2477 / 2477 / 2477 套 |
-| PDF 内嵌原卷页面影像总数 / DOCX 内嵌图片总数 | 13483 张 / 13483 张 |
-| MD 原卷页面影像引用 / 缺失文件 | 13483 条 / 0 条 |
-| DOCX 正文文本总数 | 18,354,483 字符 |
-| MD 正文文本总数 | 18,175,578 字符 |
-| PDF / DOCX / MD 总体积 | 1667.6 MB / 880.8 MB / 47.9 MB |
+| 索引/README 相对链接检查（审查后复核） | 41400 条，失效 0 条（基线 41,342 条） |
+| PDF 总页数（文本重排后） | 35,084 页 |
+| PDF 可提取字符总数 | 23,370,381 字符 |
+| 含原卷页面影像的试卷数（PDF / DOCX / MD） | 2478 / 2478 / 2478 套 |
+| PDF 内嵌原卷页面影像总数 / DOCX 内嵌图片总数 | 13489 张 / 13489 张 |
+| MD 原卷页面影像引用 / 缺失文件 | 13489 条 / 0 条 |
+| DOCX 正文文本总数 | 18,348,580 字符 |
+| MD 正文文本总数 | 18,170,288 字符 |
+| PDF / DOCX / MD 总体积 | 1668.0 MB / 881.1 MB / 47.9 MB |
 | 清洗后 MD 仍残留的已知水印模式行（仅 3 类窄模式） | 0 行 |
 | 其他 OCR 水印片段（`ocr_watermark_residue`，第二轮清理后） | 0 条（原 363 条已清理并重建） |
 | 校验耗时 | 44.7 秒 |
@@ -30,7 +30,7 @@
 
 - PDF 模式：`text_rewrite` 3391 套
 - DOCX 模式：`text_rewrite` 3391 套
-- MD 文本来源：`pypdf` 2382 套；`pymupdf` 319 套；`rapidocr` 318 套；`pymupdf+rapidocr` 182 套；`pymupdf-textlayer` 71 套；`html-text` 48 套；`structured-yaml` 36 套；`renrendoc-preview-text` 28 套；`structured-json-latex` 4 套；`latex-markdown` 2 套；`docx-text` 1 套
+- MD 文本来源：`pypdf` 2382 套；`pymupdf` 319 套；`rapidocr` 318 套；`pymupdf+rapidocr` 182 套；`pymupdf-textlayer` 71 套；`html-text` 47 套；`latex-student-pdf-text` 1 套；`structured-yaml` 36 套；`renrendoc-preview-text` 28 套；`structured-json-latex` 4 套；`latex-markdown` 2 套；`docx-text` 1 套
 
 > 三种格式以可检索文本为主体：PDF 由 ReportLab 排版并嵌入宋体/黑体/楷体子集，DOCX 为 python-docx 可编辑文本，MD 为同源 Markdown；部分记录在对应页末附从上游原卷 PDF 渲染的灰度页面影像（`assets/` 目录，PDF/DOCX 内嵌、MD 相对链接），用于对照原卷插图、公式与版式。
 

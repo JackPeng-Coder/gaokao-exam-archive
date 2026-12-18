@@ -19,14 +19,14 @@
 
 字段取值说明：
 
-- `quality_flags`：分号分隔。`title_year_YYYY` 表示首页标题年份与目录年份不一致（当前 0）；`analysis_version` 25 条（含答案/解析）、`recalled_version` 10 条（回忆整理）、`watermarked_source` 409 条（来源页面/OCR 水印）；`ocr_watermark_residue` 2026-12-18 第二轮清理 363 条并重建后当前为 0；其余见 [`docs/QUALITY.md`](../docs/QUALITY.md)。
+- `quality_flags`：分号分隔。`title_year_YYYY` 表示首页标题年份与目录年份不一致（当前 0）；`analysis_version` 24 条（含答案/解析）、`recalled_version` 10 条（回忆整理）、`watermarked_source` 409 条（来源页面/OCR 水印）；`ocr_watermark_residue` 2026-12-18 第二轮清理 363 条并重建后当前为 0；`replaced_source_ylx`、`ylx_physics_latex` 为 2023 上海物理改用 YLXDXX 学生版 LaTeX 来源的标记（各 1 条）；其余见 [`docs/QUALITY.md`](../docs/QUALITY.md)。
 - `text_fingerprint`：去掉空白、标点、图片链接与 Markdown 标记后的规范化正文 SHA-1 前 12 位；`same_text_as`：若与另一条记录正文完全相同，填写该组中序号最小记录的 `seq`，否则为空。3,391 条记录去重后为 **2,735** 份不同文本（656 条共用卷副本，120 组）。
 - `pdf_mode`：`text_rewrite`（由文本 blocks 排版生成的可检索文本 PDF，当前全部记录；部分记录页末内嵌原卷页面影像）。
 - `docx_mode`：`text_rewrite`（由同一文本源生成的可编辑 DOCX，当前全部记录；部分记录页末内嵌原卷页面影像）。
-- `text_pdf_pages` / `pdf_chars` / `pdf_images`：构建时的文本 PDF 排版页数、可提取字符数、内嵌原卷页面影像数（无页面影像的记录为 0）；`artifact_checksums.csv` 为复核时重新打开 PDF 统计的结果，`pdf_chars` 合计 23,376,771 字符（第二轮清理后）。
+- `text_pdf_pages` / `pdf_chars` / `pdf_images`：构建时的文本 PDF 排版页数、可提取字符数、内嵌原卷页面影像数（无页面影像的记录为 0）；`artifact_checksums.csv` 为复核时重新打开 PDF 统计的结果，`pdf_chars` 合计 23,370,381 字符（第三轮替换 2023 上海物理后）。
 - `md_ocr`：文本来源。`pypdf` / `rapidocr`（2008–2026 上游 OCR）、`pymupdf`（历史卷文本层）、`pymupdf+rapidocr`（含 1977 等历史纯扫描卷 OCR）、`pymupdf-textlayer`，以及补充来源的 `html-text` / `structured-yaml` / `renrendoc-preview-text` / `latex-markdown` / `structured-json-latex` / `docx-text`。
 - `built` / `text_built`：三格式是否已生成并通过产物级校验。
 
-> 2026-12-18 第一轮独立审查校验了全部 3,391 个 MD 的 SHA-256（0 不符），并抽样 41 套 PDF/DOCX/MD（0 不符）；第二轮清理 363 条正文水印并重建其 1,089 个文件，用 `05_verify.check_one` 逐条复核 0 错误，全部 MD 哈希复核 3,391/3,391 一致。报告见 [`docs/AUDIT.md`](../docs/AUDIT.md)。
+> 2026-12-18 第一轮独立审查校验了全部 3,391 个 MD 的 SHA-256（0 不符），并抽样 41 套 PDF/DOCX/MD（0 不符）；第二轮清理 363 条正文水印并重建其 1,089 个文件，用 `05_verify.check_one` 逐条复核 0 错误，全部 MD 哈希复核 3,391/3,391 一致；第三轮将 2023 上海物理替换为 YLXDXX 学生版并新增 6 页页面影像（复核 0 错误）。报告见 [`docs/AUDIT.md`](../docs/AUDIT.md)。
 
 许可与来源：见 [`SOURCES.md`](../SOURCES.md) 与 [`NOTICE.md`](../NOTICE.md)。
