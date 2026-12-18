@@ -246,10 +246,12 @@ def md_from_blocks(meta, title, note, blocks):
 
 # ----------------------------------------------------------------------------- fonts for PDF
 _FONTS = {}
+_HERE = os.path.dirname(os.path.abspath(__file__))
+# Open-source CJK fonts (OFL) shipped under tools/fonts/ are preferred; Windows fonts remain fallback.
 _FONT_PATHS = [
-    ('SimSun', ['C:/Windows/Fonts/simsun.ttc', 'C:/Windows/Fonts/simsun.ttf'], 0),
-    ('SimHei', ['C:/Windows/Fonts/simhei.ttf', 'C:/Windows/Fonts/SimHei.ttf'], None),
-    ('KaiTi', ['C:/Windows/Fonts/STKAITI.TTF', 'C:/Windows/Fonts/simkai.ttf'], None),
+    ('OpenSerif', [os.path.join(_HERE, 'fonts', 'NotoSerifSC-Regular.ttf'), 'C:/Windows/Fonts/simsun.ttc', 'C:/Windows/Fonts/simsun.ttf'], 0),
+    ('OpenSans', [os.path.join(_HERE, 'fonts', 'NotoSansSC-Bold.ttf'), 'C:/Windows/Fonts/simhei.ttf', 'C:/Windows/Fonts/OpenSans.ttf'], None),
+    ('OpenKai', [os.path.join(_HERE, 'fonts', 'ZCOOLXiaoWei-Regular.ttf'), 'C:/Windows/Fonts/STKAITI.TTF', 'C:/Windows/Fonts/simkai.ttf'], None),
     ('MSYH', ['C:/Windows/Fonts/msyh.ttc'], 0),
 ]
 
@@ -274,17 +276,27 @@ def ensure_fonts():
                     break
                 except Exception:
                     continue
-    if 'SimSun' not in _FONTS:
-        raise RuntimeError('SimSun font not found (set GAOKAO_FONTS_DIR to a directory containing simsun.ttc)')
-    if 'SimHei' not in _FONTS:
-        _FONTS['SimHei'] = _FONTS['SimSun']
-    if 'KaiTi' not in _FONTS:
-        _FONTS['KaiTi'] = _FONTS['SimSun']
+    if 'OpenSerif' not in _FONTS:
+        raise RuntimeError('OpenSerif font not found (tools/fonts/NotoSerifSC-Regular.ttf or Windows OpenSerif fallback required)')
+    if 'OpenSans' not in _FONTS:
+        _FONTS['OpenSans'] = _FONTS['OpenSerif']
+    if 'OpenKai' not in _FONTS:
+        _FONTS['OpenKai'] = _FONTS['OpenSerif']
     return _FONTS
 
 
 # ----------------------------------------------------------------------------- DOCX (editable text)
+_DOCX_FONT_MAP = {
+    '宋体': 'Noto Serif SC', '黑体': 'Noto Sans SC', '楷体': 'ZCOOL XiaoWei',
+    'Times New Roman': 'Noto Serif SC', 'Arial': 'Noto Sans SC',
+}
+def _map_docx_font(name):
+    if os.environ.get('GAOKAO_LEGACY_FONTS') == '1':
+        return name
+    return _DOCX_FONT_MAP.get(name, name)
+
 def _docx_run_font(run, east='宋体', ascii_font='Times New Roman', size=10.5, bold=False, color=None):
+    east = _map_docx_font(east); ascii_font = _map_docx_font(ascii_font)
     run.font.name = ascii_font
     run.font.size = Pt(size)
     run.bold = bold
@@ -298,6 +310,7 @@ def _docx_run_font(run, east='宋体', ascii_font='Times New Roman', size=10.5, 
 
 
 def _docx_style_fonts(style, east='宋体', ascii_font='Times New Roman'):
+    east = _map_docx_font(east); ascii_font = _map_docx_font(ascii_font)
     style.font.name = ascii_font
     rpr = style.element.get_or_add_rPr()
     rfonts = rpr.find(qn('w:rFonts'))
@@ -462,7 +475,7 @@ class _NumberedCanvas(rl_canvas.Canvas):
         self.saveState()
         self.setStrokeColor(colors.HexColor('#BBBBBB')); self.setLineWidth(0.5)
         self.line(50, 40, w - 50, 40)
-        self.setFont('SimSun', 8); self.setFillColor(colors.HexColor('#666666'))
+        self.setFont('OpenSerif', 8); self.setFillColor(colors.HexColor('#666666'))
         left = self._footer_meta.get('left', 'Gaokao Exam Archive · 文本版')
         self.drawString(50, 29, left[:60])
         self.drawRightString(w - 50, 29, f'第 {self._pageNumber} 页 / 共 {total} 页')
@@ -471,16 +484,16 @@ class _NumberedCanvas(rl_canvas.Canvas):
 
 def _pdf_styles():
     return {
-        'title': ParagraphStyle('title', fontName='SimHei', fontSize=16.5, leading=25, alignment=TA_CENTER, wordWrap='CJK', spaceAfter=4, textColor=colors.HexColor('#1A1A1A')),
-        'meta': ParagraphStyle('meta', fontName='SimSun', fontSize=8.8, leading=14, alignment=TA_CENTER, wordWrap='CJK', spaceAfter=4, textColor=colors.HexColor('#555555')),
-        'note': ParagraphStyle('note', fontName='KaiTi', fontSize=9, leading=14.5, alignment=TA_JUSTIFY, wordWrap='CJK', leftIndent=8, rightIndent=8, spaceBefore=2, spaceAfter=6, textColor=colors.HexColor('#555555'), backColor=colors.HexColor('#F5F7FA'), borderPadding=(4, 5, 4, 5)),
-        'h2': ParagraphStyle('h2', fontName='SimHei', fontSize=12.2, leading=19, alignment=TA_LEFT, wordWrap='CJK', spaceBefore=9, spaceAfter=3, keepWithNext=1, textColor=colors.HexColor('#1F3864')),
-        'h3': ParagraphStyle('h3', fontName='SimHei', fontSize=10.8, leading=17, alignment=TA_LEFT, wordWrap='CJK', spaceBefore=6, spaceAfter=2, keepWithNext=1, textColor=colors.HexColor('#222222')),
-        'p': ParagraphStyle('p', fontName='SimSun', fontSize=10.4, leading=17.4, alignment=TA_JUSTIFY, wordWrap='CJK', spaceBefore=0, spaceAfter=2.6, splitLongWords=1, allowWidows=0, allowOrphans=0),
-        'page': ParagraphStyle('page', fontName='SimSun', fontSize=8.6, leading=14, alignment=TA_CENTER, wordWrap='CJK', spaceBefore=8, spaceAfter=3, textColor=colors.HexColor('#777777')),
-        'bullet': ParagraphStyle('bullet', fontName='SimSun', fontSize=10.4, leading=17.2, alignment=TA_JUSTIFY, wordWrap='CJK', leftIndent=12, spaceAfter=2, bulletIndent=2, splitLongWords=1),
-        'cell': ParagraphStyle('cell', fontName='SimSun', fontSize=8.8, leading=13.2, alignment=TA_CENTER, wordWrap='CJK'),
-        'cellh': ParagraphStyle('cellh', fontName='SimHei', fontSize=8.8, leading=13.2, alignment=TA_CENTER, wordWrap='CJK'),
+        'title': ParagraphStyle('title', fontName='OpenSans', fontSize=16.5, leading=25, alignment=TA_CENTER, wordWrap='CJK', spaceAfter=4, textColor=colors.HexColor('#1A1A1A')),
+        'meta': ParagraphStyle('meta', fontName='OpenSerif', fontSize=8.8, leading=14, alignment=TA_CENTER, wordWrap='CJK', spaceAfter=4, textColor=colors.HexColor('#555555')),
+        'note': ParagraphStyle('note', fontName='OpenKai', fontSize=9, leading=14.5, alignment=TA_JUSTIFY, wordWrap='CJK', leftIndent=8, rightIndent=8, spaceBefore=2, spaceAfter=6, textColor=colors.HexColor('#555555'), backColor=colors.HexColor('#F5F7FA'), borderPadding=(4, 5, 4, 5)),
+        'h2': ParagraphStyle('h2', fontName='OpenSans', fontSize=12.2, leading=19, alignment=TA_LEFT, wordWrap='CJK', spaceBefore=9, spaceAfter=3, keepWithNext=1, textColor=colors.HexColor('#1F3864')),
+        'h3': ParagraphStyle('h3', fontName='OpenSans', fontSize=10.8, leading=17, alignment=TA_LEFT, wordWrap='CJK', spaceBefore=6, spaceAfter=2, keepWithNext=1, textColor=colors.HexColor('#222222')),
+        'p': ParagraphStyle('p', fontName='OpenSerif', fontSize=10.4, leading=17.4, alignment=TA_JUSTIFY, wordWrap='CJK', spaceBefore=0, spaceAfter=2.6, splitLongWords=1, allowWidows=0, allowOrphans=0),
+        'page': ParagraphStyle('page', fontName='OpenSerif', fontSize=8.6, leading=14, alignment=TA_CENTER, wordWrap='CJK', spaceBefore=8, spaceAfter=3, textColor=colors.HexColor('#777777')),
+        'bullet': ParagraphStyle('bullet', fontName='OpenSerif', fontSize=10.4, leading=17.2, alignment=TA_JUSTIFY, wordWrap='CJK', leftIndent=12, spaceAfter=2, bulletIndent=2, splitLongWords=1),
+        'cell': ParagraphStyle('cell', fontName='OpenSerif', fontSize=8.8, leading=13.2, alignment=TA_CENTER, wordWrap='CJK'),
+        'cellh': ParagraphStyle('cellh', fontName='OpenSans', fontSize=8.8, leading=13.2, alignment=TA_CENTER, wordWrap='CJK'),
     }
 
 
@@ -492,7 +505,7 @@ def _pdf_on_page(canv, doc):
     w, h = A4
     meta = getattr(doc, '_gaokao_meta', {})
     canv.saveState()
-    canv.setFont('SimSun', 8); canv.setFillColor(colors.HexColor('#666666'))
+    canv.setFont('OpenSerif', 8); canv.setFillColor(colors.HexColor('#666666'))
     left = f"{meta.get('year', '')} 年 · {meta.get('subject', '')} · {meta.get('area', '')} · {meta.get('paper_type', '')}"
     canv.drawString(50, h - 30, left[:70])
     canv.drawRightString(w - 50, h - 30, '高考真题档案 · 文本版')
