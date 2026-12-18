@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 15:38:49",
+ "generated_at": "2026-12-18 15:52:43",
  "total_papers": 3391,
  "years": [
   1952,
@@ -737,7 +737,7 @@
   "region_unknown": 1,
   "source_uncertain": 1,
   "choice_section_note": 1,
-  "watermarked_source": 409,
+  "watermarked_source": 425,
   "analysis_version": 24,
   "replaced_source_structured_math": 6,
   "source_structured_latex": 6,
@@ -807,19 +807,19 @@
    "docx-text": 1,
    "renrendoc-preview-text": 28
   },
-  "text_pdf_pages": 39648,
-  "total_pdf_chars": 23943957,
-  "total_pdf_images": 18305,
-  "total_pdf_bytes": 2133206306,
-  "total_docx_bytes": 1221930474,
-  "total_md_bytes": 48740340,
-  "total_bytes": 3403877120,
+  "text_pdf_pages": 39865,
+  "total_pdf_chars": 23965452,
+  "total_pdf_images": 18522,
+  "total_pdf_bytes": 2155574808,
+  "total_docx_bytes": 1238711212,
+  "total_md_bytes": 48768578,
+  "total_bytes": 3443054598,
   "total_pages_actual": 25092
  },
  "total_pages_manifest": 25159,
- "text_pdf_pages": 39648,
- "total_pdf_chars": 23943957,
- "total_pdf_images": 18305,
+ "text_pdf_pages": 39865,
+ "total_pdf_chars": 23965452,
+ "total_pdf_images": 18522,
  "upstream_analysis_only": 0,
  "original_total_cells": 5301,
  "original_coverage_cells": 4935,
@@ -907,11 +907,11 @@
  "sohu_cells": 1,
  "zxxk_papers": 2,
  "zxxk_cells": 2,
- "image_papers": 3279,
- "page_image_pages": 18305,
- "page_image_asset_files": 18305,
- "page_image_asset_bytes": 1156339172,
- "pdf_embedded_images": 18305,
+ "image_papers": 3295,
+ "page_image_pages": 18522,
+ "page_image_asset_files": 18522,
+ "page_image_asset_bytes": 1174095666,
+ "pdf_embedded_images": 18522,
  "distinct_texts": 2735,
  "duplicate_text_entries": 656,
  "shared_text_groups": 120,
@@ -996,7 +996,7 @@
   "md_frontmatter_updated": 382,
   "md_sha256_verified": 3391,
   "md_sha256_mismatch": 0,
-  "link_check_post_audit": 41473,
+  "link_check_post_audit": 41478,
   "link_check_post_audit_broken": 0,
   "pdf_docx_modified": 0,
   "quality_flag_counts": {
@@ -1006,7 +1006,7 @@
    "watermarked_source": 409
   }
  },
- "verified_pdf_chars": 23943957,
+ "verified_pdf_chars": 23965452,
  "audit_round2": {
   "date": "2026-12-18",
   "cleaned_records": 363,
@@ -1450,5 +1450,34 @@
   "links_checked": 41473,
   "links_broken": 0,
   "source_html_bytes": 6648042
+ },
+ "audit_round19": {
+  "date": "2026-12-18",
+  "records": 16,
+  "page_images_added": 217,
+  "asset_bytes_added": 17756494,
+  "image_papers": 3295,
+  "page_image_pages": 18522,
+  "page_image_asset_bytes": 1174095666,
+  "totals": {
+   "pdf_pages": 39865,
+   "pdf_chars": 23965452,
+   "pdf_images": 18522,
+   "docx_chars": 18526192,
+   "docx_images": 18522,
+   "md_chars": 18620355,
+   "md_image_refs": 18522,
+   "pdf_bytes": 2155574808,
+   "docx_bytes": 1238711212,
+   "md_bytes": 48768578
+  },
+  "report": "catalog/r19_page_image_additions.csv",
+  "source_breakdown": {
+   "gaokaozhitongche.com": 16
+  },
+  "status": "rebuilt and verified with check_one, 0 errors; source text/original pages preserved; 16 gaokatongche.com HTML records with article-embedded full-page/answer images (217 grayscale JPEG q60, resized long side <=1170 px); source page images watermarked and 16 rows newly flagged watermarked_source",
+  "links_checked": 41478,
+  "links_broken": 0,
+  "source_html_bytes": 1786343
  }
 }
